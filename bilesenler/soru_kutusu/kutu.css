@@ -41,7 +41,7 @@
   transition: height 340ms var(--yay), border-radius 340ms var(--yay), box-shadow 200ms ease;
 }
 .kutu[data-state="acik"] { border-radius: 22px; }
-.kutu:focus-within { box-shadow: var(--golge), 0 0 0 3px color-mix(in srgb, var(--odak) 28%, transparent); }
+.kutu:focus-within { border-color: color-mix(in srgb, var(--odak) 45%, var(--cizgi)); }
 
 /* Kapalı yüz: tüm kutuyu kaplayan, tıklanınca açan düğme */
 .kapali-yuz {

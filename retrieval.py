@@ -259,9 +259,22 @@ def display_title(chunk: Dict[str, Any]) -> str:
     return tr_title(title) if title.isupper() else title
 
 
+def _mostly_upper(text: str) -> bool:
+    letters = [ch for ch in text if ch.isalpha()]
+    return bool(letters) and sum(ch.isupper() for ch in letters) / len(letters) >= 0.7
+
+
 def display_madde_title(chunk: Dict[str, Any]) -> str:
+    """'TANIM, KONU ve SÜRESİ' -> 'Tanım, Konu ve Süresi'"""
     mt = (chunk.get("madde_title") or "").strip()
-    return tr_title(mt) if mt.isupper() else mt
+    return tr_title(mt) if _mostly_upper(mt) else mt
+
+
+def _madde_display(madde_no: Optional[str]) -> str:
+    """'MADDE 4' -> 'Madde 4', 'GEÇİCİ MADDE 1' -> 'Geçici Madde 1'"""
+    if not madde_no:
+        return ""
+    return re.sub(r"^(GEÇİCİ\s+|EK\s+)?MADDE", lambda m: (tr_title(m.group(1).strip()) + " " if m.group(1) else "") + "Madde", madde_no)
 
 
 def citation(chunk: Dict[str, Any]) -> Dict[str, str]:
@@ -269,7 +282,7 @@ def citation(chunk: Dict[str, Any]) -> Dict[str, str]:
     return {
         "document": display_title(chunk),
         "part": chunk.get("part") or "",
-        "madde": chunk.get("madde_no") or "Genel hükümler",
+        "madde": _madde_display(chunk.get("madde_no")) or "Genel hükümler",
         "madde_title": display_madde_title(chunk),
         "section": chunk.get("section") or "",
     }
@@ -742,6 +755,12 @@ def extractive_answer(res: SearchResult, model, max_sentences: int = 2) -> Searc
         same_chunk = cand["chunk"]["id"] == primary["chunk"]["id"]
         limit = ANSWER_MAX_CHARS if same_chunk else ANSWER_MAX_CHARS_COMBINED
         if len(primary["sent"]) + len(cand["sent"]) > limit or cand["score"] < primary["score"] * 0.85:
+            continue
+        # İkinci cümle de soru türüne uymalı: "ne zaman" sorusunda zaman, "kaç"
+        # sorusunda sayı bildirmeli; yoksa (ör. "staj amiri mühendis olmalı") eklenmez.
+        if timing_q and not cand["timing"]:
+            continue
+        if count_q and not (re.search(r"\d", cand["sent"]) or _NUMBER_WORDS.search(cand["sent"])):
             continue
         # Başka bir maddeden gelen ikinci cümle aynı yönergeden olmalı ve
         # soruya yeni bir şey katmalı (bölüm eki ya da soru kelimesi).

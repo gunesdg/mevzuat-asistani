@@ -1,0 +1,15 @@
+# Sanal ortam ve önbellek
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ham PDF'ler repoya konmaz (büyük dosyalar); metin (.txt) halleri data/ içinde
+data/mevzuat_dosyalari/*.pdf
+
+# Otomatik üretilen çıktılar (python data_processor.py / vector_storage.py ile yeniden oluşur)
+output/*
+!output/.gitkeep
+
+# Model önbellekleri
+.cache/

@@ -1,0 +1,763 @@
+﻿T.C.  
+İSTANBUL GEDİK ÜNİVERSİTESİ UYGULAMALI EĞİTİMLER 
+
+ÇERÇEVE YÖNERGESİ 
+ 
+
+BİRİNCİ BÖLÜM 
+Amaç, Kapsam, Dayanak ve Tanımlar 
+
+ 
+Amaç 
+
+MADDE 1- (1) Bu Yönergenin amacı, T.C. İstanbul Gedik Üniversitesi bünyesinde bulunan 
+akademik birimlerdeki öğrencilerin mesleki beceri ve tecrübelerini geliştirmek üzere ilgili 
+programlarda yaptırılan uygulamalı eğitimlere ilişkin usul ve esasları düzenlemektir. 
+Kapsam 
+MADDE 2- (1) Bu Yönerge; T.C. İstanbul Gedik Üniversitesi fakülte, yüksekokul ve meslek 
+yüksekokullarında yürütülen önlisans ve lisans programlarında öğrenim gören öğrencileri 
+kapsar. 
+
+ 
+Dayanak 
+MADDE 3- (1) Bu Yönerge, 2547 sayılı Yükseköğretim Kanunu, 5/6/1986 tarihli ve 3308 
+sayılı Mesleki Eğitim Kanunu'nun 20 nci maddesi, 5510 sayılı Sosyal Sigortalar ve Genel 
+Sağlık Sigortası Kanunu 5 inci maddesi, 17/06/2021 tarihli ve 31514 sayılı Resmi Gazete'de 
+yayımlanan Yükseköğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği, 25/08/2015 tarihli 
+ve 29456 sayılı Resmî Gazete'de yayımlanan T.C. İstanbul Gedik Üniversitesi Önlisans, Lisans 
+Eğitim-Öğretim ve Sınav Yönetmeliği ilgili maddelerine dayanılarak hazırlanmıştır. 
+
+ 
+Tanımlar 
+MADDE 4- (1) Bu Yönergede geçen; 
+
+a) Avrupa Kredi Transfer Sistemi (AKTS) kredisi: Öğrencinin bir dersi başarıyla 
+tamamlayabilmesi için yapması gereken çalışmaların tamamını kapsayan ve 
+öğrencilere kazandırılacak bilgi, beceri ve yetkinlikleri elde etmek için gerekli olan 
+toplam iş yükünü temel alan sayısal değeri, 
+
+ 
+
+b) Bölüm/Program: Amaç, kapsam ve nitelik yönünden bir bütün teşkil eden, birbirini 
+tamamlayan veya birbirine yakın anabilim ve anasanat dallarından oluşan; 
+fakültelerinin ve yüksekokullarının eğitim ve öğretim, bilimsel araştırma ve 
+uygulama birimini, 
+
+ 
+c) Eğitici personel: Mesleki yetkinliğe sahip, öğrencilerin işletmedeki eğitimlerinden 
+
+sorumlu, iş pedagojisi eğitimi almış, mesleki eğitim yöntem ve tekniklerini bilen ve 
+uygulayan veya mesleki ve teknik eğitim okul ve kurumlarında atölye, laboratuvar, 
+meslek dersleri öğretmenliği yapabilme yetkisine sahip işletme personelini, 
+
+ 
+ç) İntibak komisyonu: Öğrencilerin yatay ve dikey geçişleri veya önceki öğrenmeleri 
+
+kapsamında almış oldukları derslerin veya eğitim ve öğretim kazanımlarının kayıtlı 
+oldukları yeni programlarındaki hangi ders veya kazanıma tekabül ettiğini 
+değerlendirmek üzere oluşturulan komisyonu, 
+
+
+
+d) İsteğe bağlı staj: Öğrencinin, kayıtlı olduğu programın öğretim planında yer 
+almamasına rağmen kendi ihtiyaçları ve isteği doğrultusunda yaptığı stajı, 
+
+ 
+
+e) İşletme: Mal ve hizmet üreten kamu ve özel kurum, kuruluş ve iş yerlerini, 
+ 
+
+f) İşletme değerlendirme formu: İşletme tarafından her bir öğrenci için doldurulan, 
+uygulamalı eğitim süreçleri ile ilgili bilgileri, gözlemleri ve işletmenin öğrencilerin 
+uygulamalı eğitim faaliyetlerine ilişkin değerlendirmelerini içeren formu, 
+
+ 
+
+g) İşletmede mesleki eğitim: Mesleki eğitim programı öğrencilerinin teorik 
+eğitimlerini T.C. İstanbul Gedik Üniversitesi'nde, işletmede veya işletmelerce tesis 
+edilen eğitim birimlerinde, beceri eğitimlerini ise işletmelerde yaptıkları eğitim 
+uygulamalarını, 
+
+ 
+
+ğ) Komisyon: Uygulamalı eğitimler komisyonunu, 
+ 
+
+h) Mesleki eğitim programı: Yükseköğretim Kurulu tarafından ülkenin kalkınmaya 
+dair üst politika belgeleri ve ihtiyaçları dikkate alınarak belirli zaman aralıkları ile 
+belirlenen ve bir mesleğe ilişkin önlisans veya lisans düzeyinde eğitim ve öğretim 
+faaliyeti yürütülen yükseköğretim diploma programlarını, 
+
+ 
+
+ı) Program: T.C. İstanbul Gedik Üniversitesi akademik birimleri bünyesinde bilim ve 
+sanat ile ilişkili öğrenme ve meslek alanına ilişkin kazanım odaklı bir eğitim ve 
+öğretim planı doğrultusunda faaliyetlerini sürdüren, kayıt olma koşulları ve süresi 
+belirli olan, mezunlarına bir unvan ve yükseköğretim derecesi kazandıran diploma 
+programını, 
+
+ 
+
+i) Staj: İstanbul Gedik Üniversitesi'nde verilen ve programa özgü olarak belirlenmiş 
+teorik ve uygulamalı dersler dışında, öğrencilerin öğretim programlarıyla 
+kazandırılması öngörülen mesleki bilgi, beceri, tutum ve davranışlarını 
+geliştirmeleri, sektörü tanımaları, iş hayatına uyum sağlamaları, tecrübe edinmeleri 
+ve gerçek üretim ve hizmet ortamında yetişmeleri amacıyla işletmelerde yaptıkları 
+mesleki çalışmayı, 
+
+ 
+
+j) Uygulamalı ders: Bir eğitim ve öğretim döneminde diploma programına ait dersler 
+kapsamında öğrencilerin İstanbul Gedik Üniversitesi’nin uygulama alanlarında, 
+işletmelerde veya hizmet alanlarında uygulamaların içinde yer alarak bilgi, beceri 
+ve yetkinliklerinin gelişimini sağlayan, ilgili dersin öğretim elemanının veya 
+elemanlarının sorumluluğunda yapılan, işletmede mesleki eğitim veya staj 
+kapsamında olmayan dersi, 
+
+ 
+
+k) Uygulamalı eğitim dosyası: Öğrencilerin uygulamalı eğitimler kapsamında 
+hazırlamaları gereken defter, gelişim dosyası, form, rapor ve benzeri dokümanı
+
+
+
+l) Uygulamalı eğitim koordinatörleri komisyonu: fakülte, yüksekokul ve meslek 
+yüksekokulunda kurulan ve uygulamalı eğitimlere ilişkin ölçme ve değerlendirme 
+işlemlerini yapan komisyonu, 
+
+m) Staj Koordinatörlüğü: fakülte, yüksekokul ve meslek yüksekokullarında kurulan ve 
+öğrencilerin tüm staj ve işletmede mesleki eğitim süreçlerinin kontrolünü sağlayan 
+birimi, 
+
+ 
+n) Protokol: İşletmede Mesleki Eğitim dersiyle ilgili kontenjanları, şartları ve kuralları 
+
+açıklayan ve Akademik Birim Yöneticisi ile İşletme Yöneticisi tarafından imzalanan 
+belgeyi, 
+
+ 
+
+o) Fakülte: T.C. İstanbul Gedik Üniversitesi’ne bağlı fakülteleri 
+
+ 
+
+ö) İşletme yetkilisi: Üniversite bünyesindeki uygulama merkezleri dâhil olmak üzere, 
+öğrencilerin mesleki bilgi ve becerilerini geliştirmek üzere uygulamalı eğitim 
+yaptıkları mal veya hizmet üreten kamu veya özel/sivil kurum ve kuruluşlarının 
+yetkilisini, müdürünü, başkanını, 
+
+ 
+
+p) Öğrenci: İstanbul Gedik Üniversitesi bünyesinde uygulamalı eğitim yapılan 
+bölümlerde kayıtlı öğrenciyi, 
+
+ 
+
+r) Sorumlu öğretim elemanı: Program veya bölümlerde uygulamalı eğitim kapsamında 
+görevlendirilen öğretim elemanını, 
+
+ 
+
+s) Rektör: T.C. İstanbul Gedik Üniversitesi Rektörünü, 
+ 
+
+ş) Senato: T.C. İstanbul Gedik Üniversitesi Senatosunu, 
+ 
+
+t) Üniversite: İstanbul Gedik Üniversitesi'ni, 
+ 
+
+u) Yönerge: T.C. İstanbul Gedik Üniversitesi Uygulamalı Eğitimler Çerçeve 
+Yönergesini ifade eder. 
+
+ 
+İKİNCİ BÖLÜM 
+Görev ve Yetkiler 
+
+ 
+Rektörün görev ve yetkisi 
+MADDE 5- (1) Rektör, uygulamalı eğitim faaliyetlerinin planlanması, bütçelenmesi, 
+uygulanması, koordinasyonu ve denetiminden sorumludur. 
+
+ 
+Dekan ve müdürün görev ve yetkisi 
+MADDE 6- (1) Dekan ve müdürün görev ve yetkileri şunlardır: 
+ 
+
+a) Birimlerindeki uygulamalı eğitim faaliyetlerinin planlanması ve uygulanmasını 
+koordine etmek. 
+
+b) Mesleki eğitim ve staj kapsamında 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve 
+
+
+
+Genel Sağlık Sigortası Kanununun 5 inci maddesi gereğince sigortalanacak öğrencilerin 
+sigortalanmalarına ilişkin iş ve işlemleri yürütmek. 
+
+c) Rektörün yetkilendirmesi halinde uygulamalı eğitimler kapsamında yükseköğretim 
+birimi ile ilgili işletme arasında kurulan sözleşmeleri imzalamak ya da imzalanması için 
+bu sözleşmeleri rektöre sunmak. 
+
+ç) İşletmede mesleki eğitimden amaçlanan hedeflere ulaşılması için işletme yetkilileriyle 
+iş birliği yapmak. 
+
+(2) Rektörün görevlendirmesi ile fakülte, yüksekokul ve meslek yüksekokulu dışında, amaca 
+yönelik, koordinasyondan sorumlu idari bir birim bu maddede belirtilen görev ve 
+sorumlulukları yerine getirebilir. 
+
+ 
+Uygulamalı eğitimler komisyonu üyelerinin seçimi, görevleri ve yetkileri 
+MADDE 7- (1) Rektörlüğe bağlı olmak üzere, fakülte, yüksekokul ve meslek 
+yüksekokullarının uygulamalı eğitim yapılan program veya bölümlerine ilişkin uygulamalı 
+eğitim faaliyetlerinin planlanması, uygulanması ve koordinasyonundan sorumlu komisyon 
+oluşturulur. Komisyon üyeleri, uygulamalı eğitim yapılan program veya bölümlerin öğretim 
+üyeleri arasından seçilir. 
+
+ 
+(2) Rektörün görevlendirmesi ile uygulamalı eğitimlerden sorumlu bu komisyon, bu maddede 
+belirtileri görev ve sorumlulukları yerine getirebilir. Ancak uygulamalı eğitimlere ilişkin ölçme 
+ve değerlendirme işlemleri, dekan veya müdürün görevlendireceği program veya bölümlerdeki 
+ilgili öğretim elemanlarından oluşturulan bir uygulamalı eğitim koordinatörleri komisyonu 
+marifetiyle yapılır. 
+ 
+
+(3) Bölüm uygulamalı eğitimler komisyonu, işletmede mesleki eğitim ve/veya staj sonunda elde 
+edilen kazanımların ölçme ve değerlendirme işlemlerini yapar veya bu işlemi yaptırmak üzere 
+sorumlu öğretim elemanını görevlendirir. 
+
+ 
+
+Sorumlu öğretim elemanının görev ve yetkisi 
+
+MADDE 8-  (1) Program veya bölümlerde uygulamalı eğitim faaliyetlerini izlemesi, işletme 
+ile kurum arasında koordinasyonu sağlaması, öğrencilere uygulamalı eğitim süreçlerinde rehber 
+olması ve ölçme ve değerlendirme işlemlerinde yer alması amacıyla işletmede mesleki eğitim 
+veya staj yapacak her bir uygulamalı eğitim grubu için eğitimler süresince bir sorumlu öğretim 
+elemanı görevlendirilir. 
+
+ 
+
+(2) Sorumlu öğretim elemanı, eğitici personelin bildireceği sorunlara ilişkin işlemleri yapmak 
+ve bölüm uygulamalı eğitimler komisyonunu bilgilendirmek, işletmede mesleki eğitimini 
+ve/veya stajını tamamlayan öğrencinin işletme değerlendirme formu, devam çizelgesini teslim 
+almak, disiplin hususlarında işletmeyle işbirliği yapmak ve düzenlenmiş tutanakları teslim 
+alarak gerekli işlemleri yapmakla sorumludur. 
+ 
+Eğitici personelin görev ve yetkisi 
+MADDE 9- (1) İşletmede mesleki eğitim veya staj yapacak öğrenciler, uygulamalı eğitimler 
+esnasında işletme tarafından komisyonun görüşü alınarak görevlendirilen ve alanında mesleki 
+yetkinliği haiz bir eğitici personelin gözetiminde bulunurlar. 
+
+ 
+
+
+
+ 
+(2) Eğitici personelin görev ve yetkileri şunlardır: 
+
+a) Hazırlanan eğitim planı dâhilinde öğrencilerin uygulamalı eğitimlerini yapmalarım ve 
+sürdürmelerini sağlamak. 
+
+ 
+b) Uygulamalı eğitim yapan her bir öğrenci için işletme değerlendirme formunun 
+
+doldurulmasını sağlamak. 
+ 
+
+c) Öğrenciler tarafından hazırlanan uygulamalı eğitim dosyalarını inceleyerek görüş 
+vermek ve onaylamak. 
+ 
+
+ç) Öğrencinin işletmede karşılaşacağı sorunların çözümünde yardımcı olmak ve 
+gerektiğinde işletme yetkilisine ulaştırmak. 
+
+ 
+d) Öğrencinin eğitim gördüğü programa uymayan ve sağlık açısından problem doğuracak 
+
+işlerde görevlendirilmesini engellemek. 
+ 
+
+e) Öğrencilere meslek yetkinliği ve disiplinini aktarmak. 
+ 
+
+f) Öğrencilerin teorik ve uygulama esaslı bilgi ve becerilerinin iş ortamındaki uygulama 
+çalışmaları ile pekişmesini sağlamak. 
+ 
+
+g) İşletmede öğrencinin uygulama eğitimi ile ilgili yaşadığı sorunlarda sorumlu öğretim 
+elemanına bilgi vermek 
+
+ 
+ğ) Uygulamalı eğitim dosyasının öğrenci tarafından işlenmesini takip etmek, öğrencinin 
+
+günlük olarak tuttuğu uygulamalı eğitim dosyasını ve yaptığı faaliyetleri denetlemek, 
+işletme yetkilisine onaylatmak. 
+ 
+
+h) Uygulamalı eğitimini tamamlayan öğrencinin işletme değerlendirme formunu 
+imzalamak ve işletme yetkilisine imzalatmak. 
+
+ 
+ı) Devamsızlık, disiplin ve uygulamalı eğitimlerle ilgili diğer hususlarda sorumlu öğretim 
+
+elemanı ile iş birliği yapmak. 
+ 
+İşletmenin görev ve yetkisi 
+MADDE 10- (1) Bünyesinde işletmede mesleki eğitim veya staj yaptırılan işletmenin görev ve 
+yetkileri şunlardır: 
+
+a) Bünyesinde uygulamalı eğitim yapacak öğrenci sayısını dikkate alarak alanında 
+mesleki yetkinliğe sahip yeterli sayıda eğitici personeli görevlendirmek. 
+
+b) Uygulamalı eğitim yapacak öğrencinin uygulamalı eğitim kabul formunu onaylamak. 
+ 
+
+c) Bünyesinde uygulamalı eğitim yapan her bir öğrenci için işletme değerlendirme 
+formunu doldurmak. 
+
+ç)  Uygulama eğitim faaliyetlerinin 20/6/2012 tarihli ve 6331 sayılı İş Sağlığı ve Güvenliği 
+Kanunu hükümlerine uygun ortamlarda yapılmasını sağlamak. 
+
+ 
+d) İşletmedeki çalışma ortamı ve uygulamaların maliyeti dikkate alınarak öğrencilere iş 
+
+
+
+sağlığı ve güvenliği eğitimleri vermek. 
+ 
+
+e) İşletmede mesleki eğitim ve kayıtlı olduğu programın ders planında yer aldığı için staj 
+yapan öğrencilere 3308 sayılı Kanunun ilgili hükümlerine uygun olarak ücret ödemek. 
+
+ 
+f) İşletmede mesleki eğitim ve staj yapan öğrencilerin geçirdikleri iş kazalarını ilgili 
+
+mevzuata uygun olarak ilgililere ve Üniversite'ye bildirmek. 
+ 
+Öğrencinin sorumlulukları 
+
+MADDE 11- (1) Öğrencinin sorumlulukları şunlardır: 
+
+a) Uygulamalı eğitimler kapsamında öğrencinin uygulamalı eğitimini bölüm uygulamalı 
+eğitimler komisyonu tarafından uygun görülen işletmede yapması esastır.   
+
+b) Uygulamalı eğitimi süresince çalışma planına ve geçerli çalışma şartlarına uymakla, 
+mesleki etkinliklere bizzat katılarak çalışmakla yükümlüdür. 
+
+c) Günlük çalışma kayıtlarını içeren uygulamalı eğitim dosyasını ve işletme değerlendirme 
+formunu bölüm uygulamalı eğitimler komisyonunun ilan ettiği tarihe kadar işletme 
+yetkilisine imzalatarak komisyona teslim etmek/ettirmek zorundadır. 
+
+ç) İşletmede mesleki eğitim esnasındaki izin veya devamsızlık sürelerine ilişkin olarak 
+“İstanbul Gedik Üniversitesi Ön Lisans, Lisans Eğitim-Öğretim ve Sınav Yönetmeliği” 
+ile işletmenin kurallarına tabidir. Uygulamaların %20’sinden fazlasına katılmayan, 
+Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine veya işletme 
+kurallarına aykırı davranan öğrenciler işletmede mesleki eğitim uygulamasından 
+başarısız sayılır. 
+
+d) Öğrenciler, tüm mazeret ve isteklerini Eğitici personele bildirir, uygulamalı eğitime 
+devam edememe durumunda, geçerli mazeret belgelerini bağlı olduğu akademik 
+birimine teslim eder. Eğitici personelin izni ve onayı olmaksızın işyerinden ayrılmaz. 
+
+e) Öğrenciler, alacakları sağlık raporları ile ilgili Eğitici Personeli ve Sorumlu Öğretim 
+Elemanını aynı gün içerisinde bilgilendirmek ve raporun aslını en geç üç gün içerisinde 
+ilgili akademik birimine ulaştırmak zorundadır. Aksi halde doğabilecek maddi 
+zararlardan şahsen sorumlu tutulurlar. 
+
+f) İşletmede Mesleki eğitim yaptıkları işletmelerde, Eğitici personelce kendilerine verilen 
+mesleki alan ile alakalı görevleri yapar. 
+
+(2) Uygulamalı eğitim yapan öğrenciler, uygulamalı eğitimler esnasındaki izin veya 
+devamsızlık sürelerine ilişkin işlemlerde Üniversite ile işletmenin resmî çalışma kurallarına 
+tabidir. Bu Yönerge hükümlerine veya işletmenin resmî çalışma kurallarına aykırı davranan 
+öğrencilerin uygulamalı eğitimleri başarısız olarak değerlendirilir. 
+
+ 
+(3) Uygulamalı eğitim yapan öğrenciler işletmede bulunduğu sürelerde de 18/8/2012 tarihli ve 
+28388 sayılı Resmî Gazete'de yayımlanan Yükseköğretim Kurumları Öğrenci Disiplin 
+Yönetmeliği ve işletmenin çalışma kurallarına tabidir. 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ÜÇÜNCÜ BÖLÜM 
+İşletmede Mesleki Eğitim, Staj, Uygulamalı Ders ve GEDİK2Work Programı 
+
+ 
+İşletmede mesleki eğitim 
+MADDE 12- (1) İstanbul Gedik Üniversitesi Mühendislik Fakültesine bağlı tüm bölüm ve 
+programlar, Spor Bilimleri Fakültesine bağlı Antrenörlük Eğitimi ve Spor Yöneticiliği; İktisadi, 
+İdari ve Sosyal Bilimler Fakültesine bağlı Siyaset Bilimi ve Uluslararası İlişkiler İngilizce, 
+Uluslararası Ticaret ve Finansman İngilizce, Yönetim Bilişim Sistemleri; Mimarlık ve Tasarım 
+Fakültesine bağlı Gastronomi ve Mutfak Sanatları, Görsel İletişim Tasarımı; Gedik Meslek 
+Yüksekokuluna bağlı Aşçılık, Bankacılık ve Sigortacılık, Bilişim Güvenliği Teknolojisi, 
+Bilgisayar Programcılığı, Bilgisayar Programcılığı İkinci Öğretim, Biyomedikal Cihaz 
+Teknolojisi, Çocuk Gelişimi, Dış Ticaret İngilizce, Elektrik, Elektrik İkinci Öğretim, Grafik 
+Tasarımı, Medya ve İletişim, İş Sağlığı ve Güvenliği, İş Sağlığı ve Güvenliği İkinci Öğretim, 
+Kaynak Teknolojisi, Kimya Teknolojisi, Makine, Mekatronik, Mekatronik İkinci Öğretim, 
+Muhasebe ve Vergi Uygulamaları, Sivil Havacılık Kabin Hizmetleri, Sivil Havacılık Kabin 
+Hizmetleri İkinci Öğretim, Tahribatsız Muayene, Tıbbi Dokümantasyon ve Sekreterlik 
+programları işletmede mesleki eğitim uygulaması kapsamındadır. 
+
+ 
+(2) İşletmede mesleki eğitimin eğitim ve öğretim dönemlerinde yapılması esastır. İşletmede 
+mesleki eğitim Üniversitenin akademik takviminde belirlenen eğitim ve öğretim dönemlerinde 
+başlar ve bu sürenin sonunda biter. Ancak programın özelliğine ve işletme koşullarının 
+uygunluğuna göre yaz döneminde de işletmede mesleki eğitim yaptırılabilir. 
+
+ 
+(3) İşletmede mesleki eğitim için AKTS kredisi belirlemek zorunludur. AKTS kredileri 
+program veya bölümün ders çizelgelerine eklenir ve öğrencilerin mezuniyet kredisi hesabına 
+dâhil edilir. 
+
+ 
+(4) İşletmede mesleki eğitim kapsamında hesaplanan derslerin toplam kredisi 15 AKTS 
+kredisinden az, 30 AKTS kredisinden fazla olamaz. 
+
+ 
+(5) Komisyon veya alt komisyonlar, işletmede mesleki eğitim yapan öğrencileri işletme 
+değerlendirme formu, uygulamalı eğitim dosyası ve önceden belirlenen kazanımlar 
+doğrultusunda değerlendirir. 
+
+ 
+(6) İşletmede mesleki eğitim yapmayı tercih eden öğrenciler zorunlu yaz stajından muaf 
+tutulur. 
+
+ 
+(7) İşletmede mesleki eğitim yapmayı tercih eden öğrenciler talep etmeleri halinde İsteğe Bağlı 
+Staj uygulaması yapabilirler. 
+
+ 
+(8) İşletmede mesleki eğitim gören öğrencilere 3308 sayılı Kanunun 25 inci maddesi uyarınca 
+ücret ödenir. 
+
+ 
+(9) 3308 sayılı Kanunun 25 inci maddesi ile 5510 sayılı Kanunun 5 inci maddesinin birinci 
+fıkrasının (b) bendi uyarınca işletmede mesleki eğitim gören öğrenciler hakkında iş kazası ve 
+meslek hastalığı ile hastalık sigortası uygulanır. Bu öğrencilerden bakmakla yükümlü olunan 
+kişi durumunda olmayanlar hakkında ayrıca genel sağlık sigortası hükümleri uygulanır. Bu 
+fıkra kapsamında ödenecek primler 5510 sayılı Kanunun 87 nci maddesinin birinci fıkrasının(e) 
+bendi uyarınca Üniversite tarafından karşılanır. 
+
+
+
+ 
+İşletmede Mesleki Eğitim Değerlendirmesi 
+MADDE 13- (1) İşletmede Mesleki Eğitim müfredatında eğitim-öğretim faaliyetlerini sürdüren 
+Gedik Meslek Yüksekokuluna bağlı 12. Madde 2. Bentte yer alan programlara kayıtlı 
+öğrencilerin İşletmede Mesleki Eğitim Dersini kapsar. 
+ 
+(2) İşletmede mesleki eğitim dönemini tercih eden öğrencilerin genel not ortalamasının 2.00 
+olması gereklidir. 
+ 
+(3) Gedik Meslek Yüksekokuluna bağlı Tahribatsız Muayene Programı öğrencilerinin 
+işletmede mesleki eğitim kapsamındaki değerlendirme notu sisteme ders notu olarak işlenir. Bu 
+değerlendirme notu, akademik başarı notu değerlendirmelerine dâhil edilir. 
+ 
+(4) Değerlendirme sonucu başarısız olan öğrenciler işletmede mesleki eğitimlerini aynı veya 
+farklı işletmelerde yeniden yapabilir. Veya öğrenciler akademik yarıyıl dönemini tercih ederek 
+müfredatlarında bulunan dersleri alır ve yaz stajı yapabilir. 
+ 
+(5) Öğrencilerin İşletmede Mesleki Eğitimi; İşletme yetkilisi / Eğitici Personel ile Sorumlu 
+öğretim elemanı tarafından değerlendirilir. 
+ 
+(6) Öğrencilerin İşletmede Mesleki Eğitim Bilgi Formları ve İşletmede Mesleki Eğitim 
+Raporları, içerdiği bilgiler, belgeler, hazırlanışı, işyerinde yapılan denetimler ve Eğitici Personel 
+ile yapılan görüşme sonucu göz önüne alınarak İşletmede Mesleki Eğitim Bölüm Komisyonu 
+tarafından incelenir. İşletmede Mesleki Eğitim Bölüm Komisyonu, gerekli gördüğü takdirde, 
+pratik çalışmalar hakkında öğrencileri mülakata veya yazılı sınava alabilir. Komisyon, İşletmede 
+Mesleki Eğitim Uygulama Defterini yeterli görmediği hallerde, defterin düzeltilmesini veya 
+yeniden yazılmasını isteyebilir. Düzeltme veya yeniden defter hazırlanması istenen öğrenciler, 
+İşletmede Mesleki Eğitim Bölüm Komisyonunun vereceği süre içerisinde defterlerini hazırlamalı 
+ve teslim etmelidir, aksi takdirde İşletmede Mesleki Eğitimleri başarısız sayılır. 
+ 
+(7) İşletmede Mesleki Eğitim Uygulaması dersinin başarı notu 100 üzerinden 55’in altında olan 
+veya devamsızlık sınırını aşmış olan öğrenciler başarısız sayılır. 
+ 
+(8) Birbirine çok benzeyen, ders kitaplarındaki bilgilerin aynısından oluşan, yapay zekâ destekli 
+uygulamalar üzerinden düzenlenen veya kopya olarak değerlendirilebilecek İşletmede Mesleki 
+Eğitim Uygulama Defterlerini hazırlayan öğrencilerin İşletmede Mesleki Eğitimleri, İşletmede 
+Mesleki Eğitim Bilgi Formlarına bakılmaksızın başarısız sayılır. 
+ 
+(9) İşletmede Mesleki Eğitim Raporlarının incelenmesi sonucunda İşletmede Mesleki Eğitim 
+dokümanlarında tahrifat yaptığı veya İşletmede Mesleki Eğitimine devam etmediği halde 
+İşletmede Mesleki Eğitim Raporu düzenlediği belirlenen öğrenciler İşletmede Mesleki 
+Eğitiminden başarısız sayılır ve ilgili öğrenciler hakkında, 2547 sayılı kanunun “Öğrencilerin 
+Disiplin İşleri” başlıklı 54. maddesine göre disiplin işlemi başlatılır. 
+ 
+(10) İşletmede Mesleki Eğitim Dersinin değerlendirilmesi; Öğrencinin İşletmede Mesleki Eğitim 
+Uygulaması Dersinin değerlendirme notu; aşağıdaki tabloda belirtilen esaslara göre hesaplanır. 
+Değerlendirme esasları kapsamında alınan not, İşletmede Mesleki Eğitim dersinin başarı notu 
+
+
+
+harf karşılığı olarak değerlendirilir ve genel ağırlıklı not ortalamasına katılır. İşletmede Mesleki 
+Eğitim Uygulaması Dersi için yıl içi yapılan sınavlara istinaden (uzaktan eğitim esasları 
+çerçevesinde) değerlendirilir ve genel ağırlıklı not ortalamasına katılır. 
+ 
+
+Değerlendirme Türü Katkı Oranı Açıklama 
+
+Ara Sınav %50 Bölüm Komisyon Değerlendirmesi 
+
+1.Performans Değerlendirmesi %50 Eğitici Personelin Notu 
+
+Final %50 Mesleki Eğitim Uygulama Defteri ve 
+Bölüm Komisyon Değerlendirmesi 
+
+2.Performans Değerlendirmesi %50 Eğitici Personelin Notu 
+
+Ara Sınav Değerlendirmesinin Genel Başarı Notu Değerlendirmesine Katkısı %40 
+Final Sınav Değerlendirmesinin Genel Başarı Notu Değerlendirmesine Katkısı %60 olarak 
+hesaplanır. 
+
+ 
+ 
+Protokol 
+MADDE 14- (1) Akademik birimler ile İşletmede Mesleki Eğitim yapılacak işletmeler arasında 
+kontenjan belirlemek ve koşulları tanımlamak amacı ile protokol yapılır.  
+ 
+(2) Protokol, Üniversite adına Rektör ile imza yetkisine sahip İşletme Yöneticisi arasında iki nüsha 
+olarak imzalanır. 
+ 
+(3) Protokolde İşletmede Mesleki Eğitim yapılan diploma programları, her bir diploma programı 
+için işletmede İME yapacak öğrenci sayıları, İşletmede Mesleki Eğitim yapılacak dönemler ve 
+protokolün geçerlik süresi yer alır. 
+ 
+
+(4) Taraflardan birisi en az altı ay öncesinden haber vermek kaydıyla protokole son verebilir. 
+ 
+İşletmede Mesleki Eğitim yapılabilecek işletmeler 
+MADDE 15- (1) İşletmede Mesleki Eğitim dersi imkanlar ölçüsünde İstanbul il sınırları 
+içerisindeki işletmelerde yapılması esas olmakla birlikte diğer illerde de yapılabilir.  
+ 
+(2) Protokol yapılan işletmelerde belirlenen kontenjanlar kapsamında İşletmede Mesleki Eğitim 
+yapılabilir.  
+ 
+(3) Öğrenci protokol yapılmayan bir işletmede İşletmede Mesleki Eğitim yapmak isterse ilgili 
+fakülte/yüksekokul staj koordinatörlüğüne başvurur. 
+ 
+(4) Staj Koordinatörlüğü başvuruyu inceleyerek işletmenin uygunluğuna veya reddine karar verir.  
+ 
+Staj 
+
+MADDE 16- (1) Stajların yarıyıl veya yaz tatiline rastlayan aylarda yapılması esastır. Ancak 
+aşağıda belirtilen stajların yarıyıl veya yaz tatiline rastlayan aylarda yapılmadığı durumlarda 
+staj ile birlikte eğitim ve öğretim faaliyetleri devam eder, öğrencinin dersinin veya sınavının 
+olduğu günlerde staj yaptırılamaz: 
+
+a) İlgili programın veya işletme koşullarının uygun olmaması durumunda bu süreler 
+dışında ve eğitim ve öğretimi aksatmamak şartıyla staj yaptırılabilir. 
+
+b) Öğrenci bütün derslerini tamamlamış ancak stajını henüz tamamlayamamış ise stajı 
+herhangi bir ayda yapabilir. 
+
+
+
+c) Staj, aynı süreli ve haftalık üç günden az olmamak şartıyla eğitim ve öğretim dönemi, 
+yaz okulu ve genel sınav dönemlerinde de yaptırılabilir. 
+
+(2) Staj süresi Üniversite tarafından 20 iş gününden az olmamak üzere ilgili programın 
+niteliğine göre belirlenir. 
+
+(3) Staj için AKTS kredisi belirlemek zorunludur. AKTS kredileri program veya bölümün 
+ders çizelgelerine eklenir ve öğrencilerin mezuniyet kredisi hesabına dâhil edilir. 
+ 
+(4) Öğrencinin işletmede staj değerlendirme notu sisteme ders notu olarak işlenir. Bu 
+değerlendirme notu, akademik başarı notu değerlendirmelerine dâhil edilmez. 
+
+ 
+
+(5) Stajlar kapsamında hesaplanan kredi toplamda 5 AKTS kredisinden az 10 AKTS 
+kredisinden fazla olamaz. 
+
+ 
+
+(6) Komisyonun uygun görüşü ve bu Yönergedeki usul ve esaslara uygun olmak kaydıyla 
+öğrenci isteğe bağlı olarak veya öğrenim gördüğü program kapsamında belirlenen staj 
+süresinden daha uzun süreli staj yapabilir. Bu fıkra kapsamındaki staj süreleri 
+kredilendirilebilir ancak mezuniyet kredisi hesabına dâhil edilmez. 
+
+(7) Komisyon veya alt komisyonlar, staj yapan öğrencileri staj bilgi formu, uygulamalı eğitim 
+dosyası ve önceden belirlenen kazanımlar doğrultusunda başarılı veya başarısız olarak 
+değerlendirir. Stajları başarısız olarak değerlendirilen öğrenciler, yeniden staj yapmak 
+zorundadır. 
+
+(8) Staj yapan öğrencilere ödenecek ücretler hakkında 3308 sayılı Kanununun 25 inci maddesi 
+uygulama. 
+
+ 
+
+(9) Staj yapan öğrenciler hakkında 5510 sayılı Kanunun 5 inci maddesinin birinci fıkrasının 
+(b) bendi uyarınca iş kazası ve meslek hastalığı sigortası uygulanır. Bu öğrencilerden 
+bakmakla yükümlü olunan kişi durumunda olmayanlar hakkında ayrıca genel sağlık sigortası 
+hükümleri uygulanır. Bu fıkra kapsamında ödenecek primler 5510 sayılı Kanunun 87 inci 
+maddesinin birinci fıkrasının (e) bendi uyarınca Üniversite tarafından karşılanır. 
+
+ 
+Uygulamalı ders 
+MADDE 17- (1) Uygulamalı dersin, ilgili olduğu dersin kapsamında ders programında 
+belirlenen gün ve saatlerde yaptırılması esastır. Ancak gerekli görülmesi halinde ders 
+programında belirtileri gün ve saatlerden farklı zamanlarda da uygulamalı ders yapılabilir. 
+
+ 
+(2) Uygulamalı ders için AKTS kredisi hesabı, ilişkili olduğu dersin AKTS kredisinin 
+hesaplanması kapsamında yapılır, ayrıca AKTS kredisi hesaplanmaz. 
+
+ 
+(3) Uygulamalı derse ait değerlendirmeler ilişkili olduğu ders kapsamında ilgili dersi veren 
+öğretim elemanı veya elamanları tarafından yapılır. 
+
+ 
+(4) Uygulamalı ders kapsamında uygulamalı eğitim yapan öğrencilere ücret ödenmez. 
+
+ 
+(5) Uygulamalı ders yapan öğrenciler 5510 sayılı Kanunun 6’ncı maddesinin birinci fıkrasının 
+(f) bendi kapsamında sigortalı sayılmazlar. 
+
+ 
+
+
+
+GEDİK2Work Programı 
+ 
+MADDE 18- (1) Gedik2Work, İstanbul Gedik Üniversitesi öğrencilerinin, Teknoloji Geliştirme 
+Bölgeleri (TGB) ’nde faaliyet gösteren ya da bünyesinde Ar-Ge faaliyetleri yapılan kurum ve 
+kuruluşlarda iş deneyimi elde etmeleri amaçlanarak sunulan yeni bir eğitim ve istihdam 
+programıdır. 
+ 
+(2) Bu programa göre; 2 farklı başvuru duyurusuna çıkılır. Şirket Başvuru Formu üzerinden TGB 
+şirketi olmaya hak kazanmış ya da Ar-Ge faaliyetleri yürüten kurum ve kuruluşların talepleri 
+toplanır. Stajyer Başvuru Formu üzerinden, bölüm fark etmeksizin bu programdan faydalanmak 
+isteyen öğrencilerin talepleri toplanır. Bu iki grupta bulunan şirketlerin talepleri ve öğrencilerin 
+sahip olduğu yetenekler göz önünde bulundurularak eşleştirilir. 
+ 
+(3) Eşleştirilen her şirket ve öğrenci kendi arasında bir ön görüşme yapar ve anlaşmaları dahilinde 
+staj süreci başlamış olur. Anlaşamamaları dahilinde ise şirketi ve öğrenciyi başvuru havuzunda 
+bulunan diğer taleplere yönlendirilerek süreç doğru eşleştirme ortaya çıkana kadar devam eder. 
+ 
+(4) Eşleşmeleri yapılan öğrenciler, SGK’nın üniversite tarafın karşılanabilmesi için bağlı olduğu 
+
+fakülte/yüksekokul sekreterliğine giderek süreci başlatabilirler. 
+ 
+
+(5) İşletmede Mesleki Eğitim hakkı kazanan ve eşleşmeleri yapılan öğrenciler, GEDİK2Work 
+programı kapsamında gerçekleştirdikleri stajı bu eğitimle denk saydırabileceklerdir. 
+ 
+
+GEDİK2Work Başvuru Şartları 
+ 
+MADDE 19- (1) Başvuracak olan şirketlerde aranan kriterler şöyledir: 
+ 
+
+a) Şirketin İstanbul’da bulunan Teknoloji Geliştirme Bölgelerinden birinde yer alması   
+ya da şirket bünyesinde Ar-Ge faaliyetlerinin yapılıyor olması. 
+
+ 
+(2) Başvuracak olan öğrencilerde aranan kriterler şöyledir: 
+ 
+
+ a) İstanbul Gedik Üniversitesi’nin önlisans veya lisans öğrencilerinden olması, 
+ 
+
+ b) Genel not ortalamasının (GNO) en az 2.00 olması. 
+ 
+
+DÖRDÜNCÜ BÖLÜM 
+Çeşitli ve Son Hükümler 
+
+ 
+Uygulamalı eğitim gruplarının belirlenmesi 
+MADDE 20- (1) Program veya bölümlerde işletmede mesleki eğitim veya staj kapsamında 
+oluşturulacak uygulamalı eğitim gruplarındaki öğrenci sayısı beşten az olamaz. Ancak program 
+veya bölümlerde uygulamalı eğitim yaptırılacak toplam öğrenci sayısının beşten az olması 
+durumunda bir uygulamalı eğitim grubu oluşturulabilir. 
+
+ 
+(2) Aynı uygulamalı eğitim grubundaki öğrenciler farklı işletmelerde, işletmede mesleki eğitim 
+veya staj yapabilir. 
+ 
+
+
+
+Sorumlu öğretim elemanının ders yükü 
+
+MADDE 21- (1) İşletmede mesleki eğitim kapsamında görevlendirilen sorumlu öğretim 
+elemanına sorumlu olduğu uygulamalı eğitim grubu sayısına bakılmaksızın haftalık azami beş 
+saat teorik ders yükü yüklenir. 
+
+(2) Staj kapsamında atanan sorumlu öğretim elemanına sorumlu olduğu uygulamalı eğitim 
+grubu sayısına bakılmaksızın haftalık iki saat uygulamalı ders yükü yüklenir. 
+
+ 
+İşletmenin değiştirilmesi 
+
+MADDE 22- (1) Öğrenci, uygulamalı eğitime başladıktan sonra komisyonun uygun görüşüne 
+binaen işletme değişikliği yapabilir. 
+
+ 
+Yurt dışında uygulamalı eğitim 
+
+MADDE 23- (1) Öğrenciler öğretim programlarını aksatmayacak şekilde, ders çizelgelerinde 
+yer alan işletmede mesleki eğitim veya staj uygulamalarını komisyonun uygun görüşüne 
+binaen yurt dışında yapabilirler. 
+
+ 
+(2) İşletmede mesleki eğitim veya stajını yurt dışında tamamlayan öğrenciler, uygulamalı 
+eğitim çalışmalarına ilişkin belgelerini ve uygulamalı eğitim dosyasını komisyona teslim eder. 
+Bu kapsamdaki uygulamalı eğitimlere ilişkin ölçme ve değerlendirme işlemleri bu Yönergenin 
+ilgili hükümleri doğrultusunda yürütülür. 
+
+ 
+(3) Yurt dışında uygulamalı eğitim yapacak öğrencilerin sigortalanması amacıyla sigortacılık 
+alanında faaliyet gösteren yerli veya yabancı kurum ve kuruluşlara ödenecek primler Üniversite 
+tarafından karşılanmaz. 
+ 
+Önceki uygulamalı eğitimlerin tanınması 
+MADDE 24- (1) Yatay ve dikey geçiş yoluyla gelen öğrencilerin önceki eğitim kurumlarında 
+yaptıkları işletmede mesleki eğitim ve stajlarının geçerliliği ilgili intibak komisyonu tarafından 
+değerlendirilerek karara bağlanır. 
+
+ 
+(2) Öğrenim gördüğü program ile ilgili bir işte çalışmış veya çalışmakta olan öğrenciler, en az 
+kesintisiz altı aylık çalışma sürelerini ve unvanlarını belgelendirmek koşuluyla işletmede mesleki 
+eğitim veya staj uygulaması kapsamında önceki öğrenmelerin tanınması için başvuruda 
+bulunabilir. Başvurular güz yarıyılı başlangıcını takip eden 45 iş günü içerisinde 
+fakülte/yüksekokul/meslek yüksekokulu staj koordinatörlüğüne yapılmalıdır. İlgili intibak 
+komisyonu söz konusu başvuruları inceleyerek karar verir. İntibak komisyonunun hakkında 
+olumlu karar verdiği öğrenciler için bu Yönergenin ilgili hükümleri doğrultusunda sadece 
+ölçme ve değerlendirme işlemleri yürütülür. 
+ 
+Diğer hükümler 
+MADDE 25- (1) Komisyon, uygulamalı eğitimlere ilişkin hususlar ile bu kapsamda 
+kullanılacak formları bu Yönerge esaslarına uygun olarak belirler ve resmî internet sitesinde 
+yayımlar. 
+
+ 
+(2) Açık ceza infaz kurumlarında hükümlü olup aynı zamanda Üniversitede öğrenci olanların 
+uygulamalı eğitimlerine ilişkin kurallar, hükümlü bulunulan durumun görüşü de alınarak 
+Üniversite tarafından belirlenir. 
+
+ 
+ 
+
+
+
+Hüküm bulunmayan haller 
+
+MADDE 26- (1) Bu Yönergede hüküm bulunmayan hallerde ilgili mevzuat hükümleri uygulanır. 
+ 
+Yürürlük ve Yürütme 
+
+MADDE 27- (1) Bu Yönerge; İstanbul Gedik Üniversitesi Senatosunda kabul edildiği tarihte 
+yürürlüğe girer. 
+
+ 
+(2) Bu Yönerge hükümlerini İstanbul Gedik Üniversitesi Rektörü yürütür.

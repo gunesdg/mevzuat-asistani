@@ -1,0 +1,218 @@
+﻿T.C. 
+
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+KURUMSAL AKADEMİK ARŞİV SİSTEMİ VE AÇIK ERİŞİM YÖNERGESİ 
+
+ 
+
+Amaç  
+
+Madde 1- (1) Bu yönergenin amacı, İstanbul Gedik Üniversitesinde oluşturulan kurumsal 
+akademik arşiv sistem aracılığı ile üniversite bünyesinde üretilen akademik çalışmaların ulusal 
+ve uluslararası standartlara uygun olarak açık erişim ilkeleri çerçevesinde listeleme 
+sistemlerinde derlenmesini ve korunmasını sağlayarak bu çalışmalara internet aracılığı ile telif 
+haklarına uygun bir şekilde kullanıcıların serbest ve ücretsiz olarak erişimini kolaylaştırıp buna 
+ilişkin usul ve esasları düzenlemektir. 
+
+(2) Standartlara (Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü) uygun Kurumsal 
+Akademik Arşiv Sistemi kurarak ulusal/uluslararası veri harmanlama sistemlerine veri girişi 
+sağlayıp sürdürülebilir süreçler ve işlemler geliştirmek. 
+
+Kapsam 
+
+Madde 2- (1) Bu yönerge, İstanbul Gedik Üniversitesi tarafından doğrudan ya da dolaylı olarak 
+desteklenen ve İstanbul Gedik Üniversitesi Mensupları tarafından gerçekleştirilen tüm 
+akademik çalışmaları kapsar. İstanbul Gedik Üniversitesi mensuplarının Gedik Üniversitesi 
+dışında gerçekleştirdikleri çalışmaları istenirse bu arşivde saklanabilir. 
+
+   Kurumsal Akademik Arşivin içeriğini oluşturan materyaller şu şekildedir: Ulusal ve 
+uluslararası bilimsel dergilerde yayımlanmış veya yayımlanma aşamasında olan 
+makaleler, kitaplar, kitap içinde yayımlanmış bölümler, yüksek lisans tezleri, doktora 
+tezleri, bildiriler, sunumlar, proje çalışmaları ve çıktıları, raporlar, ders materyalleri ve 
+çıktıları, ödüllü proje ve çalışmalar, patentler, afiş, video kaydı, vb. 
+
+Dayanak   
+
+Madde 3- (1) Bu yönerge, 2547 sayılı Yükseköğretim Kanunu’nun 4/c, 12/c, 42/c ve 42/d 
+maddelerine dayanılarak hazırlanmıştır. 
+
+Tanımlar 
+
+Madde 4- Bu yönergede adı geçen;  
+
+a) İstanbul Gedik Üniversitesi Mensubu: İstanbul Gedik Üniversitesi öğretim elemanlarını, 
+idari personelini ve öğrencilerini,  
+
+b) Kütüphane: İstanbul Gedik Üniversitesi Kütüphane ve Dokümantasyon Daire Başkanlığını,  
+
+c) Arşivleme: Akademik çalışmaların Kurumsal Akademik Arşiv sisteminde depolama 
+sürecini, 
+
+
+
+d) Kişisel Arşivleme: İstanbul Gedik Üniversitesi mensubunun bilimsel katkı sağladığı 
+çalışmasını akademik arşiv sisteminde arşivlemesi sürecini, 
+
+e) İvedi Arşivleme/Opsiyonel Erişim: Akademik çalışmaların hakem denetiminden geçmiş 
+biçimlerinin ivedilikle akademik arşiv sisteminde arşivlenme ve erişime açılma sürecini, 
+
+f) Açık Erişim: Araştırmacıların, kamu kaynakları ile üretilmiş bilimsel yayınların tam 
+metinlerine finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla 
+ücretsiz erişebilmelerini, 
+
+g) Kurumsal Akademik Arşiv Sistemi: İstanbul Gedik Üniversitesi bünyesinde üretilen bilimsel 
+çalışma ve araştırma çıktılarının, kamuya açık internet aracılığıyla telif haklarına uygun olarak 
+kullanıcının yayınlara serbest ve ücretsiz erişebilme hizmetlerinin bütününü,  
+
+h) Akademik Arşiv: Arşivlenen akademik çalışmaların merkezi olarak harmanlanmasını ve açık 
+erişime sunulduğu sistemleri,  
+
+i) Üst Veri: Depolanan yayının tanımlanması, izlenmesi, kullanılması ve yönetilmesi için 
+kullanılan tanımlayıcıları,  
+
+j) Ambargo: Araştırma sonuçlarının telif, ulusal güvenlik, patent gibi gerekçelerle belli bir süre 
+erişime kapalı olmasını,  
+
+k) Depolama: Araştırma çıktılarının, bilgisayar bileşenlerinden oluşan ve kayıt ortamı dijital 
+verileri korumak için kullanılan bütünü,  
+
+l) ORC-ID (Open Researcher and Contributor ID): Bilimsel araştırmacı tanılama sistemi için 
+kullanılan kimlik kodunu, 
+
+m) Akademik Çalışma: İstanbul Gedik Üniversitesi mensupları tarafından oluşturulan araştırma 
+çıktıları, makaleler, yüksek lisans ve doktora tezleri, rapor, kitap, kitap bölümleri veya diğer 
+yayınların ön baskısı, son baskısı ya da yayıncı sürümü, fon sağlayıcı kuruluşlarca desteklenen 
+proje çıktıları, İstanbul Gedik Üniversitesi bünyesinde düzenlenen bilimsel içerikli seminer ve 
+konferanslar gibi yaptıkları faaliyetler sonucu ortaya çıkan tüm çalışmaları, 
+
+ n) Adres: İstanbul Gedik Üniversitesi mensuplarının yapacakları ulusal ya da uluslararası 
+yayınlarda İstanbul Gedik Üniversitesi adresini ve fakültesini tek biçim şeklinde kullanılmasını 
+ifade eder. 
+
+Kurumsal Akademik Arşiv Sisteminde Yetki, Görev, Haklar ve Sorumluluklar 
+
+Madde 5- (1) Mensuplar, akademik çalışmaların uzun dönemli derlenmesi ve korunması 
+konusunda aşağıdaki koşulları kabul eder.  
+
+a) İstanbul Gedik Üniversitesi mensuplarının, tüm akademik çalışmaları Kurumsal Akademik 
+Arşiv Sisteminde derlenir, düzenlenir ve korunarak depolanır. Kurumsal arşivin 
+yönetilmesinden ve yayınların arşivlenmesinden kütüphane sorumludur, yazarlar 
+üniversite adresli yayınlarını Kütüphane ve Dokümantasyon Daire Başkanlığı’na 
+bildirmekle yükümlüdür. 
+
+
+
+b) İstanbul Gedik Üniversitesi mensupları yayınlarının telif haklarını kendilerinde bırakabilir 
+ya da yayınlarına en geniş erişim hakkı sağlayacak (örneğin Creative Commons - CCBY) 
+lisansları yayıncılara teklif edebilirler. 
+
+c) Akademik çalışmaların tam metinlerinin depolama sırasında ya da daha sonra mümkün olan 
+en kısa zamanda erişime açılması şarttır. Yayıncı sınırlaması nedeniyle hemen erişime 
+açılmayan yayınlar olması durumunda depolama şartı değişmez ama yayıncının ambargo 
+süresi dolana kadar yayınlar erişime kapatılır. Akademik Arşiv Sistemindeki sınırlı erişim 
+yayınlara erişim izni verme hakkı yayının yazarına aittir. 
+
+d) İstanbul Gedik Üniversitesi mensupları, bilimsel çalışmalarının açık arşivde yayımlama-
+erişim ve koruma prensiplerine uygun şekilde depolanacağını kabul eder. 
+
+e) İstanbul Gedik Üniversitesi yüksek lisans ve doktora tezleri kabul edildikten sonra, en geç 
+bir ay içerisinde Kurumsal Akademik Arşiv Sisteminde arşivlenmektedir. 
+
+  f) İstanbul Gedik Üniversitesinin birden fazla mensubu tarafından yayımlanmış çok yazarlı 
+çalışmalarda kaynağın arşivlenmesi için bildirim sorumluluğu başyazara aittir. 
+
+ g) İstanbul Gedik Üniversitesi Akademik / Kurumsal Arşiv Sistemine bilimsel çalışmaların 
+yüklenmesi ve isim benzerliği karmaşıklığının önüne geçilmesi için “Researcher ID / ORC-
+ID” kullanılması gerekmektedir. 
+
+ h) İstanbul Gedik Üniversitesi Kurumsal Akademik Arşiv Sistemine yüklenen yayınlar, 
+Kütüphane ve Dokümantasyon Daire Başkanlığı’nın yazar, yayınevi, telif hakları incelemesi 
+ve vereceği onayın ardından kamuya açık internet üzerinden erişime açılır. 
+
+ i) Yazarın yayıncılarla yaptığı anlaşmalar ve kişisel arşivleme seçenekleri göz önüne 
+alındığında çalışmalara erişim, Kamuya Açık Erişim ve Ambargo Süresi Sonunda Açık 
+Erişim (ambargo süresi 12 ayı geçemez) olmak üzere iki başlıkta uygulanacaktır. Yayıncı 
+kuruluşun kamuya açık erişime izin vermediği veya ambargolu durumlarda, yayının 
+bibliyografik künyesi ve veri tabanındaki URL adresinin verilmesi zorunludur. 
+
+Kütüphane ve Dokümantasyon Daire Başkanlığı 
+
+Madde 6- (1) Kütüphane, Kurumsal Akademik Arşiv ve Açık Erişimin yönetim ve iş akış 
+sürecinden sorumludur. Yayınların Arşiv sistemin girişinin yapılması ve arşivlenmesi işlemleri 
+kütüphane tarafından yürütülür. 
+
+(2) Kütüphane ve Dokümantasyon Daire Başkanlığı, İstanbul Gedik Üniversitesi mensuplarını 
+Kurumsal Akademik Arşivden haberdar etmek amacıyla bilgilendirme içerikli rehberler 
+hazırlama, gerekli tanıtım ve bilgilendirme çalışmaları yapmaktan sorumludur. 
+
+(3) Aynı zamanda süreçlerin iyileştirilmesi ve sürdürülebilmesi kapsamında diğer üniversite 
+veya kurum/kuruluşlarla anlaşma ve iş birliği çalışmalarını yürütür. 
+
+ 
+
+ 
+
+
+
+Lisansüstü Eğitim Enstitü Müdürlükleri ve Fakülteler 
+
+Madde 7- (1) Fakülte temsilcileri, fakültelerinde yapılan bilimsel çalışmaların Kurumsal 
+Akademik Arşiv Sisteminde arşivlenmesi, korunması ve telif hakları doğrultusunda açık 
+erişime sunulması için gerekli bilgilendirmeyi yapar. 
+
+(2) Enstitüler lisansüstü tezlerin Akademik Arşiv Sisteminde depolanması ve telif hakkına 
+uygun olarak açık erişime sunulması için gerekli izin belgelerini imzalatarak elektronik 
+kopyalarını teslim alır. Enstitü Müdürlükleri imzalı form ile belgelerin elektronik kopyalarını 
+en geç 10 iş günü içerisinde Kütüphane ve Dokümantasyon Daire Başkanlığına gönderir. 
+
+Bilgi İşlem Daire Başkanlığı 
+
+Madde 8- (1) İstanbul Gedik Üniversitesi Bilgi İşlem Daire Başkanlığı açık erişim ve kurumsal 
+arşivin kurulmasında aktif rol alarak her türlü elektronik ortam güvenliğini sağlamakla 
+yükümlüdür. Kurumsal Akademik Arşiv sistem güncellemeleri, bilişim güvenliğinin 
+sağlanması, ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerinde 
+Kütüphaneye teknik destek verir. 
+
+Yayımlama ve Yararlanma Hakkı 
+
+Madde 9- (1) Akademik Arşiv Sisteminin bilgi kaynaklarını yayımlama ve erişim hakkı 
+aşağıda belirtilen koşullarda gerçekleştirilir: 
+
+a) Kurumsal Akademik Arşivdeki yayınların tam metinlerine serbest erişim, yazarın 
+kararına ve yayının telif hakkı durumuna bağlıdır. 
+
+b) İstanbul Gedik Üniversitesi Akademik Kurumsal Arşiv Sisteminde yer alan bilgi 
+kaynakları kullanıldığında, kullanan kişi tarafından kaynak gösterilmesi bilimsel etik 
+açısından gerekli ve zorunludur. 
+
+c) Telif hakkı üçüncü kişi veya kurumlarda olan İstanbul Gedik Üniversitesi adresli çıkan 
+yayınlar, telif hakkı süreç ve koşullarına göre Kurumsal Akademik Arşiv Sisteminde 
+arşivlenir. 
+ 
+
+Açık Erişim Komisyonu 
+
+Madde 10- (1) İstanbul Gedik Üniversitesi Açık Bilim Komitesi: 
+
+a) Rektör veya görevlendireceği Rektör Yardımcısı, 
+b) Senato Temsilcisi, 
+c) Fakülte Temsilcileri, 
+d) Bilgi Sistemleri ve Teknolojileri Daire Başkanı, 
+e) Kütüphane ve Dokümantasyon Daire Başkanından oluşur. 
+
+(2) Komisyon, gerekli gördüğü hallerde politikayı revize etmekten sorumludur. Öneri ve 
+görüşler İstanbul Gedik Üniversitesi Rektörlüğü’ ne sunulur. 
+
+ 
+
+
+
+Yürürlük 
+
+Madde 11- (1) İstanbul Gedik Üniversitesini Senatosunun oy çokluğu kabulü ve onayı ile 
+onaylandığı tarihten itibaren yürürlüğe girer. 
+
+Yürütme 
+
+Madde 12- (1) Bu yönergeyi İstanbul Gedik Üniversitesi Rektörü yürütür.

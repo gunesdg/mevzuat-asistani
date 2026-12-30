@@ -1,0 +1,490 @@
+﻿T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+BİRİNCİ BÖLÜM 
+
+Amaç, Kapsam, Dayanak, Tanımlar ve Kısaltmalar 
+Amaç  
+
+Madde 1 - Bu yönergenin amacı, İstanbul Gedik Üniversitesinde üretilen bilgi ve teknolojinin uygulamaya 
+dönüştürülerek ticarileştirilmesine, üniversite ile sanayi arasında işbirliği oluşturulmasına, mevcut işbirliklerinin 
+geliştirilmesine, sanayinin ihtiyaç duyduğu bilgi ve teknolojinin üniversitede üretilmesine yardımcı olmak, yeni 
+proje fikirlerini ve fon imkânlarını duyurmak, patent ve faydalı model başvurularının yapılması, izlenmesi, 
+sürdürülmesi ve girişimcilik ekosisteminin geliştirilmesine katkı sağlamak üzere ‘İstanbul Gedik Üniversitesi 
+Teknoloji Transfer Ofisi’nin yapısı, organları, çalışma şekli, görevleri, yetki ve sorumlulukları ile hedeflerine 
+ilişkin esasları düzenlemektir.  
+
+Kapsam 
+
+Madde 2 - Bu yönerge, ulusal bilim, teknoloji ve yenilik stratejisi kapsamında bilimsel araştırma, geliştirme ve 
+hayat boyu öğrenme kapsamındaki yurt içi ve yurt dışı desteklerin tek bir çatı altında toplanıp, ulusal ve 
+uluslararası bilimsel araştırma ve geliştirme destek fırsatlarının üniversite paydaşlarına duyurulması, bilimsel 
+araştırmaların teşvik edilmesi ile üniversitede geliştirilen projelerin yatırımcılara tanıtılarak, proje çıktılarının 
+lisanslanması ve ticarileştirilmesi amacıyla mali, idari ve hukuki destek verilmesi konularındaki tüm faaliyetlerin 
+yürütülmesine ilişkin hükümleri kapsar.  
+
+Dayanak 
+
+Madde 3 - 2547 sayılı Yükseköğretim Kanunu 32. maddesi, 2809 sayılı Yükseköğretim Kurumları Teşkilat 
+Kanunu, 6769 sayılı Sınai Mülkiyet Kanunu, Sınai Mülkiyet Kanununun Uygulamasına Dair Yönetmeliği, 
+Yükseköğretim Kurumları Teknoloji Transfer Ofisi Yönetmeliği (7/12/2017-30263 sayılı Resmi Gazete), İstanbul 
+Gedik Üniversitesi Bilimsel Araştırma Projeleri (BAP) hakkındaki mevzuat bu yönergenin dayanağını oluşturur.  
+
+Tanımlar ve Kısaltmalar 
+
+Madde 4 - Bu yönergede geçen;  
+
+a) Akademik Birimler: Üniversitenin; Fakültelerini, Enstitülerini, Meslek Yüksek Okullarını, Araştırma ve 
+Uygulama Merkezlerini ve Rektörlüğe Bağlı Bölümlerini,  
+
+b) Ar-Ge: Araştırma ve Geliştirme ile ilgili faaliyetleri, 
+
+c) TTO: Yüksek Öğretim Kurumu’nun 7 Aralık 2017 tarihli 30263 sayılı Resmi Gazete’de yayınlanan 
+yönetmelikte tarif edilen Teknoloji Transfer Ofisi’ni, 
+
+d) İGÜNTTO A.Ş.: İstanbul Gedik Üniversitesi Teknoloji Transfer Ofisi Anonim Şirketi’ni, 
+
+e) Senato: İstanbul Gedik Üniversitesi Senatosunu, 
+
+f) Kuruluş: Üniversite’den veya İGÜNTTO A.Ş.’den danışmanlık almak isteyen şirket, vakıf, kamu idaresi 
+vb. tüzel kişilik, 
+
+g) İç Paydaş: Üniversite öğretim elemanlarını, üniversitenin teknik ve idari personelini, öğrencilerini ve 
+mezunlarını, 
+
+h) Dış Paydaşlar: Ulusal ve uluslararası özel/kamu sektörünü, küçük-orta-büyük işletmeler ve kurumları, 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+meslek temsilciliklerini, diğer yükseköğretim kurumlarını, 
+
+i) Üniversite Personeli: Üniversite bünyesinde çalışan ve dışarıya danışmanlık hizmeti verecek olan öğretim 
+elemanını (2547 sayılı Kanunun 3. Maddesinin birinci fıkrasının (1) bendinde tanımlanan öğretim 
+elemanlarını ve 31. Maddesindeki öğretim görevlileri), teknik, idari personelini ve uzmanlarını, 
+
+j) Danışmanlık Hizmeti: Kuruluşun talep ettiği ve üniversite personeli ile üzerinde ayrıntılı mutabakat 
+sağladıkları işi, 
+
+k) Danışmanlık Sözleşmesi: Üniversite bünyesinde çalışan üniversite personeli tarafından verilecek 
+danışmanlık hizmetinin kapsamını, hizmetin veriliş yerini ve şeklini, hizmetin süresini, bütçesini vb. 
+bilgileri içeren ve ilgili kuruluş ile İGÜNTTO A.Ş. arasında imzalanan sözleşmeyi,  
+
+l) MİDB: Mali İşler Daire Başkanlığı’nı, 
+
+m) Proje: Bu yönerge kapsamında “n, o, p, q ve r” şıklarında tamamlanan tüm projeleri, 
+
+n) Sanayi Kontratlı Projeler: Ulusal ve yabancı sanayi kuruluşları tarafından fonlanarak desteklenen kontratlı 
+araştırmaları, 
+
+o) Ulusal Projeler: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK), Cumhurbaşkanlığı 
+Strateji ve Bütçe Başkanlığı, Sanayi Tezleri (SAN-TEZ), Türkiye İş Kurumu (İŞKUR), Küçük ve Orta 
+Ölçekli Sanayiyi Geliştirme ve Destekleme İdaresi (KOSGEB), Türkiye Teknoloji Geliştirme Vakfı 
+(TTGV), Kırsal Kalkınma Yardımlarının Desteklenmesi Programı (KKYDP), Türkiye Sağlık Enstitüleri 
+Başkanlığı (TÜSEB), Kalkınma Ajansları ve Belediyeler tarafından desteklenen projeler, Bakanlık destekli 
+projeler, Farabi vb. ulusal kaynaklı projeleri, 
+
+p) Uluslararası Projeler: Hayat boyu öğrenme dahil AB fonlarından desteklenen tüm projeler ile Avrupa 
+Araştırma Koordinasyon Ajansı (EUREKA), Bilimsel ve Teknik Araştırma Alanında Avrupa İş Birliği 
+(COST), Uluslararası Genetik Mühendisliği ve Biyoteknoloji Araştırma Merkezi (ICGEB), Ulusal Bilim 
+Kurumu (NSF), Ekonomik İş Birliği ve Kalkınma Örgütü (OECD), Gıda ve Tarım Örgütü (FAO), Ulusal 
+Sağlık Kurumu (NIH), EUROSTAR, Dünya Sağlık Örgütü (WHO) vb. dış kaynaklı uluslararası projeleri, 
+
+q) Üniversite Projeleri: İstanbul Gedik Üniversitesi BAP veya diğer birimler tarafından fonlanan projeler ile 
+İstanbul Gedik Üniversitesi’nde iş dünyası tarafından fonlanan projeleri,  
+
+r) Üniversite-Sanayi İş Birliği Projeleri: Ulusal ve uluslararası sanayi kuruluşları tarafından fonlanan kontratlı 
+projeleri, danışmanlık ve endüstriyel hizmet projelerini, 
+
+s) Mütevelli Heyeti: İstanbul Gedik Üniversitesi’nin Mütevelli Heyetini, 
+
+t) ÜYK: Üniversite Yönetim Kurulunu, 
+
+u) Kuluçka Merkezi: İstanbul Gedik Üniversitesi Kuluçka Merkezi’ni, 
+
+v) Üniversite: İstanbul Gedik Üniversitesi’ni ifade etmektedir.  
+
+ 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+ 
+
+ 
+
+İKİNCİ BÖLÜM 
+İstanbul Gedik Üniversitesi Teknoloji Transfer Ofisi Yapısı, Yönetim Organları ve Görevleri 
+
+ 
+
+TTO’nun Yapısı 
+
+Madde 5 – (1) İGÜNTTO A.Ş. ; Üniversite çalışanları tarafından yürütülen veya ortak olunan projelerin başvuru, 
+yönetimi ve ticarileşme süreçlerine yasal, idari, teknik ve bütçe konularında hizmetleri vermek ve ilgili birimleri 
+koordine etmek,  
+
+(2) Üniversitenin ticari olarak kurum dışı vereceği tüm danışmanlık hizmetlerini tek elden koordine etmek üzere 
+Rektörlüğe bağlı olarak kurulmuş birimi ifade eder. 
+
+Yönetim Organları 
+
+Madde 6 
+
+a) Başkan: Rektör veya Rektör tarafından belirlenen Rektör Yardımcısı 
+
+b) TTO Müdürü: İGÜNTTO A.Ş. tam zamanlı çalışanlarından İGÜNTTO A.Ş. Yönetim Kurulu tarafından 
+atanan kişi  
+
+c) TTO Koordinatörü: Rektör tarafından görevlendirilen kişi 
+
+d) Kuluçka Merkezi Sorumlusu: Rektör tarafından görevlendirilen öğretim elemanı veya hizmet alımı yoluyla 
+istihdam edilen personel 
+
+e) Yönetim Kurulu: İGÜNTTO A.Ş. Yönetim Kurulu  
+
+Teknik ve İdari Personel 
+
+Madde 7 – İGÜNTTO A.Ş.’nin akademik, teknik ve idari personel ihtiyacı, usulüne göre, Rektörlük tarafından 
+görevlendirilecek tam zamanlı ya da stajyer personel veya 2547 Sayılı Kanunun 13/b maddesi gereği Rektör 
+tarafından görevlendirilecek personel ile karşılanır. Gerek görüldüğü alanlarda hizmet alımı ile de personel 
+çalıştırabilir. 
+
+Başkan 
+ 
+Madde 8 – İGÜNTTO A.Ş. başkanlığını Rektör veya Rektör tarafından görevlendirilen Rektör Yardımcısı, 
+yürütür. Başkan gerektiğinde kendisine İGÜNTTO A.Ş. yönetim kurulundan en fazla iki yardımcı atayabilir. 
+
+Başkanın Görevleri  
+ 
+Madde 9 - Başkan, 
+ 
+
+a) İGÜNTTO A.Ş.’nin temsil edilmesi, 
+
+b) İGÜNTTO A.Ş.’nin çalışmalarının düzenlenmesi, 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+c) İGÜNTTO A.Ş. kurullarının toplantıya çağırılması, 
+
+d) İGÜNTTO A.Ş.’nin ve Üniversitede yürütülen projeler sürecinde görev alan tüm birimlerin, 
+komisyonların, kurulların, proje gruplarının ve idari personelin düzenli ve etkin çalışmasının sağlanması ile 
+görevlidir. 
+
+TTO Müdürü 
+
+Madde 10 – İGÜNTTO A.Ş. Yönetim Kurulu, TTO tam zamanlı çalışanlarından birini TTO müdürü olarak atar. 
+TTO müdürü olarak atanacak çalışanın en az lisans mezunu ve TTO süreçleri ile ilgili en az beş (5) yıl deneyimli 
+olması gerekir. TTO müdürü, oy hakkı bulunmaksızın Yönetim Kurulu toplantılarına katılır. 
+
+TTO Müdürünün Görevleri 
+
+Madde 11 – TTO Müdürü, 
+
+a) İGÜNTTO A.Ş.’nin temsil edilmesi, 
+
+b) İGÜNTTO A.Ş. Yönetim Kurulu kararlarının bu yönerge çerçevesinde uygulanması, 
+
+c) İGÜNTTO A.Ş. Yönetim Kurulu kararları doğrultusunda İGÜNTTO A.Ş.’nin kısa süreli, bir (1) yıllık ve 
+uzun süreli çalışma planlarının ve/veya programlarının hazırlanması, 
+
+d) İGÜNTTO A.Ş. çalışma gruplarının kurulması ve temsilcilerinin atanma önerisinde bulunmak, 
+
+e) İGÜNTTO A.Ş. modül liderlerine çalışma programları ve raporlarını hazırlatmak, 
+
+f) İGÜNTTO A.Ş.’nin bütçesinin hazırlanması, 
+
+g) İGÜNTTO A.Ş.’nin onaylanmış bütçesinin gelir ve gider planlarının hazırlanması, 
+
+h) Tüm proje sözleşmelerinin takibi, 
+
+i) İGÜNTTO A.Ş.’nin yıllık faaliyet raporlarının takibi ile görevlidir. 
+
+TTO Koordinatörü 
+
+Madde 12 - TTO Koordinatörü, Rektör tarafından görevlendirilen kişidir. 
+
+TTO Koordinatörünün Görevleri 
+
+Madde 13 – TTO Koordinatörü, 
+
+a) Yürütme Kurulu toplantılarının gündemini oluşturmak ve kararlarının takibini yapmak  
+
+b) TTO’nun bir yıllık çalışma programının hazırlanmasında ve uygulanmasında koordinasyonun sağlanması,  
+
+c) TTO faaliyetlerinin başarılı şekilde yürütülmesi için her türlü koordinasyonu ve iletişimi sağlamak,  
+
+d) TTO’nun yıllık faaliyet raporlarının TTO Başkanına sunulması, 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+e) TTO ve bağlı birimleri, komisyonları, kurulları, proje grupları ve idari personelin düzenli ve etkin 
+
+çalışmasının sağlanması konusunda Başkan’a destek verilmesi, 
+
+f) Yönetim ve deneyimlerin paylaşımını da içeren proje yönetimi eğitimlerinin yönlendirilmesi, 
+
+g) Ulusal ve uluslararası araştırma fonları ve çağrılar hakkında bilgilendirme, fonlara ulaşım, ortak bulma, 
+proje oluşturma ve geliştirme, hazırlama, bütçeleme, başvuru ve yürütülmesi hakkında eğitim ve 
+danışmanlık hizmetlerinin koordinasyonunun sağlanması ile görevlidir. 
+
+Yönetim Kurulu 
+
+Madde 14 - TTO'nun karar organı Yönetim Kurulu’dur. Yönetim Kurulu Başkanlığını, TTO Başkanı yapar. TTO 
+Yönetim Kurulu Başkan ile birlikte en az altı (6) üyeden oluşur. Üyeler Rektör tarafından üç (3) yıllık dönem için 
+görevlendirilir. Süresi tamamlanan üyeler tekrar görevlendirilebilir. İki (2) dönemden fazla üyelik yapılamaz. İstifa, 
+emeklilik ve benzeri sebeplerle ayrılan üyenin yerine aynı usulle yeni üyeler seçilir. Seçilen üye kalan süreyi 
+tamamlar. TTO Yönetim Kurulu Başkanı, Rektör veya araştırmadan sorumlu Rektör Yardımcısıdır. Yönetim 
+Kurulu üyelerinin görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde Rektör’ün 
+önerisi üzerine Senato tarafından görev süreleri dolmadan görevden alınabilir. 
+
+Yönetim Kurulunun Görevleri 
+
+Madde 15 – Yönetim Kurulu, 
+
+a) TTO’nun üniversite içerisinde, fakülteler, enstitüler, meslek yüksek okulu, bölümler, akademisyenler, 
+öğrenciler ve sanayi arasında tanıtımına katkı sağlamak, 
+ 
+
+b) TTO’nun faaliyetlerini etkinleştiren alt birimlerin kurulmasını ve işleyişi prensiplerinin belirlenmesini 
+sağlamak, 
+ 
+
+c) Üniversitenin araştırma politika ve hedeflerinin belirlenmesi ve güncellenmesi için öneriler geliştirmekle 
+görevlidir. 
+
+Kurulun Karar Alma Süreci 
+
+Madde 16 
+
+a) Yönetim Kurulu, başkanın çağrısı ile toplanır. Ayrıca belirlediği paydaşların temsilcilerinin de katıldığı 
+genişletilmiş toplantılar düzenleyebilir. 
+
+b) TTO Yönetim Kurulu, üye tam sayısının salt çoğunluğu ile toplanır, toplantıya katılan kişi sayısının 
+yarısından bir fazlası ile karar alır. Oylama açık usulle yapılır. Oyların eşit çıkması halinde başkanın 
+bulunduğu tarafın kararı geçerli olur. 
+
+c) Başkan yardımcıları Yönetim Kurulunda olmaması durumunda oy kullanamaz. 
+
+d) Genişletilmiş toplantılarda paydaşların oy hakkı bulunmaz. Paydaşlar tavsiyelerde bulunabilirler. 
+
+ÜÇÜNCÜ BÖLÜM 
+
+Komisyonlar, Proje Grupları, Projelerin Ticarileştirilmesi ve Danışmanlık Hizmeti 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+Komisyonlar ve Proje Grupları 
+
+Madde 17 - TTO, ihtiyaç duyması halinde, proje araştırma, geliştirme ve eğitim çalışmaları gibi faaliyetleri iş 
+bölümü çerçevesinde yürütmek üzere Yönetim Kurulunun kararı ve Rektörün onayı ile kendi çalışma alanlarında 
+Araştırma ve Uygulama Komisyonları, Birimleri ve Proje Grupları kurabilir. 
+
+Kuluçka Merkezi 
+
+Madde 18 - Yenilikçi yönü olan fikirlerin ticari değeri olan bir ürüne çevrilmesi ve ticarileştirilmesi konularında 
+destek hizmetleri sunan İstanbul Gedik Üniversitesi Kuluçka Merkezi bünyesinde şirketleşme talebi olan öğrenci 
+ve öğretim üyelerinin taleplerinin alınması, değerlendirilmesi, destek verilmesi uygun görülen girişimcilerin 
+şirketleşme süreçlerinin başlatılması, takibi ve ortaklık sözleşmelerinin düzenlenmesini yürütür. 
+
+Projelerin Ticarileştirilmesi 
+
+Madde 19 - TTO projelerin ticarileştirilmesi kapsamında aşağıdaki faaliyetlerde bulunur: 
+
+a) Ticarileştirilme potansiyelli projelerin seçilmesi ve iş planlarının hazırlanması, 
+
+b) Araştırma sonuçlarından patent, faydalı model çıkma potansiyeli ve farkındalığı konularında bilgilendirme 
+toplantılarının yapılması, 
+
+c) Ticarileştirilme potansiyeli olan araştırma sonuçlarının ve patentlerin ilgili yerli, yabancı paydaşlara 
+tanıtılması, ikili görüşmelerin düzenlenmesi, 
+
+d) Üniversitenin Sınai ve Fikri Mülkiyet Hakları Politikasının oluşturulması ve yürütülmesi. Patent haklarının 
+üniversite ve buluş sahibi arasında nasıl düzenleneceği ayrı bir yönerge ile tanımlanır. 
+
+ 
+Danışmanlık Hizmeti 
+ 
+Madde 20 - Danışmanlık hizmetinin hazırlığı, danışmanlık sözleşmesi ve sürecin takibini kapsayacak şekilde 
+İGÜNTTO A.Ş. tarafından denetlenir ve yürütülür. 
+
+Danışmanlık Hizmeti Sunma Kriterleri 
+
+Madde 21 - Üniversite personelinin danışmanlık hizmeti verebilmesi için; 
+
+(1) Kuruluş tarafından danışman talep yazısı ile başvuru yapılmalıdır. 
+
+(2) Danışmanlık hizmeti vermek isteyen üniversite personeli vereceği danışmanlık hizmetine dair temel bilgileri 
+belirtmek üzere danışmanlık hizmeti onay formunu doldurur ve TTO’ya iletir. 
+
+(3) TTO, danışmanlık hizmet onay formunda belirtilen bilgileri dikkate alarak ilgili üniversite personeli ve vereceği 
+hizmetin ilgili fakültenin bölümüne sunar. Bölüm, danışmanlık hizmet kriterlerine uygunluğu konusunda inceleme 
+yapar ve bölüm kurulu onayına sunar.  
+
+(4) İlgili fakültenin bölüm kurulu, üniversite personelinden İGÜN’deki görev ve sorumluluklarını aksatmayacağına 
+dair onay aldıktan sonra Bölüm Kurulu onay formunu danışmanlık hizmeti için ilgili dekanlığa sunarak kabul 
+edilmesi takdirde Dekanlık Yönetim Kurulu onay yazısı alınır. 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+(5) Bölüm ve Dekanlığın onayı sonrası danışmanlık hizmeti için Üniversite Yönetim Kurulu’na sunulur ve kabul 
+edilmesi halinde Üniversite Yönetim Kurulu onay yazısı alınır. Karar üniversite personelinin görev yaptığı birime, 
+MİDB’e ve Personel Daire Başkanlığına iletilir. 
+
+(6) Danışmanlık hizmeti için İGÜNTTO A.Ş. ile kuruluş arasında danışmanlık sözleşmesi imzalanmalıdır. 
+Danışmanlık sözleşmesi imzalanmadan projeye başlanılamaz. 
+
+(7) Danışmanlık hizmeti sırasında danışmanlık sözleşmesinde belirtilmediği takdirde üniversitenin ve iştiraklerinin 
+diğer çalışanları, mekan, cihaz ve altyapısı kullanılamaz. Bu tür kullanımlar için İGÜN’den hizmet alımı vb. 
+seçenekler değerlendirilmelidir. 
+
+Danışmanlık Hizmet Bedeli 
+
+Madde 22 - (1) Danışmanlık sözleşmesindeki bedel (danışmanlık hizmeti ve proje bedeli + KDV), İGÜNTTO 
+A.Ş.’nin üniversitenin keseceği fatura mukabilinde kuruluş tarafından danışmanlık sözleşmesinde belirtilen hesaba 
+yatırılır.  
+
+(2) Danışmanlık hizmeti ve projeleri İGÜNTTO A.Ş. üzerinden faturalandırma ve tahsilatların sağlanması 
+gerçekleştirilir. 
+
+(3) Proje gelir paylaşımında yürütücü akademisyen ile birlikte varsa destek akademisyenlere ödenecek tutarlar, 
+yürütücü akademisyen tarafından TTO’ya bildirilir.  
+
+(4) Proje gelir paylaşımı talebinin hazırlanması ve sunumu TTO tarafından sağlanır.   
+
+(5) Proje süresince düzenlenen faturaların tamamının tahsil edilmiş olması koşulu ile TTO tarafından Senato kararı 
+ile belirlenen danışmanlık projelerinde gelir paylaşımı için %85 üniversite personeline ve %15 İGÜNTTO A.Ş.’ne 
+olacak şekilde gelir paylaşımı hesaplaması ve ödeme isteği MİDB’e iletilir. 
+
+(6) Proje bitişi ve gelir paylaşımı gündeme geldiğinde danışmanın İGÜN’den ayrılmış olması, gelir paylaşımını 
+durdurmaz.  
+
+(7) İGÜNTTO A.Ş. ile üniversite personel(ler)i arasındaki proje gelir paylaşımı oranları, projenin bitiş tarihinde 
+geçerli oranlarla uygulanır.  
+
+Danışmanlık Hizmet Süresi 
+
+Madde 23 - Danışmanlık sözleşmesinde belirtilen hizmetin devam edeceği süre ile ilgili herhangi bir alt ve üst sınır 
+yoktur. Proje bitişi, üniversite personeli ve kuruluş arasında yazılı mutabakat ile sağlanır. 
+
+Danışmanlık Sözleşmesi’nin Feshi 
+
+Madde 24 - (1) Danışmanlık sözleşmesinde yazılı süre öncesinde sözleşmeden cayılması, projenin 
+gerçekleştirilemeyecek olması vb. nedenlerle sözleşmenin feshedilmek istenmesi halinde karşı taraf 15 (on beş) iş 
+günü içerisinde yazılı olarak yapacağı ihtar ile bu ihlale son verilmesini talep eder. Sözleşme karşı tarafa yazılı 
+olarak fesih bildiriminin tebliğ edilmesinden itibaren 7 (yedi) iş günü geçmekle kendiliğinden sona erer. 
+
+(2) Sona eren danışmanlık sözleşmeleri TTO tarafından Dekanlık ve Rektörlüğe bildirilir. 
+
+DÖRDÜNCÜ BÖLÜM 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+ 
+
+
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ (İGÜNTTO) YÖNERGESİ 
+
+  
+
+ 
+Çeşitli ve Son Hükümler 
+
+ 
+Hüküm Bulunmaya Haller 
+ 
+Madde 25 - Bu yönerge hüküm bulunmayan hallerde Yükseköğretim Kurumları Teknoloji Transfer Ofisi 
+Yönetmeliği (7/12/2017-30263 sayılı Resmi Gazete) ile diğer mevzuat hükümleri kapsamında, Yönetim Kurulu 
+kararları, Senato kararları, ilgili kurul kararları ve mütevelli heyeti kararları uygulanır. 
+ 
+Yürürlük 
+ 
+Madde 26 – Bu yönerge Senato kararıyla yürürlüğe girer. 
+ 
+Yürütme  
+ 
+Madde 27 - TTO Yönergesini İstanbul Gedik Üniversitesi Rektörlüğü yürütür.  
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/--

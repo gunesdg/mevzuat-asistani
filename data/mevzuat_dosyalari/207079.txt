@@ -1,0 +1,924 @@
+﻿BİLİMSEL ARAŞTIRMA PROJELERİ VE BİLİMSEL FAALİYETLER UYGULAMA 
+YÖNERGESİ 
+
+ 
+
+BİRİNCİ BÖLÜM 
+
+AMAÇ, KAPSAM VE DAYANAK 
+
+Amaç ve Kapsam 
+
+Madde 1. Bu Yönerge İstanbul Gedik Üniversitesi (İGÜN) öğretim elemanları tarafından 
+
+yönetilen bilimsel araştırma proje tekliflerinin değerlendirilmesi, kabulü, desteklenmesi, ulusal 
+
+veya uluslararası kuruluşlar tarafından desteklenen projelere kaynak aktarımının yapılması, 
+
+bunlara ilişkin hizmetlerin yürütülmesi, izlenmesi ve sonuçlarının değerlendirilmesi ile ilgili usul 
+
+ve esasları düzenlemek amacıyla hazırlanmıştır. 
+
+Dayanak 
+
+Madde 2. Bu yönerge; “2547 Sayılı Yükseköğretim Kanunu’nun 4684 Sayılı Kanun’la değişik 
+
+58.maddesi” ile “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkındaki 
+
+Yönetmelik” ve “Yükseköğretim Kurumlan Bütçelerinde Bilimsel Araştırma Projeleri İçin 
+
+Tefrik Edilen Ödeneklerin Özel Hesaba Aktarılarak Kullanımı, Muhasebeleştirilmesi ile Özel 
+
+Hesabın İşleyişine İlişkin Esas ve Usuller” hükümlerine dayanılarak düzenlenmiştir. 
+
+ 
+
+İKİNCİ BÖLÜM 
+
+TANIMLAR 
+
+Madde 3. Bu yönergede geçen tanımlar aşağıda belirtilmiştir. 
+
+a) YÖK: Yükseköğretim Kurulu Başkanlığı 
+
+b) Yükseköğretim Kurumu: İstanbul Gedik Üniversitesi (İGÜN)’dir. 
+
+c) Üst yönetici: İGÜN Rektörüdür. 
+
+d) Senato: İGÜN Senatosudur. 
+
+e) Teknoloji Transfer Ofisi (İGÜN TTO): Fikrî mülkiyet alanında patent ve tasarım gibi 
+
+araştırma faaliyetlerinin sonuçlarının ticarileştirilmesi süreçlerinde, İGÜN öğretim üyeleri 
+
+ve personelinin yanı sıra BAP Koordinatörlüğü'nün iş birliği ve koordinasyon içinde 
+
+bulunduğu bir birimdir. 
+
+
+
+f) Bilimsel Araştırma Projesi: Sonuçları ve çıktılarıyla alanında bilime katkıda bulunmayı 
+
+hedefleyen, ülkenin teknolojik, ekonomik, sosyal ve kültürel kalkınmasına olumlu etkiler 
+
+sunması amaçlanan bilimsel içerikli projelerdir. Bu projeler, İGÜN içinde (İGÜN BAP 
+
+projeleri) veya dışında, ulusal ve/veya uluslararası kurum veya kuruluşların katılımıyla 
+
+gerçekleştirilebilir. Ayrıca, bu projeler bilim insanlarının yetişmesine katkı sağlamayı ve 
+
+araştırma altyapısını geliştirmeyi amaçlamaktadır. 
+
+g) Dış Destekli Bilimsel Araştırma Projesi: Proje desteğinin İGÜN dışındaki bir 
+
+ulusal/uluslararası kamu tüzel kuruluşun sağladığı her türlü bilimsel araştırma projeleridir. 
+
+h) Bilimsel Araştırma Projeleri (BAP) Komisyonu: Bu komisyon, bilimsel araştırma 
+
+projelerinin değerlendirilmesi, kabul edilmesi, desteklenmesi, teşvik edilmesi ve koordine 
+
+edilmesi işlemlerini yürütmek, İGÜN araştırma performansını artırmak için alınacak 
+
+önlemleri planlamak, değerlendirmek ve araştırma politikalarını belirlemek gibi görevlerle 
+
+yükümlü olan bir komisyonun oluşturulması amacını taşır. Aynı zamanda üst yöneticinin 
+
+bilimsel araştırmalarla ilgili olarak vereceği diğer görevleri de yerine getirir. 
+
+i) BAP Komisyonu Başkanı: İGÜN adına komisyona başkanlık etmekten ve komisyon 
+
+faaliyetlerinin yürütülmesinden sorumlu, üst yönetici tarafından öğretim üyeleri arasından 
+
+görevlendirilen ve üst yöneticiye karşı sorumlu kişidir. 
+
+j) BAP Koordinatörü: İlgili kanun ve yönetmelikler uyarınca, bu Yönerge’nin 1’inci 
+
+maddesinde belirtilen hizmetlerin yerine getirilebilmesi amacıyla BAP Komisyon 
+
+süreçlerinin yürütülmesi, izlenmesi, teşvik ve koordine edilmesi ve üst yöneticinin araştırma 
+
+projeleri ile ilgili olarak vereceği diğer görevlerin belirtilen usule uygun şekilde yapabilecek 
+
+bilgi ve niteliklere sahip personel arasından görevlendirilen ve üst yöneticiye karşı sorumlu 
+
+kişidir. 
+
+k) Proje Yürütücüsü: Projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan 
+
+İGÜN öğretim elemanlarından, İGÜN bünyesinde araştırma faaliyeti yürüten en az doktora 
+
+yeterlilik, tıpta uzmanlık ya da sanatta yeterlik eğitimini tamamlamış araştırmacılardır. 
+
+l) Araştırmacı: Bilimsel araştırma projesinin yürütülebilmesi için proje yürütücüsü tarafından 
+
+proje ekibinde görevlendirilen YÖK öğretim elemanları, proje konusu ile ilgili lisansüstü 
+
+öğrenim görmekte olan öğrenciler ve eğitimlerini tamamlamış olup uzmanlığı nedeniyle 
+
+projede yer alan kişilerdir. 
+
+m) Proje Değerlendirmesi Yapacak Uzman (Hakem): İGÜN içinden veya dışından, bilimsel 
+
+araştırma projesi alanında uzman ve en az doktora derecesine sahip BAP komisyonu 
+
+tarafından görevlendirilen hakemi ifade eder. 
+
+
+
+n) Proje Protokolü: Desteklenmesine karar verilen İGÜN kaynaklı projeler için Üst yönetici 
+
+veya yazılı olarak yetki devri yapılmak suretiyle BAP Komisyonu Başkanı ile proje ekibi 
+
+tarafından imzalanan, projelerin yürütülmesi, sonuçlandırılması ve proje sonuçlarının 
+
+yayımlanması gibi hususlarda uyulacak ilke, usul ve sorumlulukların belirtildiği sözleşme 
+
+protokolü; İGÜN dışı ulusal veya uluslararası kurum veya kuruluşlar kaynaklı projelerde 
+
+ise, bu kurum veya kuruluşlar ile proje yürütücüsü ve Üst yönetici veya yazılı olarak yetki 
+
+devri yapılmak suretiyle BAP Komisyonu Başkanı arasında imzalanan proje sözleşmesi ya 
+
+da protokolüdür. 
+
+o) Bilimsel Yayın Teşvik: İGÜN Mütevelli Heyeti ve/veya Üst yönetici tarafından onaylanan 
+
+ve Üniversite tarafından bilimsel yayınlara ödenen teşviklerdir. 
+
+p) Bilimsel Faaliyet: Ulusal ve uluslararası kongre, konferans ve benzeri etkinlik katılım ile 
+
+kısa ve uzun süreli görevlendirmelerle gerçekleştirilen bilimsel faaliyetlerdir. 
+
+q) Uzman: BAP Koordinatörünün belirlenmiş görevlerinin yerine getirilmesine yönelik 
+
+işlemleri yürütmekten sorumlu olan kişidir.  
+
+ 
+
+ÜÇÜNCÜ BÖLÜM 
+
+ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR 
+
+BAP Komisyonu 
+
+Madde 4. (1) Bu Yönerge’de belirtilen görevlerin yürütülmesi için üst yönetici tarafından 
+
+görevlendirilen bir komisyon başkanının başkanlığında Senatonun önerisiyle üst yönetici 
+
+tarafından görevlendirilen, en az yedi (7) en çok on bir (11) öğretim üyesinden oluşan bir 
+
+komisyon kurulur. 
+
+(2) Komisyon üyeleri, İGÜN’ün var olan bilim dalları arasında denge gözetilmek suretiyle dört 
+
+yıl için görevlendirilir. Görev süresi biten başkan ve komisyon üyesi aynı usulle yeniden 
+
+görevlendirilebilir. 
+
+(3) Komisyon başkanı ve üyeleri, görev, yetki ve sorumluluklarını yerine getirmediklerinin 
+
+tespit edilmesi halinde, görevlendirmelerinde izlenen usule uygun olarak Üst yönetici tarafından 
+
+görev sürelerinin dolmasını beklemeden görevden alınabilirler. 
+
+(4) Resmî izin, görevlendirme veya sağlık sorunu gibi yasal bir mazereti olmaksızın Komisyon 
+
+toplantılarına bir dönem içerisinde 6 kez ya da üst üste 3 kez katılmayan üyenin görevi 
+
+kendiliğinden sona ermiş sayılır. 
+
+(5) Komisyon üyelerinin herhangi bir nedenle görevlerinden ayrılmaları halinde, Komisyondaki 
+
+
+
+görevleri de kendiliğinden sona erer. 
+
+(6) BAP Komisyonu, akademik yıl boyunca her ay en az 1 kez toplanır. 
+
+BAP Komisyonu’nun Toplantı ve Karar Yeter Sayısı 
+
+Madde 5. Komisyon, komisyon başkanının veya koordinatörün çağrısı üzerine toplanır. 
+
+Komisyon salt çoğunlukla toplanır ve kararlar açık oylama ve oy çokluğu / oy birliği ile alınır. 
+
+Oyların eşit olması halinde, gizli oylama yapılır. Gizli oylama yapılmasına rağmen oyların eşit 
+
+olması durumunda, komisyon başkanının kullandığı oy belirleyicidir. 
+
+BAP Komisyonunun Yetki, Görev ve Sorumlulukları 
+
+Madde 6. Komisyon aşağıdaki görevleri yerine getirir: 
+
+a. İGÜN iç kaynaklı projelerde (İGÜN BAP kapsamındaki projeler) proje başvuru takvimi, 
+
+hangi proje türleri kapsamında çağrıya çıkılacağı ile başvuru ve değerlendirme sürecine ilişkin 
+
+usulleri ve esasları belirleyerek araştırmacılara duyurur. 
+
+b. BAP ile ilgili tüm formları hazırlayarak araştırmacılara duyurur. 
+
+c. Çağrıya çıkılmış olan İGÜN BAP kapsamındaki projeler için sağlanacak destek miktarlarını 
+
+belirler ve araştırmacılara duyurur. 
+
+d. Desteklenmesine karar verilen İGÜN BAP kapsamındaki projeler için ayrıntıların belirtildiği 
+
+bir sözleşme protokolü hazırlar. 
+
+e. İGÜN BAP kapsamındaki proje başvurularını ön incelemeden geçirir. Gerekli gördüğü proje 
+
+önerilerini, hakemlere gönderir. Gelen raporları değerlendirerek projelerin desteklenip 
+
+desteklenmeyeceğine karar verir. 
+
+f. Gerekli gördüğü İGÜN BAP kapsamındaki proje önerileri için, tespit edeceği katılımcılar ile 
+
+paneller düzenleyebilir ve panellerde proje ekibi tarafından sunum yapılmasını isteyebilir. 
+
+g. Yürütülmekte olan İGÜN BAP kapsamındaki projelerin ara raporların sunulmasına yönelik 
+
+ilkeleri belirler, sunulan ara raporları değerlendirerek karara bağlar. Gerekli gördüğü durumlarda 
+
+tespit edeceği katılımcılar ile paneller düzenleyebilir ve panellerde proje ekibi tarafından sunum 
+
+yapılmasını isteyebilir. Her yılın Haziran ve Aralık aylarında proje ara raporlarını değerlendirir. 
+
+h. Tez projelerini (İGÜN101) değerlendirerek doğrudan karara bağlar. 
+
+i. İGÜN BAP kapsamındaki proje yürütücülerinden gelen ek bütçe taleplerini değerlendirerek 
+
+üst yöneticinin kararına sunar. 
+
+
+
+j. İGÜN BAP kapsamındaki proje yürütücülerinden gelen ek süre ve diğer talepleri 
+
+değerlendirerek karara bağlar. 
+
+k. Sözleşme ve Yönerge maddelerine aykırı durumlarda gerekli yaptırımlara karar verir. 
+
+l. Her yılın sonunda desteklenen, incelemeye alınan, devam eden ve tamamlanan projeler 
+
+hakkında Rektörlüğe rapor sunar. 
+
+m. İGÜN BAP kapsamındaki projelerin değerlendirilmesinde hakem ücreti ödenmesi ile ilgili 
+
+usul ve esasları belirler. 
+
+n. Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkındaki Yönetmelik 
+
+kapsamında, İGÜN Rektörlüğünün verdiği diğer görevleri yerine getirir. 
+
+BAP Koordinatörü 
+
+Madde 7. BAP koordinatörü, biriminin faaliyetlerinin İGÜN adına yürütülmesinden sorumlu, 
+
+Üst yönetici tarafından görevlendirilen ve Üst yönetici’ye karşı sorumlu olan öğretim üyesidir. 
+
+Koordinatörün görev süresi 4 yıldır. Süresi biten koordinatör aynı usulle yeniden 
+
+görevlendirilebilir. 
+
+Koordinatörün Görevleri 
+
+Madde 8. Koordinatör aşağıdaki görevleri yerine getirir: 
+
+a. BAP Koordinatörlüğünün program ve faaliyetlerini yönerge ve komisyon kararları 
+
+doğrultusunda düzenler ve yürütür. 
+
+b. Komisyon başkanı görevi başında bulunmadığı zamanlarda, komisyon başkanlığına vekâlet 
+
+eder. 
+
+c. Projelerle ilgili duyuruları hazırlar ve yazışmaları yapar. 
+
+d. Komisyon toplantıları için gündemi hazırlar. 
+
+e. Birim ve komisyon faaliyetlerinde iletişim ve koordinasyonu sağlar. 
+
+f. Üst yönetici ve ilgili Rektör yardımcısına komisyon ve birim çalışmaları hakkında 
+
+dönemsel yazılı raporlar sunar. 
+
+Uzman 
+
+Madde 9. BAP Koordinatörünün belirlenmiş görevlerinin yerine getirilmesine yönelik işlemleri 
+
+yürütmekten sorumlu olan kişidir. Uzman, görevlerini ilgili mevzuat ve belirlenen usuller 
+
+çerçevesinde doğrudan BAP Koordinatörüne karşı sorumlu olarak yürütür. 
+
+
+
+Uzmanın Görevleri 
+
+Madde 10. Uzman aşağıdaki görevleri yerine getirir: 
+
+a. Bu kapsamda, BAP Komisyon süreçlerinin etkin şekilde yürütülmesine destek sağlar.  
+
+b. BAP kapsamında yürütülen projelerin başvuru, değerlendirme, uygulama ve raporlama 
+
+aşamalarını takip eder.  
+
+c. Proje süreçlerinin düzenli izlenmesini sağlayarak ilgili birimlere gerekli bildirimlerde 
+
+bulunur.  
+
+d. Araştırmacılara proje hazırlama, raporlama, yayın teşvikleri ve bilimsel faaliyet destekleriyle 
+
+ilgili bildirimlerde bulunur ve süreçlerin etkin yürütülmesini sağlar.  
+
+e. Ayrıca BAP Komisyonunun verdiği diğer görev ve sorumlulukları yerine getirir. BAP 
+
+toplantılarında raportör olarak yer alır. 
+
+ 
+
+DÖRDÜNCÜ BÖLÜM 
+
+PROJE TÜRLERİ 
+
+Madde 11. İGÜN BAP kapsamındaki proje türleri aşağıda listelenmiştir. BAP Komisyonu 
+
+belirtilen bu projelerin kapsamında değişiklik yapabilir, gerekli gördüklerini uygulamadan 
+
+kaldırabilir, yeni proje türleri oluşturabilir. Projelerle ilgili uygulama esasları BAP Komisyonu 
+
+tarafından belirlenerek araştırmacılara duyurulur. 
+
+Üniversitemiz Bilimsel Araştırma Projeleri kapsamında desteklenmek üzere yapılan İGÜN100, 
+
+İGÜN105, İGÜN106 ve İGÜN107 hariç proje başvurularından önce, Proje Yürütücüsünün son 
+
+1 (bir) yıl içinde yürütücü olarak TÜBİTAK başvurularından en az geliştirilebilir düzeyde puan 
+
+alınması (C kategorisi: ORTA) veya diğer ulusal (TÜSEB vb.) ve uluslararası (Avrupa Birliği 
+
+vb.) destek kurum/kuruluşlarına başvuru sonrası hakem değerlendirmesi sonucu ret almış olması 
+
+gerekmektedir. Bilimsel Araştırma Projeleri desteklerinden yararlanabilmek için Yürütücü 
+
+olarak söz konusu TÜBİTAK veya diğer ulusal (TÜSEB vb.) ve uluslararası (Avrupa Birliği vb.) 
+
+destek kurum/kuruluşlarına yapılan proje başvurularının kesinlikle desteklenmemiş olması 
+
+gerekmektedir. 
+
+a) Önlisans ve Lisans Öğrencisi Projesi (İGÜN100): İGÜN bünyesinde önlisans ve lisans 
+
+öğrencilerinin, öğretim elemanı yürütücülüğünde hazırladıkları araştırma projeleridir. Bu 
+
+projeler BAP komisyonu tarafından değerlendirilir, hakemlere gönderilmeden karara 
+
+bağlanır. Bu proje türüne proje çağrısı beklemeksizin yıl boyunca başvurulabilir. Desteklenen 
+
+
+
+proje süresi en fazla 12 ay, destek miktarı 1X TL’dir. Azami öğrenim süresinin bitmesine 6 
+
+aydan az kalan öğrenciler için, proje başvuruları kabul edilmez. 
+
+b) Lisansüstü Tez Projesi (İGÜN101): İGÜN bünyesinde devam eden Yüksek lisans ve 
+
+Doktora tezlerini kapsayan, tez danışmanının yürütücülüğünde öğrencileri ile yürüttükleri 
+
+araştırma projeleridir. Bu projeler BAP komisyonu tarafından değerlendirilir, hakemlere 
+
+gönderilmeden karara bağlanır. Bu proje türüne proje çağrısı beklemeksizin yıl boyunca 
+
+başvurulabilir. Yüksek lisans tezleri için desteklenen proje süresi en fazla 12 ay, destek 
+
+miktarı 3X TL’dir. Doktora tezleri için önce TÜBİTAK 1002 - A Hızlı Destek Modülü’ne 
+
+başvurulup ret almış olması gerekir. Bu koşulu sağlayarak desteklenen projenin süresi en fazla 
+
+24 ay olup, destek miktarları 5X TL’dir. Azami öğrenim süresinin bitmesine 6 aydan az kalan 
+
+öğrenciler için, proje başvuruları kabul edilmez.  
+
+Lisansüstü tez projeleri (İGÜN101) için destek başvurusu, tez önerisinin ilgili enstitü veya 
+
+birimlerin yetkili organları tarafından kabul edilmesinden sonra gerçekleştirilir. Başvuru 
+
+aşamasında lisansüstü tez çalışmasının yürütüldüğü birimden alınan, ilgili öğretim üyesinin 
+
+danışman olarak görev yaptığını ve tez konusunu belirten bir belgenin de sunulması 
+
+zorunludur. Azami sürelerini aşmış tez çalışmaları ile tezsiz yüksek lisans çalışmaları destek 
+
+kapsamı dışındadır. 
+
+c) Hızlı Destek Projeleri (İGÜN102): İGÜN öğretim elemanının proje yürütücüsü olarak yer 
+
+aldığı dış kaynaklı destek alamayan proje başvuruları için; ret alan projenin hakem 
+
+değerlendirmeleriyle beraber proje çağrısı beklemeksizin BAP komisyona yıl boyunca 
+
+başvurulabilir. Desteklenen proje süresi en fazla 24 ay olup, destek miktarları 5X TL’dir. Bu 
+
+projeler BAP komisyonu tarafından değerlendirilir, hakemlere gönderilmeden karara 
+
+bağlanır. 
+
+d) Genel Araştırma Projeleri (İGÜN103) 
+
+İGÜN103-A: İGÜN bünyesinde araştırma faaliyeti yürüten öğretim elemanlarından, en az 
+
+doktora derecesi, tıpta uzmanlık ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların 
+
+yürütücü olduğu kişisel veya disiplinler arası bilimsel araştırma ve geliştirme faaliyetlerini 
+
+içeren projelerdir. Proje ekibinde tüm YÖK öğretim elemanları araştırmacı olarak görev 
+
+alabilir. BAP komisyonu tarafından başvuru takviminin belirlendiği çağrı dönemlerinde 
+
+başvuru yapılmalıdır. Desteklenen proje süresi en fazla 24 ay olup, destek miktarları 10X 
+
+TL’dir. Bu projeler BAP komisyonunca belirlenen en az iki kurum dışı ve bir kurum içi hakem 
+
+tarafından değerlendirilir. BAP komisyonu tarafından nihai karara bağlanır. 
+
+İGÜN103-B: Henüz doktorasını tamamlamamış ancak yeterlilik sınavını geçmiş öğretim 
+
+
+
+görevlileri ve araştırma görevlilerinin yürütücü olduğu kişisel veya disiplinler arası bilimsel 
+
+araştırma ve geliştirme faaliyetlerini içeren projelerdir. Proje ekibinde tüm YÖK öğretim 
+
+elemanları araştırmacı olarak görev alabilir. BAP komisyonu tarafından başvuru takviminin 
+
+belirlendiği çağrı dönemlerinde başvuru yapılmalıdır. Desteklenen proje süresi en fazla 12 ay 
+
+olup, destek miktarları 5X TL’dir. Bu projeler BAP komisyonunca belirlenen en az iki kurum 
+
+dışı ve bir kurum içi hakem tarafından değerlendirilir. BAP komisyonu tarafından nihai karara 
+
+bağlanır. 
+
+e) Geniş Kapsamlı İleri Araştırma Projeleri (İGÜN104): İGÜN öğretim üyelerinin 
+
+yürütücülüğünde ulusal/uluslararası kamu/özel kuruluşlarla ortak planlanan büyük bütçeli 
+
+araştırma projeleridir. BAP komisyonu tarafından başvuru takviminin belirlendiği çağrı 
+
+dönemlerinde başvuru yapılmalıdır. Desteklenen proje süresi en fazla 36 ay olup, destek 
+
+miktarları ve proje yürütücüsüne ödenecek ek teşvik miktarı üst yönetici tarafından belirlenir. 
+
+Bu projeler BAP komisyonunca belirlenen en az üç kurum dışı hakem tarafından 
+
+değerlendirilir. BAP komisyonu tarafından nihai karara bağlanır. 
+
+f) Kongre, Sempozyum Düzenleme Projesi (İGÜN106): İGÜN tarafından veya ortaklığında 
+
+düzenlenecek ulusal veya uluslararası bilimsel içerikli, bilim ve danışma kurulu gibi organları 
+
+olan, sözlü veya poster sunumlarının yapıldığı kongre ve sempozyumlara yönelik projelerdir. 
+
+Bu projeler BAP komisyonu tarafından değerlendirilir, hakemlere gönderilmeden karara 
+
+bağlanır. Bu proje türüne proje çağrısı beklemeksizin yıl boyunca başvurulabilir. Destek 
+
+miktarları üst yönetici tarafından karara bağlanır. 
+
+g) Sosyal Sorumluluk ve Toplumsal Katkı Projesi (İGÜN107): Sosyal sorumluluk projeleri, 
+
+toplumun ihtiyaçlarına yönelik gerçekleştirilen ve toplumsal fayda sağlamayı amaçlayan 
+
+faaliyetlerdir. Bu projelerin temel özelliği, toplumsal duyarlılığı artırmak ve dayanışmayı 
+
+teşvik etmektir. Projeler, toplumsal sorunların çözümüne katkı sağlayan, belirli hedef ve 
+
+amaçlar doğrultusunda somut çıktılar üreten, sürdürülebilir nitelikte olmalı ve en az 2 ay (60 
+
+gün) süreyle devam etmelidir. Ayrıca, gerçekleştirilecek faaliyetlerin destekçi veya proje 
+
+ortaklarıyla iletişim ve etkileşim içinde yürütülmesi ve yeni projelerin geliştirilmesine olanak 
+
+sağlaması beklenmektedir. Amaç ve kapsamı, Sosyal Sorumluluk ve Toplumsal Katkı 
+
+Koordinatörlüğü tarafından uygun görülen projeler BAP komisyonu tarafından karara 
+
+bağlanır. Desteklenen proje süresi en fazla 24 ay olup, destek miktarları en fazla 10X TL’dir. 
+
+Madde 12. Madde11’de belirtilen proje türlerinin desteklenme bütçelerindeki bütçe çarpanı (X) 
+
+her yıl için üst yöneticinin teklifi ile mütevelli heyet başkanlığı tarafından belirlenir. Desteklenen 
+
+projeler için ihtiyaç olduğu taktirde proje türleri arasında bütçe üst limitleri dahilinde fon 
+
+aktarımı yapılabilir. Fon aktarımı talebinde bulunan proje yürütücülerinin hazırladığı ortak 
+
+
+
+gerekçeli dilekçe BAP komisyonuna sunulmalıdır. Dilekçe BAP komisyonu tarafından 
+
+değerlendirilerek karara bağlanır. 2 yıl öncesine kadar İGÜN BAP desteği almış ve çıktısı olarak 
+
+Q1 veya Q2 sınıfında yer alan dergilerde makalesi yayımlanan proje yürütücü öğretim 
+
+elemanının yürütücü olarak başvurduğu yeni BAP desteği, ilgili proje kodunun normal 
+
+bütçesinin 1,5 katı olarak hesaplanır. 
+
+ 
+
+BEŞİNCİ BÖLÜM 
+
+BAŞVURU VE DEĞERLENDİRME 
+
+Proje Başvurusu 
+
+Madde 13. (1) İGÜN BAP kapsamındaki iç kaynaklı proje başvuruları, GEBİS Proje Başvuru 
+
+Sistemi üzerinden BAP komisyonuna yapılır. Başvuru tarihleri BAP komisyonu tarafından ilan 
+
+edilir. 
+
+(2) Süresi bitmesine rağmen sonuçlandırılmamış projesi bulunan Proje yürütücüleri ilgili 
+
+projelerini başarıyla sonuçlandırmadan, herhangi bir türde yeni bir proje başvurusu 
+
+gerçekleştiremez ve yeni projelerde görev alamazlar.  
+
+(3)  Bir öğretim elemanı İGÜN100, İGÜN101 ve İGÜN106 hariç aynı anda en fazla 2 projede 
+
+yürütücü olmak üzere 4 projede görev alabilirler. 
+
+(4) Etik kurul ve/veya yetkili mercilerden yasal izin alınması zorunlu olan projeler için gerekli 
+
+onay ve izin belgelerinin sözleşme imzalanmadan önce BAP Komisyonuna iletilmesi proje 
+
+yürütücüsünün sorumluluğundadır. 
+
+Projelerin Değerlendirilmesi 
+
+Madde 14. (1) BAP Komisyonuna sunulan proje önerileri, gerekli koşulları sağlayıp 
+
+sağlamadığının incelenmesi amacıyla ön değerlendirmeye alınır. Ön değerlendirme aşamasında, 
+
+projenin literatürdeki benzerlik taraması ilgili programlarla yapılacaktır. Benzerlik raporları 
+
+dikkate alınarak BAP komisyonu tarafından proje değerlendirmeye alınmadan reddedilir. 
+
+(2) Ön değerlendirme aşamasında şartları sağlayan proje önerileri, proje türü dikkate alınarak, 
+
+gereken durumlarda, sayı, nitelikleri ve proje yürütücüsünün önceki projelerindeki başvuruları, 
+
+bilimsel yayınları da dikkate alarak projenin desteklenip desteklenmeyeceğine karar verir. 
+
+Komisyon uygun gördüğü proje türlerini doğrudan karara bağlayabilir. Ayrıca, komisyon gerekli 
+
+gördüğü taktirde proje ekibinin de katılımı ile panel düzenleyerek nihai karar alınabilir. Uygun 
+
+görülen proje başvuruları, komisyon tarafından belirlenen hakemlere gönderilir. Bilimsel Yayın 
+
+
+
+Teşvik Esaslarında belirtilen İstanbul Gedik Üniversitesinin yayımladığı bilimsel fakülte 
+
+dergilerinde görev alan hakemlere ödenen ücret, proje değerlendirmelerinde görev alacak dış 
+
+hakemler için de geçerlidir. 
+
+ 
+
+ALTINCI BÖLÜM 
+
+PROJELERİN YÜRÜTÜLMESİ VE İZLENMESİ 
+
+Proje Sözleşme Protokolü 
+
+Madde 15. (1) Desteklenmesine karar verilen İGÜN bütçeli projelerin uygulamaya geçirilmesi, 
+
+proje yürütücüsü ve BAP Komisyonu tarafından hazırlanan, proje ile ilgili ayrıntıların 
+
+belirlendiği sözleşme protokolünün Üst yönetici veya yazılı olarak yetki devri yapılmak suretiyle 
+
+BAP Komisyonu başkanı tarafından onaylanmasına bağlıdır. İGÜN dış kaynaklı ulusal veya 
+
+uluslararası kurum ve kuruluşlar desteği ile yürütülen projelerde, ilgili mevzuat kapsamında 
+
+destek sağlayıcı kurum veya kuruluş ile yapılan sözleşmedeki maddeler geçerlidir. 
+
+(2) Proje yürütücüleri sözleşme protokolünde belirtilen tüm hususlara uymakla yükümlüdür. 
+
+(3) Projelerin başlama tarihi olarak sözleşme protokolünün imzalandığı tarih kabul edilir. 
+
+(4) Projesi kabul edilen yürütücülerin, proje türüne göre belirlenen belgeleri ve dokümanları 
+
+BAP komisyonuna teslim etmeleri zorunludur. Talep edilen belge ve dokümanları teslim 
+
+etmemeleri halinde, proje kapsamında harcama yapamazlar. Projelerin onaylanmasından sonra 
+
+yasal bir mazereti olmaksızın 2 ay içerisinde proje sözleşmesi imzalamayan projeler iptal edilir. 
+
+Ara Raporlar 
+
+Madde 16. (1) İGÜN BAP kapsamındaki bütçeli projelerde proje yürütücüleri, İGÜN102, 
+
+İGÜN103 ve İGÜN104 projeleri kapsamında yapılan çalışmaları içeren ara raporları sözleşme 
+
+tarihinden 1 yıl sonra ve sonraki izleyen her altı aylık dönemlerde BAP Koordinatörlüğüne 
+
+sunmakla yükümlüdür. Ara raporlar Komisyon tarafından değerlendirilir ve izlenir. Komisyon 
+
+gerekli gördüğü hallerde ara raporları hakem incelemesine gönderebilir. Diğer proje türlerinde 
+
+ara rapor aranmaz. 
+
+Sonuç Raporu 
+
+Madde 17. (1) Proje yürütücüsü, sözleşme protokolünde belirtilen bitiş tarihini izleyen 3 ay 
+
+içerisinde, araştırma sonuçlarını içeren İGÜN BAP Sonuç Raporu Formunu BAP komisyonuna 
+
+teslim eder. Lisansüstü tez kapsamındaki projeler (İGÜN101) için sonuç raporuna ek olarak, 
+
+öğrencinin mezuniyetini takiben, ilgili tezin elektronik ortamdaki nüshası ile birlikte Enstitüden 
+
+
+
+tezin tamamlandığına dair karar belgesi de sunulur. Proje kapsamında gerçekleştirilmiş yayınlar 
+
+da BAP Komisyonuna sunulur. 
+
+(2)  İGÜN102, İGÜN103 ve İGÜN104 kodlu proje türlerinin başarılı kabul edilebilmesi için 
+
+proje bitimini müteakip en geç 2 yıl içerisinde SCI-Expanded, ESCI, SCOPUS, TR veya 
+
+YÖK’ün doçentlik kriterleri için tanımladığı alan dizinli dergilerde en az 1 adet yayın yapılması 
+
+gerekmektedir. İGÜN107 kodlu proje türlerinin başarılı kabul edilebilmesi için proje bitimini 
+
+müteakip en geç 6 ay içinde etki analizi raporu hazırlanmalı ve Sosyal Sorumluluk ve Toplumsal 
+
+Katkı Koordinatörlüğü’ne teslim edilmelidir. 
+
+(3) Yeni bir proje başvurusunda bulunacak proje yürütücülerinin, Madde 15(2) fıkrasında 
+
+tanımlanan yayın koşulunu sağlamış olması gerekir. Proje yürütücülerinin yayınlarının hakem 
+
+değerlendirmesinde veya basım aşamasında olduğunu belgelemeleri ve yayının bir örneğini 
+
+sunmaları durumunda Komisyon yayın koşulunun sağlanıp sağlanmadığını karara bağlar. 
+
+Madde 18. BAP Komisyonu tarafından desteklenen projeler kapsamında gerçekleştirilen her 
+
+türlü yayında, “Bu çalışma İstanbul Gedik Üniversitesi Bilimsel Araştırma Projeleri 
+
+kapsamında desteklenmiştir. Proje Numarası:  .... ” (“This work has been supported by 
+
+Research Fund of the Istanbul Gedik University. Project Number: ”) şeklinde veya benzer 
+
+anlama gelecek bir ibarenin bulunması zorunludur. 
+
+Telif Hakları 
+
+Madde 19. (1) Projelerden elde edilen bilimsel sonuçların telif ve fikri mülkiyet hakları İGÜN’e 
+
+aittir. Proje sonuçlarından yapılacak gelir getirici herhangi bir yayın veya uygulama için İGÜN 
+
+Rektörlüğünden izin alınması zorunludur. 
+
+(2) Gelir getirici, patent, buluş veya ürün ortaya çıkması durumunda ortaya çıkacak gelirin 
+
+dağılımı İGÜN Yönetim Kurulu tarafından belirlenen ilkelere uygun olarak gerçekleştirilir. 
+
+Konuyla ilgili mevzuatta hak sahiplerine ödenmesi öngörülen oranlar hakkında bir düzenleme 
+
+bulunması halinde ise ilgili mevzuat hükümleri uygulanır. 
+
+(3) Araştırmacılar, proje yürütülürken veya tamamlanmasından sonra veri ve kayıtları 
+
+saklamakla yükümlü oldukları süre içerisinde olağanüstü durumlarda ve BAP Komisyonunun 
+
+talep etmesi durumunda, araştırma sürecinde/sonucunda elde edilen/geliştirilen tüm veri, bilgi, 
+
+belge, yazılım, materyal, örnek, numune, sonuç vb. tüm unsurları BAP Komisyonuna teslim 
+
+etmek zorundadır. 
+
+(4) Tamamlanan projelere ait sonuçları ve/veya verileri BAP Komisyonunun belirleyeceği 
+
+ilkelere uygun olarak kısmen veya tümüyle, basılı olarak veya elektronik ortamda 
+
+
+
+yayımlayabilir/yayımlatabilir. 
+
+Projelerin Süresi ve Sonuçlandırılması 
+
+Madde 20. (1) Proje yürütücülerinin gerekçeli talebi üzerine, BAP Komisyonu kararı ile ilgili 
+
+projenin en fazla proje süresinin 1/4'ü kadar uzatılabilir. Ek süre taleplerinin sözleşmede 
+
+belirtilen bitiş tarihinden 1 ay önce gerçekleştirilmesi gerekir. 
+
+(2) Tez projeleri için verilen süreler, yetkili birimler tarafından tezler için verilen yasal ek 
+
+süreleri kapsayacak şekilde uzatılabilir. Ancak tez projeleri için sağlanacak mali destekler, ilgili 
+
+lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile sınırlıdır. 
+
+Projelerin Bütçesi ve Uygulama Esasları 
+
+Madde 21. Proje türlerine göre sağlanacak destek miktarları (X) her yıl BAP Komisyonu 
+
+tarafından belirlenerek ilan edilir. BAP Komisyonu, bilgisayar, yazıcı, kırtasiye, fotokopi, 
+
+seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için sınırlama getirebilir. 
+
+Madde 22. Projeler esas olarak BAP Komisyonu tarafından kabul edilen bütçe ve harcama 
+
+planına göre tamamlanır. Gerekli durumlarda harcama planı değişiklikleri proje yürütücüsünün 
+
+gerekçeli talebi üzerine BAP Komisyonu tarafından karara bağlanır. Proje yürütücüsünün 
+
+gerekçeli talebi üzerine, BAP Komisyonu kararı ile projeler için ilgili yönetmelikte belirtilen 
+
+oranları aşmamak üzere ek bütçe talepleri Komisyon tarafından değerlendirilir. Ek bütçe talepleri 
+
+sözleşmede belirtilen proje süresinin 2/3’lük kısmı aşıldıktan sonra yapılamaz. 
+
+Madde 23. (1) Araştırmanın gerçekleştirilebilmesi için zorunlu olan yurtiçi/yurtdışı seyahat 
+
+giderlerinden ayrı olarak, projeden elde edilen sonuçlarla üretilmiş ve sunulması kabul edilmiş 
+
+bir bildirinin ulusal/uluslararası olarak düzenlenen bir kongre veya sempozyumda sunulması için 
+
+gerekli olan seyahat ve katılım giderleri BAP Komisyonu tarafından belirlenecek uygulama 
+
+esaslarına uygun olarak karşılanabilir. 
+
+(2) Araştırma veya kongre/sempozyum katılımı amacına yönelik seyahat giderlerinin 
+
+karşılanabilmesi için, proje başvurusunda ilgili seyahat bütçesinin öngörülmüş ve BAP 
+
+Komisyonu tarafından onaylanmış olması zorunludur. 
+
+ 
+
+
+
+YEDİNCİ BÖLÜM 
+
+GENEL HÜKÜMLER VE YAPTIRIMLAR 
+
+Genel Hükümler 
+
+Madde 24. Projeler için BAP Koordinatörlüğü tarafından sağlanan makine, teçhizat ve 
+
+donanımların mülkiyeti, İGÜN’e aittir. Söz konusu makine-teçhizatlar, ilgili proje 
+
+tamamlanıncaya kadar proje yürütücülerinin kontrol ve kullanımındadır. Yürütücüler, makine, 
+
+teçhizat ve donanımların korunması ile bakım ve onarımından sorumludur. Tamamlanan 
+
+projelere ait, özellik arz eden makine, teçhizat ve donanımlar, ihtiyaç duyan İGÜN 
+
+araştırmacılarının kullanımına açıktır. 
+
+Madde 25. Kitap alımı isteği bulunan projelerde, istenilen kitapların projenin materyali olması 
+
+ve üniversite kütüphanesinde bulunmaması veya alımına ihtiyaç duyuluyor olması zorunludur. 
+
+Alınan kitaplar, alım aşamasında İGÜN Kütüphanesine demirbaş olarak kaydedilir. 
+
+Madde 26. Proje yürütücüsü, projeye ait tüm kayıt ve verileri projenin sonuçlandığı tarihten 
+
+itibaren 5 yıl süreyle saklamak zorundadır. 
+
+Madde 27. BAP komisyonu, gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli 
+
+talebini yerinde bulması durumunda, proje ekibinde değişiklik yapabilir. Komisyon, sağlık 
+
+sorunu veya önceden öngörülmeyen zorunlu hallerde, projenin normal süresinden sayılmamak 
+
+üzere, çalışmayı 12 aya kadar askıya alabilir. 
+
+Yaptırımlar 
+
+Madde 28. İGÜN BAP projeleri yürütülürken veya bitiminden sonra, bilimsel etiğe aykırılık 
+
+veya mali kaynakların etik ilkelere aykırı kullanıldığının saptanması durumunda aşağıdaki 
+
+yaptırımlar uygulanır: 
+
+a. Yürütülmekte olan proje, BAP Komisyonu kararı ile iptal edilir. 
+
+b. Proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve 
+
+kullanılabilir durumda olanlar, proje yürütücüsünden alınıp ilgili fakülteye/enstitüye 
+
+demirbaş olarak kaydedilir. Aksi takdirde bu demirbaşların da bedelleri dâhil olmak 
+
+üzere, diğer tüm harcamaların bedelleri yasal faizi ile proje yürütücüsünden geri alınır. 
+
+c. Proje ekibindeki etik kurallara aykırı durumları gerçekleştiren kişi ya da kişiler, 5 yıl 
+
+süre ile herhangi bir proje desteğinden yararlanamaz. 
+
+d. BAP Komisyonu, konunun İGÜN Etik Kurulunda görüşülmesi veya yasal işlem 
+
+yapılması hususunda Üst yönetici’ye görüş bildirebilir. 
+
+
+
+Madde 29. (1) BAP Komisyonu, aşağıdaki durumlarda projenin içeriğinde düzeltme 
+
+yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar verebilir. 
+
+(2) Aşağıdaki nedenlerle projenin iptal edilmesi durumunda satın alınan tüm mal ve malzemeler 
+
+Bilimsel Araştırma Koordinasyon Birimine iade edilir. Bu malzemeler diğer araştırmalarda 
+
+kullanılmak üzere BAP Komisyonu tarafından ilgili araştırmacılara veya uygun görülecek birim 
+
+veya bölümlere tahsis edilebilir. 
+
+a) Projenin araştırmacıların sağlık sorunları veya yasal zorunluluklar nedeniyle yürütülemez 
+
+hale gelmesi, 
+
+b) Tez projeleri için ilgili lisansüstü öğrencisinin eğitimini bırakması nedeniyle çalışmanın 
+
+yürütülemez hale gelmesi, 
+
+c) Proje yürütücüsünün ve/veya ekibindeki araştırmacıların çoğunluğunun üniversite ile 
+
+ilişiğinin kesilmesi nedeniyle çalışmanın yürütülemez hale gelmesi, 
+
+d) Proje ekibinin ihmali olmaksızın ortaya çıkan ve BAP Komisyonu tarafından uygun 
+
+görülen diğer zorunlu nedenlerle çalışmanın yürütülemez hale gelmesi. 
+
+Madde 30. Başarısızlıkları nedeniyle projenin iptal edilmesine veya projenin yürütücüsü 
+
+tarafından çalışmanın tamamlanmamasına neden olan lisansüstü öğrencileri, süresiz olarak BAP 
+
+birimi desteklerinden faydalandırılmazlar. 
+
+Madde 31. Proje ara raporunun, BAP komisyonunca kabul edilen bir mazeret gösterilmeden 1 
+
+aydan fazla geciktirilmesi durumunda, rapor teslim edilinceye kadar proje yürütücülerinin 
+
+yürütmekte olduğu tüm projelere ait işlemler durdurulur. Yapılan uyarıya rağmen 15 gün 
+
+içerisinde ara raporun verilmemesi durumunda ise proje çalışması iptal edilerek, proje 
+
+kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir 
+
+durumda olanlar geri alınır. Aksi takdirde bu demirbaşların bedelleri de dâhil olmak üzere, diğer 
+
+tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır. Ayrıca proje 
+
+yürütücüsü 2 yıl süre ile BAP komisyonu desteklerinden/teşviklerinden faydalandırılmaz. 
+
+Madde 32. Proje sonuç raporunu süresi içinde sunmayan proje yürütücülerinin yürütmekte 
+
+olduğu tüm projelere ait işlemler rapor teslim edilip BAP komisyonu tarafından karara 
+
+bağlanıncaya kadar durdurulur. Yapılan uyarıya rağmen 15 gün içerisinde sonuç raporunun 
+
+teslim edilmemesi durumunda ise, proje yürütücüsüne, sonuç raporunun sunularak BAP 
+
+komisyonunda karara bağlandığı tarihten itibaren 1 yıl süre ile yeni bir proje desteği verilmez. 
+
+Sonuç raporu yetersiz bulunan proje yürütücüsüne ise 3 yıl süre ile herhangi bir türde yeni bir 
+
+proje desteği verilmez. Ancak, sonuç raporu yetersiz bulunan projeler için, proje yürütücülerinin 
+
+
+
+talepte bulunması ve BAP komisyonunun uygun bulması durumunda, bazı çalışmaların yeniden 
+
+yapılabilmesi veya sonuç raporun yeniden düzenlenmesi için ek süre verilebilir. Ancak, bu süre 
+
+ile var ise daha önce verilmiş olan ek sürelerin toplamı, 6 aydan fazla olamaz. 
+
+Madde 33. BAP komisyonunca desteklenen projeler kapsamında gerçekleştirilen her türlü yayın 
+
+ve tezde “Bu çalışma İGÜN bilimsel araştırma projeleri kapsamında desteklenmiştir. Proje 
+
+Numarası:  ............. ” (“This work was supported by Research Fund of the Istanbul Gedik 
+
+University. Project Number:  ”) şeklinde veya benzer anlama gelecek bir ibareye yer vermeyen 
+
+yürütücü ve araştırmacılara 1 yıl süreyle herhangi bir türde destek sağlanmaz. 
+
+Madde 34. Yönergede belirtilmeyen hususlarda “Yükseköğretim Kurumları Bilimsel Araştırma 
+
+Projeleri Hakkındaki Yönetmelik” hükümleri ile genel mevzuat hükümleri uygulanır. 
+
+Yürürlük 
+
+Madde 35. İlgili Yönetmelik, esas ve usuller gereği düzenlenen bu yönerge, İGÜN senatosunun 
+
+onayladığı tarihte yürürlüğe girer. 
+
+Yürütme 
+
+Madde 36. Bu yönerge hükümleri İGÜN Rektörü tarafından yürütülür.

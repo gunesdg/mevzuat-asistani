@@ -1,0 +1,387 @@
+﻿T.C. 
+
+İSTANBUL GEDİK ÜNİVERSİTESİ  
+
+MÜHENDİSLİK FAKÜLTESİ 
+
+MEZUNİYET PROJESİ/ TEZİ VE TASARIM İLE İLİŞKİLİ  
+
+DERSLERİN UYGULAMA YÖNERGESİ 
+ 
+ 
+ 
+
+ 
+BİRİNCİ BÖLÜM 
+
+Amaç, Kapsam, Dayanak 
+ 
+
+ 
+ 
+
+Amaç 
+ 
+Madde 1-Bu yönergenin amacı, İstanbul Gedik Üniversitesi Mühendislik Fakültesi 
+
+bünyesindeki bütün programlarda okutulan ‘’Tasarım ile İlişkili Dersler’’ ve/veya “Mezuniyet Projesi 
+ve Tezi” derslerinin yürütülmesindeki genel ilke ve esasları belirlemektir. 
+
+ 
+Yasal Dayanak 
+ 
+Madde 2-Bu yönerge, İstanbul Gedik Üniversitesi Ön lisans, Lisans Eğitim-Öğretim ve Sınav 
+
+Yönetmeliği'nin 43. maddesi ile belirlenen “Diploma verilme şartları” hükümlerine dayanır. 
+ 
+
+Kapsam 
+ 
+Madde 3-Bu yönerge; İstanbul Gedik Üniversitesi, Mühendislik Fakültesi bünyesinde okutulan 
+
+Tasarım ile İlişkili Dersler ve/veya “Mezuniyet Projesi ve Tezi” dersleri ile ilgili faaliyetleri kapsar. 
+ 
+
+Tanımlar 
+ 
+Madde 4-Bu yönergede geçen; 
+MÜDEK: Mühendislik Eğitim Programları Değerlendirme ve Akreditasyon Derneği’ni, 
+Mühendislikte Tasarım Konu Belirleme ve Değerlendirme Formu (A1): Mühendislikte Tasarım 
+
+konusunun belirlendiği ve üzerinde öğrenci not değerlendirmesinin yapıldığı formu, 
+Mezuniyet Projesi ve Tezi Konu Belirleme ve Değerlendirme Formu (A2): Diploma Tezi/Projesi 
+
+konusunun belirlendiği ve üzerinde öğrenci not değerlendirmesinin yapıldığı formu,  
+ifade eder. 
+ 
+ 
+ 
+
+İKİNCİ BÖLÜM 
+Genel Esaslar 
+
+ 
+Madde 5-Öğrenciler ilgili müfredatlarında ‘’Tasarım ile İlişkili Dersler’’ ve/veya “Mezuniyet 
+
+Projesi ve Tezi” şeklinde iki ayrı ders olarak seçerler. 
+ 
+Madde 6-Öğrencilerin ‘’Tasarım ile İlişkili Dersler’’ ve “Mezuniyet Projesi ve Tezi” derslerini 
+
+seçebilmeleri için 1., 2., 3. ve 4. yarıyıllarda okutulan derslerin tümünden başarılı olması gerekir. 
+ 
+Madde 7-Mühendislik Fakültesi ders programlarında Tasarım ile İlişkili Dersler ve "Mezuniyet 
+
+Projesi ve Tezi" 7. yarıyılda açılır.  
+ 
+Madde 8-Danışmanların belirlenmesi (atama) 
+
+
+
+ a. Tasarım ile İlişkili Dersler ve "Mezuniyet Projesi ve Tezi" derslerine başvuracak öğrencilerin 
+yaklaşık sayıları Bölüm Başkanlıkları tarafından, başvuran öğrenci sayısı ve ilgili öğretim üyesinin ders 
+y ükü göz önünde bulundurularak dengeli olarak belirlenir. 
+ b. Proje konusunun kapsamına uygun olarak en fazla 3 öğrenci aynı projede yer alabilir. 
+Çalışmanın içeriğinin birden fazla disiplini kapsaması durumunda öğrenci sayısı diğer disiplinlerden 
+ilave en fazla 2 öğrenci olacak şekilde arttırılabilir. 
+ 
+
+ c. ‘’Tasarım ile İlişkili Dersler’’ ve "Mezuniyet Projesi ve Tezi" konularının birbirini takip 
+etmesi beklenmektedir. Projelerin kapsamına ve ilgili öğretim üyesinin tavsiyesine bağlı olarak, aynı 
+k onu Güz ve Bahar yarıyıllarında devam edecek şekilde ikiye ayrılabilir. 
+ 
+
+Tasarım ile İlişkili Dersler ve "Mezuniyet Projesi ve Tezi" ile İlgili Esaslar 
+ 
+
+Konuların Tespiti ve Öğrencilere Dağıtılması 
+ 
+Madde 9-İlgili dersler kapsamında yaptırılacak projeler pratik ve uygulama gerektiren 
+
+çalışmalar olup, tek başına bir sistem tasarımı olabileceği gibi uygulamadaki büyük bir projenin parçası 
+şeklinde de olabilirler. Konular, öğretim üyeleri ve Bölüm Başkanlıkları tarafından “çok disiplinli” 
+çalışmalara da uygun olacak şekilde, öğrencilerin önceki derslerde edindikleri bilgi ve becerileri 
+kullanabilecekleri, mühendislik standartlarını, gerçekçi kısıtları ve koşulları içerecek bir ana tasarım 
+deneyimi oluşturacak şekilde belirlenir ve ilan edilir. Bölüm Başkanlıkları, öğrencilerin de proje konusu 
+önerebilmesine imkân sağlamalıdır. 
+ 
+
+Konuların tespitinde şu kriterlere dikkat edilir; 
+ 
+ a. Öğrencilere disiplin içi ve çok disiplinli takımlarda etkin biçimde çalışabilme becerisi; 
+bireysel çalışma yeteneği kazandırmalıdır. 
+ 
+
+ b. Proje konusunun araştırılması, incelenmesi ve sonuçlandırılmasında; Bölümün program 
+çıktılarının karşılanmasının yanı sıra ekonomik hususlar, çevre sorunları, sürdürülebilirlik, 
+üretilebilirlik, etik, sağlık ve güvenlik gibi sorunlara da çözüm önerileri getirmelidir. 
+ 
+
+ c. MÜDEK Program çıktılarından; “Mühendislik uygulamalarının evrensel ve toplumsal 
+boyutlarda sağlık, çevre ve güvenlik üzerindeki etkileri ve çağın mühendislik alanına yansıyan sorunları 
+hakkında bilgi; mühendislik çözümlerinin hukuksal sonuçları konusunda farkındalık.” çıktısını 
+karşılamalıdır. 
+ 
+
+ d. MÜDEK Program çıktılarından; “Karmaşık mühendislik problemlerini saptama, tanımlama, 
+formüle etme ve çözme becerisi; bu amaçla uygun analiz ve modelleme yöntemlerini seçme ve 
+uygulama becerisi” çıktısını karşılamalıdır. 
+ 
+
+ e. MÜDEK Program çıktılarından; “Karmaşık bir sistemi, süreci, cihazı veya ürünü gerçekçi 
+kısıtlar ve koşullar altında, belirli gereksinimleri karşılayacak şekilde tasarlama becerisi; bu amaçla 
+modern tasarım yöntemlerini uygulama becerisi” çıktısını karşılamalıdır. 
+ 
+
+ f. MÜDEK Program çıktılarından; “Türkçe sözlü ve yazılı etkin iletişim kurma becerisi; en az 
+bir yabancı dil bilgisi, etkin rapor yazma ve yazılı raporları anlama, tasarım ve üretim raporları 
+hazırlayabilme, etkin sunum yapabilme, açık ve anlaşılır talimat verme ve alma becerisi çıktısını 
+karşılamalıdır. 
+  
+ Madde 10-Tasarım dersini alan öğrenciler, Mühendislikte Tasarım Konu Belirleme ve 
+Değerlendirme Formunu (A1) doldurarak ders danışmanlarına teslim ederler. Bu süreç akademik 
+takvime göre derslerin başlamasından itibaren iki hafta içinde tamamlanır. 
+
+
+
+ 
+ Madde 11-"Mezuniyet Projesi ve Tezi" dersine yazılan öğrenciler; Bölüm Başkanlığından 
+temin edecekleri "Mezuniyet Projesi ve Tezi" Konu Belirleme ve Değerlendirme Formunu (A2) 
+doldurarak yarıyılın ilk iki (2) haftası içinde Bölüm Başkanlığına teslim eder. Bu formlar incelenir ve 
+Mezuniyet Projesi ve Tezi dersini alan öğrencilerin grupları, konuları ve yöneticileri ikinci hafta sonuna 
+kadar ilan edilir. 
+ 
+ Yarıyıl İçi Çalışma 
+ 
+ Madde 12-Proje konusu belirlenen öğrenci/grup, proje konusuyla ilgili bilgi ve literatür 
+araştırmasını tamamlar, projenin teknik detaylarını kâğıt üzerinde veya bilgisayar ortamında tasarlar, 
+projelendirir ve en geç 4. haftanın sonuna kadar kendine bir çalışma programı çıkarır. 
+Öğrenciler/gruplar, danışmanları ile görüşerek bu tasarımlarının uygulanabilirliği konusunda onay 
+alırlar. 
+ 
+Dördüncü haftadan başlayarak derslerin bitimine kadar her hafta grup üyeleri programda gösterilen ders 
+saatinde danışmanlarının gözetiminde toplanarak proje üzerinde birlikte çalışıp “Haftalık İlerleme 
+Raporu” hazırlar ve danışmanlarına sunarlar. Bu toplantılarda Danışman tarafından yoklama ve 
+çalışmalara katkı değerlemesi yapılarak yarıyıl içi çalışma notları takdir edilir. 
+ 
+
+ Jüriler ve Değerlendirme 
+ 
+ Madde 13-Tasarım ile İlişkili Dersler ve Mezuniyet Projesi ve Tezi değerlendirme jürileri, ilgili 
+bölümde yer alan öğretim üyeleri arasından seçilir. Projenin disiplinlerarası olması durumunda jüriye 
+ilgili Anabilim Dalından bir öğretim üyesi eklenebilir. Değerlendirmeler, projeyi yöneten öğretim üyesi 
+ve Bölüm Başkanının başkanlığında jüride yer alan öğretim üyelerinin belirleyecekleri notların aritmetik 
+ortalaması olarak tespit edilir. Notlandırma, öğrencinin yazılı olarak teslim ettiği kopya ve sözlü anlatım 
+performansı göz önünde bulundurularak yapılır. Öğrenciye başarılı olması durumunda jüri üyelerinin 
+yazılı metinde tespit ettikleri düzeltmelerin yapılabilmesi için 5 gün süre tanınır. Süre sonunda 
+düzeltilmiş metni teslim etmeyen öğrenci, aldığı not her ne olursa olsun dersten başarısız kabul edilir. 
+ 
+ Madde 14-Lisans öğrencilerinin Mezuniyet Projesi ve Tezi dersinin uygulama esasları 
+kapsamında, aşağıda belirtilen akademik faaliyetlerden en az birine ait belgeyi Mezuniyet Projesi ve 
+Tezi savunma tarihine kadar Mezuniyet Projesi ve Tezi danışmanı ve/veya sınav jürisine sunması 
+gerekmektedir. Bu şartı yerine getirmeyen öğrenciler Mezuniyet Projesi ve Tezi savunmasına 
+katılamazlar. 
+ 
+
+Yürürlük 
+ 
+
+Madde 14-Bu Yönerge 2025-2026 Eğitim-Öğretim Güz yarıyılından itibaren uygulanır. 
+ 
+
+Yürütme  
+ 
+Madde 15-Bu Yönerge İstanbul Gedik Üniversitesi Mühendislik Fakültesi Bölüm 
+
+Başkanlıkları tarafından yürütülür. 
+ 
+
+Hüküm bulunmayan hususlar 
+ 
+
+Madde 16-Bu Yönergede düzenlenmeyen hususlarda, ilgili mevzuat hükümleri ve Senato 
+kararları uygulanır. 
+
+
+
+EK - A1 
+
+ 
+İstanbul Gedik Üniversitesi Mühendislik Fakültesi 
+
+………….…………………….. Konu Belirleme Formu 
+ 
+
+ 
+
+                                                         Tarih: .....  / .....  /  20....  
+   
+
+  
+
+Öğrencinin Adı-Soyadı : 
+ 
+ 
+
+ 
+
+Öğrencinin Numarası : 
+ 
+  
+
+Öğrencinin Bölümü :    
+ 
+  
+
+ 
+
+Dersin Adı : 
+ 
+
+ 
+ 
+
+Dersin Yarıyılı :   20....  -  20....  Güz / Bahar 
+ 
+ 
+
+Çalışma Konusu :  
+ 
+  
+
+Öğrenci İmzası:  ◄ İmza 
+ 
+  
+
+Danışman İmzası:  ◄ İmza 
+ 
+
+ 
+
+ 
+
+ 
+İstanbul Gedik Üniversitesi Mühendislik Fakültesi 
+
+………….…………………….. Konu Belirleme Formu 
+ 
+
+ 
+
+                                                         Tarih: .....  / .....  /  20....  
+   
+
+  
+
+Öğrencinin Adı-Soyadı : 
+ 
+ 
+
+ 
+
+Öğrencinin Numarası : 
+ 
+  
+
+Öğrencinin Bölümü :    
+ 
+     
+
+Dersin Adı : 
+ 
+
+ 
+ 
+
+Dersin Yarıyılı :   20....  -  20....  Güz / Bahar 
+ 
+ 
+
+Çalışma Konusu:  
+ 
+  
+
+Öğrenci İmzası:  ◄ İmza 
+ 
+  
+
+Danışman İmzası :  ◄ İmza 
+ 
+
+ 
+
+
+
+         İSTANBUL GEDİK ÜNİVERSİTESİ EK - A2 
+         MÜHENDİSLİK FAKÜLTESİ 
+
+ 
+
+ 
+                             ………………………….. ………. DEĞERLENDİRME FORMU  
+ 
+
+BÖLÜMÜ: 
+
+ÖĞRENCİNİN NUMARASI: 
+
+ÖĞRENCİNİN ADI - SOYADI: 
+ 
+
+ÇALIŞMANIN BAŞLIĞI: 
+
+ 
+
+DANIŞMAN ADI SOYADI: 
+
+PUAN  PUAN 
+TARİH: İMZA: 
+
+(Üzerinden) (Verilen) 
+
+Ölçüt-1: Çalışmanın Yıl içi Değerlendirmesi 
+(Yıl içi Ara Raporu) (Danışman) 
+ 
+
+1. Amaç ve hedefler açık ve net bir şekilde tanımlanmış mı? 
+2. Projenin gerekliliklerinin analizi anlamlı bir şekilde yapılmış mı? 10  
+3. Projenin planlanması anlamlı bir şekilde yapılmış mı? 
+4. Yapılan araştırma ve kullanılacak kaynaklar doğru ve yeterli mi? 
+5. Öğrenci, danışmanı ile düzenli olarak görüşüyor mu? 
+ 
+
+Ölçüt-2: Çalışmanın İçeriği 
+ 
+
+Bu ölçüt için değerlendirme aşağıdaki dört husustan bir veya daha 
+fazlasının çalışmada bulunmasına göre yapılır. Tam not alınabilmesi 
+için bunlardan bir tanesinin eksiksiz olarak yapılmış olması yeterlidir. 
+1. Çalışmada öğrenci kendi simülasyonlarını yapmış mı? 
+2. Çalışmada öğrencinin kendisi bir donanım gerçekleştirmiş mi? 
+3. Çalışmada öğrencinin kendisi bir yazılım gerçekleştirmiş mi? 40  
+4. Çalışmada öğrenci ilgili alanda teorik bir altyapı oluşturmuş mu? 
+ 
+
+5. Yapılmış olan literatür çalışması konu ile ilgili ve doğru mu? 
+6. Özet, veriler ve sonuçlar kaliteli mi? 
+7. Amaçlar ile elde edilenlerin karşılaştırılması iyi mi? 
+8. Öneriler ve gelecek çalışmalar anlamlı mı? 
+
+Ölçüt-3: Çalışmanın Yazımı 
+ 
+
+1. Çalışma, Yazım Kılavuzu esaslarına göre hazırlanmış mı? 
+2. Atıfta bulunma doğru ve yeterli mi? 
+3. Yapılmış olan çalışma yeterli bir şekilde anlatılıyor mu? 20  
+4. Çalışma öğrencinin kendi cümlelerinden mi oluşuyor? 
+5. Kullanılan grafik, diyagram ve resimlerin kalitesi iyi mi? 
+6. Dilin kullanımı iyi mi? Açık ve anlaşılır bir anlatım var mı? 
+ 
+
+Ölçüt-4: Sunum ve Sözlü Sınav 
+ 
+
+1. Sunum açık ve anlaşılır mı? 
+2. Sunumun yapısı iyi mi? Giriş-Gelişme-Sonuç bütünlüğü var mı? 30  
+3. Dilin kullanımı iyi mi? 
+4. Zaman doğru kullanıldı mı? 
+5. Öğrenci sorulan sorulara doğru cevap verebildi mi?

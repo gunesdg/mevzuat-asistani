@@ -1,0 +1,96 @@
+"""
+Veri işleme ve anahtar kelime mantığı için hızlı testler.
+Model ya da FAISS gerektirmez:  python -m unittest discover tests
+"""
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+import data_processor as dp  # noqa: E402
+import retrieval  # noqa: E402
+
+SAMPLE = """\ufeff10 Haziran 2018 PAZAR Resmî Gazete Sayı : 30447
+YÖNETMELİK
+İstanbul Gedik Üniversitesinden:
+İSTANBUL GEDİK ÜNİVERSİTESİ ÖRNEK STAJ YÖNERGESİ
+BİRİNCİ BÖLÜM
+Amaç, Kapsam, Dayanak ve Tanımlar
+Amaç
+MADDE 1 – (1) Bu Yönergenin amacı, öğrencilerin staj esaslarını düzenlemektir.
+Staj Süresi
+Madde 2- (1) Staj süresi yirmi iş gününden az olamaz.
+(2) Madde 5'te belirtilen haller saklıdır.
+14.10.2025 19:33 kms.kaysis.gov.tr/Home/Goster/42048
+İKİNCİ BÖLÜM
+Son Hükümler
+Yürürlük
+Madde 3. Bu Yönerge Senatoda kabul edildiği tarihte yürürlüğe girer.
+"""
+
+
+class ProcessingTests(unittest.TestCase):
+    def setUp(self):
+        self.text = dp.clean_text(SAMPLE)
+        self.title = dp.guess_document_title(self.text)
+        self.chunks = dp.split_by_madde(self.text, "ornek.txt", self.title)
+
+    def test_title_skips_gazette_header(self):
+        self.assertEqual(self.title, "İSTANBUL GEDİK ÜNİVERSİTESİ ÖRNEK STAJ YÖNERGESİ")
+
+    def test_madde_formats_and_inline_reference(self):
+        # "MADDE 1 –", "Madde 2-", "Madde 3." yakalanmalı; "Madde 5'te" yakalanmamalı
+        self.assertEqual([c.madde_no for c in self.chunks], ["MADDE 1", "MADDE 2", "MADDE 3"])
+
+    def test_madde_titles_and_sections(self):
+        by_no = {c.madde_no: c for c in self.chunks}
+        self.assertEqual(by_no["MADDE 1"].madde_title, "Amaç")
+        self.assertEqual(by_no["MADDE 2"].madde_title, "Staj Süresi")
+        self.assertEqual(by_no["MADDE 3"].madde_title, "Yürürlük")
+        self.assertTrue(by_no["MADDE 2"].section.startswith("BİRİNCİ BÖLÜM"))
+        self.assertTrue(by_no["MADDE 3"].section.startswith("İKİNCİ BÖLÜM"))
+
+    def test_next_heading_and_noise_not_in_previous_chunk(self):
+        madde2 = next(c for c in self.chunks if c.madde_no == "MADDE 2")
+        self.assertNotIn("Yürürlük", madde2.text)
+        self.assertNotIn("İKİNCİ BÖLÜM", madde2.text)
+        self.assertNotIn("kaysis", madde2.text)
+
+    def test_glyph_fix(self):
+        self.assertEqual(dp.clean_text("ÇALIġMA ĠĢleyiĢi"), "ÇALIŞMA İşleyişi")
+
+    def test_unreadable_detection(self):
+        self.assertFalse(dp.is_readable("MADDE 1 – (1)      i   i  i .   " * 40))
+        self.assertTrue(dp.is_readable(SAMPLE))
+
+    def test_long_split_has_no_mid_word_cuts(self):
+        text = " ".join(f"kelime{i}" for i in range(800))
+        parts = dp.split_long_chunk(text, 500, 50)
+        self.assertGreater(len(parts), 1)
+        for p in parts:
+            self.assertTrue(p.split()[0].startswith("kelime"))
+            self.assertLessEqual(len(p), 500)
+
+
+class KeywordTests(unittest.TestCase):
+    def test_suffix_insensitive_match(self):
+        kws = retrieval.extract_keywords("Stajın süresi kaç gün?")
+        cand = {"document_title": "STAJ YÖNERGESİ", "madde_title": "Staj Süresi", "text": "Staj süresi yirmi iş günüdür."}
+        self.assertGreater(retrieval.keyword_boost_score(kws, cand), 0.8)
+
+    def test_title_match_beats_body_only(self):
+        kws = retrieval.extract_keywords("mühendislik fakültesi staj")
+        eng = {"document_title": "MÜHENDİSLİK FAKÜLTESİ STAJ YÖNERGESİ", "text": "staj"}
+        arch = {"document_title": "MİMARLIK BÖLÜMÜ STAJ YÖNERGESİ", "text": "staj fakültesi"}
+        self.assertGreater(retrieval.keyword_boost_score(kws, eng), retrieval.keyword_boost_score(kws, arch))
+
+    def test_sentence_split_removes_madde_header(self):
+        sents = retrieval.split_sentences("MADDE 6- (1) Staj süresi yirmi iş gününden az olamaz. (2) Stajlar yaz aylarında yapılır ve uzatılabilir.")
+        self.assertTrue(sents[0].startswith("(1) Staj süresi"))
+        self.assertEqual(len(sents), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,14 @@
+[
+  {"question": "Meslek yüksekokulunda staj süresi en az kaç iş günü?", "expected": [["159726.txt", "MADDE 6"], ["180733.txt", "MADDE 6"]]},
+  {"question": "Bütünleme sınavından alınan not nasıl değerlendirilir?", "expected": [["58336.txt", "MADDE 29"]]},
+  {"question": "Yurt dışındaki bir üniversiteden yatay geçiş için not ortalaması kaç olmalı?", "expected": [["205258.txt", "MADDE 8"]]},
+  {"question": "Çift ana dal programına kimler başvurabilir?", "expected": [["205257.txt", "MADDE 6"]]},
+  {"question": "Kütüphaneden kimler kitap ödünç alabilir?", "expected": [["65541.txt", "MADDE 11"]]},
+  {"question": "Yaz öğretiminde en fazla kaç ders alınabilir?", "expected": [["206802.txt", "MADDE 12"]]},
+  {"question": "Doktora programında kredili dersleri tamamlamanın azami süresi nedir?", "expected": [["82844.txt", "MADDE 18"]]},
+  {"question": "Lisans öğrencisi kaydını hangi durumlarda dondurabilir?", "expected": [["58336.txt", "MADDE 45"]]},
+  {"question": "Psikoloji bölümü stajı kaç iş günü sürer?", "expected": [["200642.txt", "MADDE 8"]]},
+  {"question": "ÖSYM bursu hangi durumda kesilir?", "expected": [["206713.txt", "MADDE 3"]]},
+  {"question": "Mühendislik fakültesinde işletmede mesleki eğitim sırasında rapor süresi uzarsa ne olur?", "expected": [["206714.txt", "MADDE 8"]]},
+  {"question": "Gedik Üniversitesi Yaz Okulu Yönetmeliği hâlâ yürürlükte mi?", "expected": [["74642.txt", "MADDE 1"]]}
+]

@@ -1,0 +1,946 @@
+﻿İSTANBUL GEDİK ÜNİVERSİTESİ 
+İŞ SAĞLIĞI VE GÜVENLİĞİ YÖNERGESİ 
+
+ 
+
+BİRİNCİ BÖLÜM 
+
+AMAÇ, KAPSAM, DAYANAK, TANIMLAR 
+
+AMAÇ 
+
+MADDE 1 – (1) Bu yönerge, İstanbul Gedik Üniversitesi bünyesinde bulunan tüm 
+yerleşke ve tesislerde, ilgili yasa, tüzük ve yönetmelikler gereğince alınacak İş Sağlığı ve 
+Güvenliğine ilişkin önlemleri belirlemek ve uygulanmasını sağlamak amacıyla hazırlanmıştır. 
+
+KAPSAM 
+
+MADDE 2 – (1) Bu yönerge, İstanbul Gedik Üniversitesi bünyesinde bulunan 
+“Cumhuriyet Mahallesi İlkbahar Sokak No: 1-3-5 Yakacık 34876 Kartal – İstanbul” adresinde 
+faaliyet gösteren İstanbul Gedik Üniversitesi Kartal Yerleşkesi , “Sülüntepe Mahallesi Yunus 
+Emre Caddesi No: 1/1 Şeyhli 34913 Pendik – İstanbul” adresinde faaliyet gösteren İstanbul 
+Gedik Üniversitesi Meslek Yüksekokulu, “Çamlık Mahallesi Nazende Sokak no: 2 Çamlık 
+Spor Tesisleri Kurtköy – İstanbul” adresinde faaliyet gösteren İstanbul Gedik Üniversitesi Spor 
+Bilimleri Fakültesi ve “Aydınlı Mahallesi Dersaadet Caddesi A- blok No: 53 Tuzla – İstanbul” 
+adresinde faaliyet gösteren İstanbul Gedik Üniversitesi Aydınlı Konukevi, akademik ve idari 
+çalışanlarını, stajyerlerini, alt işveren firma temsilcileri ve çalışanları ile Üniversiteyi her türlü 
+sebeple ziyaret eden ve hizmet sunan üçüncü kişileri kapsar. 
+
+DAYANAK 
+
+MADDE 3 – (1) Resmi Gazete 18.01.2013 tarih ve 28532 sayılı İş Sağlığı ve Güvenliği 
+Kurulları Hakkında Yönetmelik 
+
+(2) Resmi Gazete 31.01.2013 tarih 28545 sayılı Resmi Gazete: İş Güvenliği 
+Uzmanlarının Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik 
+
+(3) Resmi Gazete 30.04.2015 tarih 29342 sayılı Resmi Gazete: İş Güvenliği 
+Uzmanlarının Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelikte Değişiklik 
+Yapılmasına Dair Yönetmelik 
+
+(4) Resmi Gazete 20.07.2013 tarih ve 28713 sayılı İşyeri Hekimi ve Diğer Sağlık 
+Personelinin Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik 
+
+(5) Resmi Gazete 18.12.2014 tarih 29209 sayılı Resmi Gazete: İşyeri Hekimi ve Diğer 
+Sağlık Personelinin Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelikte Değişiklik 
+Yapılmasına Dair Yönetmelik 
+
+(6) Resmi Gazete 17.07.2013 tarih ve 28710 sayılı İşyeri Bina ve Eklentilerinde 
+Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik 
+
+(7) Resmi Gazete 29.12.2012 tarih ve 28512 sayılı İş Sağlığı ve Güvenliği Hizmetleri 
+Yönetmeliği 
+
+(8) Resmi Gazete 18.12.2014 tarih ve 29209 sayılı İş Sağlığı ve Güvenliği Hizmetleri 
+Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik 
+
+ 1 
+
+
+
+(9) Resmi Gazete 25.04.2013 tarih ve 28628 sayılı İş Ekipmanlarının Kullanımında 
+Sağlık  ve Güvenlik Şartları Yönetmeliği 
+
+(10) Resmi Gazete 23.07.2016 tarih ve 29779 sayılı İş Ekipmanlarının Kullanımında 
+Sağlık ve Güvenlik Şartları Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik 
+
+(11) Resmi Gazete 15.05.2013 tarih ve 28648 sayılı Çalışanların İş Sağlığı ve Güvenliği 
+Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik 
+
+(12) Resmi Gazete 23.12.2003 tarih ve 25325 sayılı Yapı İşlerinde Sağlık ve Güvenlik 
+Yönetmeliği 
+
+(13) Resmi Gazete 02.07.2013 tarih ve 28695 sayılı Kişisel Koruyucu Donanımların 
+İşyerlerinde Kullanılması Hakkında Yönetmelik 
+
+(14) Resmi Gazete 23.12.2003 tarih ve 25325 sayılı Güvenlik ve Sağlık İşaretleri 
+Yönetmeliği 
+
+(15) Resmi Gazete 27.09.2008 tarih ve 27010 sayılı Alt İşveren Yönetmeliği 
+
+(16) Resmi Gazete 29.12.2012 tarih ve 28512 sayılı İş Sağlığı ve Güvenliği Risk 
+Değerlendirmesi Yönetmeliği 
+
+(17) Resmi Gazete 09.09.2009 tarih ve 27344 sayılı Binaların Yangından Korunması 
+Hakkında Yönetmelik 
+
+(18) Resmi Gazete 09.07.2015 tarih ve 29411 sayılı Binaların Yangından Korunması 
+Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik 
+
+TANIMLAR 
+
+MADDE 4 – (1) Bu yönergede geçen, 
+
+a. Bakanlık: Çalışma ve Sosyal Güvenlik Bakanlığını, 
+
+b. Üniversite: İstanbul Gedik Üniversitesini, 
+
+c. Yönerge: İstanbul Gedik Üniversitesi İş Sağlığı ve Güvenliği Yönergesini, 
+
+d. İşyeri: İstanbul Gedik Üniversitesi bünyesinde bulunan, mal veya hizmet üretmek 
+amacıyla maddi olan ve olmayan unsurlar ile çalışanın birlikte örgütlendiği, işverenin işyerinde 
+ürettiği mal veya hizmet ile nitelik yönünden bağlılığı bulunan ve aynı yönetim altında 
+örgütlenen yerler, dinlenme, çocuk emzirme, yemek, uyku, yıkanma, muayene ve bakım, beden 
+ve meslekî eğitim yerleri ve avlu gibi diğer eklentiler ve araçları da içeren organizasyonu, 
+
+e. İş Sağlığı ve Güvenliği Kurulu: 50’den fazla çalışanı olan işyerlerinde İş Sağlığı ve 
+Güvenliğine ilişkin tehlikeleri ve önlemleri değerlendirmek, tedbirleri belirlemek, işyerinde 
+çalışanlara yol göstermek amacıyla 18.01.2013 tarihli ve 28532 sayılı Resmi Gazete’ de 
+yayımlanan İş Sağlığı ve Güvenliği Kurulları görev, yetki ve sorumluluklarını yerine getirmek 
+için çalışanlardan seçilen kurulu, 
+
+f. İş Sağlığı ve Güvenliği Kurul Başkanı: İş Sağlığı ve Güvenliği Kurulları Hakkında 
+Yönetmelik’e uygun olarak oluşturulmuş İş Sağlığı ve Güvenliği Kuruluna başkanlık yapan, 
+işveren veya işveren tarafından görevlendirilmiş yetkili  çalışanı, 
+
+ 2 
+
+
+
+g. İş Sağlığı ve Güvenliği Kurul Sekreteri: İş Sağlığı ve Güvenliği Kurulları 
+Hakkında Yönetmelik’e uygun olarak oluşturulmuş İş Sağlığı ve Güvenliği Kurulunun toplantı 
+organizasyonu ve dokümantasyonu işlerinden sorumlu Üniversitenin İş Sağlığı ve Güvenliği 
+Uzmanını , 
+
+h. İşveren: Çalışan istihdam eden gerçek veya tüzel kişi yahut tüzel kişiliği olmayan 
+kurum ve kuruluşlardır. 
+
+i. İşveren Vekili: İşveren adına işin yönetim görevini yapan kişileri, 
+
+j. İşyeri Hekimi: İş sağlığı ve güvenliği alanında görev yapmak üzere bakanlıkça 
+yetkilendirilmiş işyeri hekimliği belgesine sahip hekimi, 
+
+k. İş Güvenliği Uzmanı: İş sağlığı ve güvenliği alanında görev yapmak üzere 
+bakanlıkça yetkilendirilmiş iş güvenliği uzmanlığı belgesine sahip kişiyi, 
+
+l. İş Sağlığı ve Güvenliği Çalışan Temsilcisi: İşyerinde, İş Sağlığı ve Güvenliği ile 
+ilgili çalışmalara katılma, çalışmaları izleme, tedbir alınmasını isteme, tekliflerde bulunma ve 
+benzeri konularda çalışanları temsil etmeye yetkili çalışanı, 
+
+m. Acil Durum Müdahale Ekibi: Acil durum konularında, dışarıdan yardım gelene 
+kadar durumu kontrol altında tutmak için Üniversite çalışanları arasından seçilmiş ekibi, 
+
+n. Risk Değerlendirmesi Destek Ekibi: İş sağlığı ve güvenliği koşulları açısından risk 
+faktörünün yüksek olduğu alanlarda çalışan, işi gereği alanı iyi tanıyan ve Birim Yöneticisi 
+onayı ile seçilen kişilerden oluşturulan ekibi, 
+
+o. İş Kazası: İşyerinde veya işin yürütümü nedeniyle meydana gelen, ölüme, 
+yaralanmaya veya maddi hasara sebep olan olayı, 
+
+p. Meslek Hastalığı: Mesleki risklere maruz kalma sonucu ortaya çıkan hastalığı, 
+
+r. Tehlike: İşyerinde var olan ya da dışarıdan gelebilecek, çalışanı veya işyerini 
+etkileyebilecek zarar veya hasar verme potansiyelini, 
+
+s. Tehlike Sınıfı: İş sağlığı ve güvenliği açısından, yapılan işin özelliği, işin her 
+safhasında kullanılan veya ortaya çıkan maddeler, iş ekipmanı, çalışma yöntem ve şekilleri, 
+çalışma ortam ve şartları ile ilgili diğer hususlar dikkate alınarak az tehlikeli, tehlikeli ve çok 
+tehlikeli olarak belirlenen ve işyerinin yer aldığı tehlike grubunu, 
+
+t. Risk: Tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonuç 
+meydana gelme ihtimalini, 
+
+u. Risk Değerlendirmesi: İşyerinde var olan ya da dışarıdan gelebilecek tehlikelerin 
+belirlenmesi, bu tehlikelerin riske dönüşmesine yol açan faktörler ile tehlikelerden kaynaklanan 
+risklerin analiz edilerek derecelendirilmesi ve kontrol tedbirlerinin kararlaştırılması amacıyla 
+yapılan çalışmaları, 
+
+v. Önleme: İşyerinde yürütülen işlerin bütün safhalarında İş Sağlığı ve Güvenliği ile 
+ilgili riskleri ortadan kaldırmak veya azaltmak için planlanan ve alınan tedbirlerin tamamını, 
+
+y. Kişisel Koruyucu Donanım: Bir veya birden fazla sağlık ve güvenlik tehlikesine 
+karşı korunmak için kişilerce giyinmek veya taşınmak zorunda olan herhangi bir cihaz, alet 
+veya malzemeyi ifade eder. 
+
+ 3 
+
+
+
+z. Periyodik kontrol: İşyerine ait işlerin yapılmasında kullanılan herhangi bir makine, 
+alet, tesis ve tesisatın ilgili mevzuatına uygun, öngörülen aralıklarda ve yöntemlerle yetkili 
+kişilerce yapılan muayene, deney ve test faaliyetlerini, 
+
+aa. Öneri ve Tespit Defteri: İşyeri hekimi ve iş güvenliği uzmanı tarafından yapılan 
+tespit ve tavsiyelerin kayıt altına alındığı defteri ifade eder. 
+
+İKİNCİ BÖLÜM 
+
+SORUMLULUKLAR 
+
+Genel Sorumluluklar 
+
+MADDE 5 – (1) Bu Yönergenin uygulatılmasından Rektörlük makamı sorumludur. 
+
+(2) İstanbul Gedik Üniversitesi akademik, idari çalışanları, stajyerleri ve alt işveren 
+firma temsilcileri ve çalışanları bu Yönerge ile belirlenen ve ilgili yasalar esas alınarak 
+oluşturulan her türlü iç uygulamayı yerine getirirler. 
+
+(3) İş Sağlığı ve Güvenliği Kurulu; bu yönergenin hazırlanmasını ve gerektiğinde 
+değişen koşullara ve mevzuata göre güncellenmesini ve yürürlüğe girmesini sağlar. 
+
+İşveren – İşveren Vekilinin Sorumlulukları 
+
+MADDE 6 – (1) Mesleki risklerin önlenmesi, eğitim ve bilgi verilmesi dâhil her türlü 
+tedbirin alınması, organizasyonun yapılması, gerekli araç ve gereçlerin sağlanması, sağlık ve 
+güvenlik tedbirlerinin değişen şartlara uygun hale getirilmesi ve mevcut durumun iyileştirilmesi 
+için çalışmalar yapar. 
+
+(2) İşyerinde alınan İş Sağlığı ve Güvenliği tedbirlerine uyulup uyulmadığını izler, 
+denetler ve uygunsuzlukların giderilmesini sağlar. 
+
+(3) Çalışanların İş Sağlığı ve Güvenliği koşullarının sağlanması ve mesleki risklerin 
+önlenmesi için risk değerlendirmesi yaptırır. 
+
+(4) Risk değerlendirmesi sonrası genç, yaşlı, engelli, gebe veya emziren çalışanlar gibi 
+özel politika gerektiren grupların özel olarak dikkate alınmasını sağlar. 
+
+(5) Hayati ve özel tehlike bulunan yerlere mesleki bilgi ve yeterliliği olan ve Üniversite 
+tarafından görevlendirilmiş çalışanlar hariç kimsenin girmemesi için gerekli tedbirleri alır. 
+
+(6) İş Sağlığı ve Güvenliği konusunda işyeri dışındaki uzman kişi veya kuruluşlardan 
+hizmet alması bu konudaki sorumluluğunu ortadan kaldırmaz. 
+
+(7) İşveren, İş Sağlığı ve Güvenliği tedbirlerinin maliyetini çalışanlara yansıtmaksızın 
+yerine getirir. 
+
+(8) Acil durumda çalışanlar arasından acil durum ekibine seçilenlerin güvenlik birimi 
+ile çalışmasına müsaade eder. 
+
+(9) Öneri ve Tespit Defteri’nin imzalanması veya düzenli tutulmasından İşveren veya 
+İşveren vekili sorumludur. 
+
+(10) İş Sağlığı ve Güvenliği Kurulunca hazırlanan toplantı tutanaklarını, kaza ve diğer 
+ 4 
+
+
+
+vakaların inceleme raporlarını ve işyerinde yapılan denetim sonuçlarına ait kurul raporlarını, iş 
+müfettişlerinin incelemesini sağlamak amacıyla, işyerinde bulundurmakla yükümlüdür. 
+
+(11) İş Sağlığı ve Güvenliği Kurullarında mevzuata uygun olarak verilen kararları 
+uygulamakla yükümlüdür. 
+
+(12) İşle ilgili her konuda çalışanların  sağlık ve güvenliğini korumakla yükümlüdür. 
+
+(13) Çalışanların İş Sağlığı ve Güvenliği konusundaki yükümlülükleri, işverenin 
+sorumluluğu ilkesini etkilemez. 
+
+(14) Sağlık ve güvenlik önlemlerinin değişen şartlara uygun hale getirilmesi ve mevcut 
+durumun sürekli iyileştirilmesi amaç ve çalışması içinde olur. 
+
+(15) Çalışana herhangi bir görev verirken, çalışanın sağlık ve güvenlik yönünden 
+uygunluğunu göz önüne alır. 
+
+(16) Ciddi tehlike bulunduğu bilinen özel yerlere sadece yeterli bilgi ve talimat verilen 
+çalışanların girebilmesi için uygun önlemleri alır. 
+
+(17) İşyerinde sağlık ve güvenlikle ilgili koruyucu ve önleyici hizmetlerin yerine 
+getirilmesi için aşağıda belirtilen hususlara uyar; 
+
+a. İşyerindeki sağlık ve güvenlik risklerini önlemek ve koruyucu hizmetleri yürütmek 
+üzere,   işyerinden bir veya birden fazla kişiyi görevlendirir. 
+
+b. İşyerinde bu görevleri yürütebilecek nitelikte personel bulunmaması halinde, işveren 
+dışarıdan bu konuda yeterlik belgesi olan uzman kişi veya kuruluşlardan hizmet alır. 
+
+c. Hizmet aldığı kişi veya kuruluşlara, çalışanların sağlık ve güvenliğini etkilediği 
+bilinen veya etkilemesi muhtemel faktörler hakkında bilgi verir. 
+
+(18) İş Sağlığı ve Güvenliği konularında çalışanların görüşlerini alır, öneri getirme hakkı 
+tanır ve bu konulardaki görüşmelerde yer almalarını ve dengeli katılımlarını sağlar. 
+
+İş Güvenliği Uzmanlarının Sorumlulukları 
+
+MADDE 7 – (1) İş Güvenliği Uzmanlarının Görev, Yetki, Sorumluluk ve Eğitimleri 
+Hakkında Yönetmeliğe uygun olarak, mesleğin gerektirdiği etik ilkeler ve mesleki bağımsızlık 
+içerisinde görevini yürütür. 
+
+(2) İş Sağlığı ve Güvenliği ile ilgili tedbirleri İşveren Vekili’ ne yazılı olarak beyan 
+eder. 
+
+(3) İş mevzuatı, çevre mevzuatı ile İş Sağlığı ve Güvenliği ve çevreyi ilgilendiren 
+kanun, tüzük ve yönetmeliklerdeki değişiklikleri takip ederek İş Sağlığı ve Güvenliği Kurul 
+üyelerine gerekli bildirimleri yapar. 
+
+(4) Görevlerini yaparken, işin normal akışını mümkün olduğu kadar aksatmamak ve 
+verimli bir çalışma ortamının sağlanmasına katkıda bulunmak, işverenin ve işyerinin meslek 
+sırları, ekonomik ve ticari durumları ile ilgili bilgileri gizli tutmakla yükümlüdür. 
+
+(5) İş Sağlığı ve Güvenliği hizmetlerinin yürütülmesindeki ihmallerinden dolayı, 
+hizmet sundukları işverene karşı sorumludur. 
+
+ 5 
+
+
+
+(6) İşverene yazılı olarak bildirilen İş Sağlığı ve Güvenliği ile ilgili alınması gereken 
+tedbirlerden acil durdurma gerektiren haller ile yangın, patlama, göçme, kimyasal sızıntı gibi 
+hayati tehlike arz edenleri, belirlenecek makul bir süre içinde işveren tarafından yerine 
+getirilmemesi  hâlinde, işyerinin bağlı bulunduğu çalışma ve iş kurumu il müdürlüğüne yazılı 
+olarak  bildirmekle yükümlüdür. 
+
+(7) Görevlendirildiği işyerinde yapılan çalışmalara ilişkin tespit ve tavsiyeleri işyeri 
+hekimi ile birlikte yapılan çalışmaları ve gerekli gördüğü diğer hususları onaylı deftere yazar. 
+
+(8) İşyerinde meydana gelen iş kazası ve meslek hastalıklarının nedenlerinin 
+araştırılması ve tekrarlanmaması için alınacak önlemler konusunda çalışmalar yaparak işverene 
+önerilerde bulunur. 
+
+(9) İşyerinde meydana gelen ancak ölüm ya da yaralanmaya neden olmayan, ancak 
+çalışana, ekipmana veya işyerine zarar verme potansiyeli olan olayların nedenlerinin 
+araştırılması konusunda çalışma yapar ve işverene önerilerde bulunur. 
+
+(10) İş sağlığı ve güvenliği yönünden risk değerlendirmesi yapılmasıyla ilgili 
+çalışmalara ve uygulamalara katılır, risk değerlendirmesi sonucunda alınması gereken sağlık ve 
+güvenlik önlemleri konusunda işverene önerilerde bulunur ve takibini yapar. 
+
+(11) Çalışma ortamının gözetimini yapar, işyerinde İş Sağlığı ve Güvenliği mevzuatı 
+gereği yapılması gereken periyodik bakım, kontrol ve ölçümleri planlar ve uygulamaları kontrol 
+eder. 
+
+(12) İşyerinde kaza, yangın veya patlamaların önlenmesi için yapılan çalışmalara katılır, 
+bu konuda işverene önerilerde bulunur, uygulamaları takip eder; doğal afet, kaza, yangın veya 
+patlama gibi durumlar için acil durum planlarının hazırlanması çalışmalarına katılır, bu  
+konuyla ilgili periyodik eğitimlerin ve tatbikatların yapılmasını ve acil durum planı 
+doğrultusunda hareket edilmesini izler ve kontrol eder. 
+
+(13) Çalışanların İş Sağlığı ve Güvenliği eğitimlerinin ilgili mevzuata uygun olarak 
+planlanması konusunda çalışma yaparak işverenin onayına sunar ve uygulamalarını yapar  veya  
+kontrol eder. 
+
+(14) Çalışma ortamıyla ilgili İş Sağlığı ve Güvenliği çalışmaları ve çalışma ortamı 
+gözetim sonuçlarının kaydedildiği yıllık değerlendirme raporunu işyeri hekimi ile işbirliği 
+halinde hazırlar. 
+
+(15) Çalışanlara yönelik bilgilendirme faaliyetlerini düzenleyerek işverenin onayına 
+sunar ve uygulamasını kontrol eder. 
+
+(16) Gerekli yerlerde kullanılmak amacıyla İş Sağlığı ve Güvenliği talimatlarını 
+işverenin onayına sunar ve uygulamasını kontrol eder. 
+
+(17) Bakanlıkça belirlenecek İş Sağlığı ve Güvenliğini ilgilendiren konularla ilgili 
+bilgileri, İSG KATİP sistemi üzerinden  bildirir. 
+
+(18) İşyeri hekimiyle birlikte iş kazaları ve meslek hastalıklarıyla ilgili değerlendirme 
+yapar, tehlikeli olayın tekrarlanmaması için inceleme ve araştırma yaparak gerekli önleyici 
+faaliyet planlarını hazırlar ve uygulamaları takip eder. 
+
+(19) Bir sonraki yılda gerçekleştirilecek İş Sağlığı ve Güvenliği ile ilgili faaliyetlerin yer 
+aldığı yıllık çalışma planını işyeri hekimiyle birlikte hazırlar. 
+
+ 6 
+
+
+
+(20) Bulunması halinde üyesi olduğu İş Sağlığı ve Güvenliği kuruluyla işbirliği içinde 
+çalışır. 
+
+(21) Çalışan temsilcisi ve destek elemanlarının çalışmalarına destek sağlar ve bu 
+kişilerle işbirliği yapar. 
+
+(22) Görevinin gerektirdiği konularda işverenin bilgisi dâhilinde ilgili kurum ve 
+kuruluşlarla işyerinin iç düzenlemelerine uygun olarak işbirliği yapar. 
+
+İşyeri Hekimlerinin Sorumlulukları 
+
+MADDE 8 – (1) İşyeri Hekimi ve Diğer Sağlık Personelinin, Yetki, Sorumluluk ve 
+Eğitimleri Hakkında Yönetmeliğe uygun olarak görevini yürütür. 
+
+(2) İş sağlığı hizmetlerini yürütmek üzere görevlendirilen işyeri hekimlerinin 
+görevlerini yerine getirmeleri nedeniyle hak ve yetkileri kısıtlanamaz. Bu kişiler, görevlerini 
+mesleğin gerektirdiği etik ilkeler ve mesleki bağımsızlık kuralları içerisinde yürütür. 
+
+(3) İşyeri hekimi İş Sağlığı ile ilgili tedbirleri İşveren Vekiline yazılı olarak beyan eder. 
+
+(4) İşyeri hekimi, işyerinde bulunması halinde diğer sağlık personeli ile birlikte çalışır. 
+
+(5) İş sağlığı ve güvenliği hizmetleri kapsamında çalışanların sağlık gözetimi ve 
+çalışma ortamının gözetimi ile ilgili işverene rehberlik yapar. 
+
+(6) İşyerinde  yapılan  çalışmalar  ve  yapılacak  değişikliklerle ilgili  olarak  işyerinin 
+tasarımı, kullanılan maddeler de dâhil olmak üzere işin planlanması, organizasyonu ve 
+uygulanması, kişisel koruyucu donanımların seçimi konularının İş Sağlığı ve Güvenliği 
+mevzuatına ve genel İş Sağlığı kurallarına uygun olarak sürdürülmesini sağlamak için işverene 
+önerilerde bulunur. 
+
+(7) İşyerinde çalışanların sağlığının geliştirilmesi amacıyla gerekli aktiviteler 
+konusunda işverene tavsiyelerde bulunur. 
+
+(8) İş sağlığı ve güvenliği alanında yapılacak araştırmalara katılır, ayrıca işin 
+yürütümünde ergonomik ve psikososyal riskler açısından çalışanların fiziksel ve zihinsel 
+kapasitelerini dikkate alarak iş ile çalışanın uyumunun sağlanması ve çalışma ortamındaki stres 
+faktörlerinden korunmaları için araştırmalar yapar ve bu araştırma sonuçlarını rehberlik 
+faaliyetlerinde dikkate alır. 
+
+(9)  Kantin, yemekhane, yatakhane, kreş ve emzirme odaları ile soyunma odaları, duş 
+ve tuvaletler dahil olmak üzere işyeri bina ve eklentilerinin genel hijyen şartlarını sürekli 
+izleyip denetler, çalışanlara yürütülen işin gerektirdiği beslenme ihtiyacının ve uygun içme 
+suyunun sağlanması konularında tavsiyelerde bulunur. 
+
+(10) İşyerinde meydana gelen iş kazası ve meslek hastalıklarının nedenlerinin 
+araştırılması ve tekrarlanmaması için alınacak önlemler konusunda çalışmalar yaparak işverene 
+önerilerde bulunur. 
+
+(11) İşyerinde meydana gelen ancak ölüm ya da yaralanmaya neden olmadığı halde 
+çalışana, ekipmana veya işyerine zarar verme potansiyeli olan olayların nedenlerinin 
+araştırılması konusunda çalışma yapar ve işverene önerilerde bulunur. 
+
+(12) İş sağlığı ve güvenliğiyle ilgili alınması gereken tedbirleri işverene yazılı olarak 
+ 7 
+
+
+
+bildirir. 
+
+(13) İş sağlığı ve güvenliği yönünden risk değerlendirmesi yapılmasıyla ilgili 
+çalışmalara ve uygulamalara katılır, risk değerlendirmesi sonucunda alınması gereken sağlık ve 
+güvenlik önlemleri konusunda işverene önerilerde bulunur ve takibini yapar. 
+
+(14) Gebe veya emziren kadınlar, 18 yaşından küçükler, meslek hastalığı tanısı veya ön 
+tanısı olanlar, kronik hastalığı olanlar, yaşlılar, malul ve engelliler, alkol, ilaç ve uyuşturucu 
+bağımlılığı olanlar, birden fazla iş kazası geçirmiş olanlar gibi özel politika gerektiren grupları 
+yakın takip ederek korumasını yapar, bilgilendirir ve yapılacak risk değerlendirmesinde özel 
+olarak dikkate alır. 
+
+(15) Sağlık gözetimi kapsamında yapılacak işe giriş ve periyodik muayeneler ve 
+tetkiklerle ilgili çalışanları bilgilendirir  ve onların rızasını alır. 
+
+(16) Gece postaları da dâhil olmak üzere çalışanların sağlık gözetimini yapar. 
+
+(17) Çalışanın kişisel özellikleri, işyerinin tehlike sınıfı ve işin niteliği öncelikli olarak 
+göz önünde bulundurularak uluslararası standartlar ile işyerinde yapılan risk değerlendirmesi 
+sonuçları doğrultusunda; ve ilgili mevzuatta belirtilen sürelerde çalışanların periyodik 
+kontrollerini yapar. Ancak işyeri hekiminin gerek görmesi halinde bu süreler kısaltılır. 
+
+(18) Çalışanların yapacakları işe uygun olduklarını belirten işe giriş ve periyodik sağlık 
+muayenesi ile gerekli tetkiklerin sonuçlarını  düzenler  ve işyerinde muhafaza eder. 
+
+(19) Özel politika gerektiren gruplar, meslek hastalığı tanısı veya ön tanısı alanlar, 
+kronik hastalığı, madde bağımlılığı, birden fazla iş kazası geçirmiş olanlar gibi çalışanların, 
+uygun işe yerleştirilmeleri için gerekli sağlık muayenelerini yaparak rapor düzenler, meslek  
+hastalığı tanısı veya ön tanısı almış çalışanın olması durumunda kişinin çalıştığı ortamdaki 
+diğer çalışanların sağlık muayenelerini tekrarlar. Sağlık sorunları nedeniyle işe devamsızlık 
+durumları ile işyerinde olabilecek sağlık tehlikeleri arasında bir ilişkinin olup olmadığını tespit 
+eder, gerektiğinde çalışma ortamı ile  ilgili ölçümler yapılmasını planlayarak işverenin onayına 
+sunar ve alınan sonuçların çalışanların sağlığı yönünden değerlendirmesini yapar. 
+
+(20) Çalışanların sağlık nedeniyle tekrarlanan işten uzaklaşmalarından sonra işe 
+dönüşlerinde talep etmeleri halinde işe dönüş muayenesi yaparak eski görevinde çalışması 
+sakıncalı bulunanlara mevcut sağlık durumlarına uygun bir görev verilmesini tavsiye ederek 
+işverenin onayına sunar. 
+
+(21) Bulaşıcı hastalıkların kontrolü için yayılmayı önleme ve bağışıklama çalışmalarının 
+yanı sıra gerekli hijyen eğitimlerini verir,  gerekli muayene ve tetkiklerinin yapılmasını sağlar. 
+
+(22) Çalışanların İş Sağlığı ve Güvenliği eğitimlerinin ilgili mevzuata uygun olarak 
+planlanması konusunda çalışma yaparak işverenin onayına sunar ve uygulamalarını yapar veya 
+kontrol eder. 
+
+(23) İşyerinde ilkyardım ve acil müdahale hizmetlerinin organizasyonu ve personelin 
+eğitiminin sağlanması çalışmalarını ilgili mevzuat doğrultusunda yürütür. 
+
+(24) Yöneticilere, bulunması halinde İş Sağlığı ve Güvenliği kurulu üyelerine ve 
+çalışanlara genel sağlık, İş Sağlığı ve Güvenliği, hijyen, bağımlılık yapan maddelerin 
+kullanımının zararları, kişisel koruyucu donanımlar ve toplu korunma yöntemleri konularında 
+eğitim verir, eğitimin sürekliliğini sağlar. 
+
+ 8 
+
+
+
+(25) Çalışanları işyerindeki riskler, sağlık gözetimi, yapılan işe giriş ve periyodik 
+muayeneler konusunda bilgilendirir. 
+
+(26) İş sağlığı ve güvenliği çalışmaları ve sağlık gözetimi sonuçlarının kaydedildiği 
+yıllık değerlendirme raporunu iş güvenliği uzmanı ile işbirliği halinde hazırlar. 
+
+(27) Bakanlıkça belirlenecek İş Sağlığı ve Güvenliği ilgilendiren konularla ilgili bilgileri 
+İSG KATİP sistemi üzerinden Genel Müdürlüğe bildirir. 
+
+(28) Sağlık gözetimi sonuçlarına göre, iş güvenliği uzmanı ile işbirliği içinde çalışma 
+ortamının gözetimi kapsamında gerekli ölçümlerin yapılmasını önerir,  ölçüm sonuçlarını 
+değerlendirir. 
+
+(29) Bulunması halinde üyesi olduğu İş Sağlığı ve Güvenliği kuruluyla işbirliği içinde 
+çalışır. 
+
+(30) İşyerinde İş Sağlığı ve Güvenliği konularında bilgi ve eğitim sağlanması için ilgili 
+taraflarla işbirliği yapar. 
+
+(31) İş kazaları ve meslek hastalıklarının analizi, iş uygulamalarının iyileştirilmesine 
+yönelik programlar ile yeni teknoloji ve donanımın sağlık açısından değerlendirilmesi ve test 
+edilmesi gibi mevcut uygulamaların iyileştirilmesine yönelik programların geliştirilmesi 
+çalışmalarına katılır. 
+
+(32) İş kazasına uğrayan veya meslek hastalığına yakalanan çalışanların rehabilitasyonu 
+konusunda ilgili birimlerle işbirliği yapar. 
+
+(33) İş sağlığı ve güvenliği alanında yapılacak araştırmalara katılır. 
+
+(34) Gerekli yerlerde kullanılmak amacıyla İş Sağlığı ve Güvenliği talimatları ile 
+çalışma izin prosedürlerinin hazırlanmasında iş güvenliği uzmanına katkı sağlar. 
+
+(35) Bir sonraki yılda gerçekleştirilecek İş Sağlığı ve Güvenliği ile ilgili faaliyetlerin yer 
+aldığı yıllık çalışma planını iş güvenliği uzmanıyla birlikte hazırlar. 
+
+(36) İşyerinde görevli çalışan temsilcisi ve destek elemanlarının çalışmalarına destek 
+sağlar ve bu çalışanlarla işbirliği yapar. 
+
+(37) İşyerinde belirlediği hayati tehlikenin ciddi ve önlenemez olması ve bu hususun acil 
+müdahale gerektirmesi halinde işin durdurulması için işverene başvurur. 
+
+(38) Görevi gereği işyerinin bütün bölümlerinde İş Sağlığı ve Güvenliği konusunda 
+inceleme ve araştırma yapar, gerekli bilgi ve belgelere ulaşır ve çalışanlarla görüşür. 
+
+(39) Görevinin gerektirdiği konularda işverenin bilgisi dâhilinde ilgili kurum ve 
+kuruluşlarla işyerinin iç düzenlemelerine uygun olarak işbirliği yapar. 
+
+(40) Yönetmelikte belirtilen görevlerini yaparken, işverenin ve işyerinin meslek sırları, 
+ekonomik ve ticari durumları hakkındaki bilgiler ile çalışanın kişisel sağlık dosyasındaki 
+bilgileri gizli tutmakla yükümlüdür. 
+
+(41) İş Sağlığı ve Güvenliği hizmetlerinin yürütülmesindeki ihmallerinden dolayı, 
+hizmet sundukları işverene karşı sorumludur. 
+
+ 9 
+
+
+
+(42) İşverene yazılı olarak bildirdikleri İş Sağlığı ve Güvenliği ile ilgili alınması gereken 
+tedbirlerden acil durdurma gerektiren haller ile yangın, patlama, göçme, kimyasal sızıntı gibi 
+hayati tehlike arz edenleri, belirlenecek makul bir süre içinde işveren tarafından yerine 
+getirilmemesi hâlinde, işyerinin bağlı bulunduğu çalışma ve iş kurumu il müdürlüğüne yazılı 
+olarak bildirmekle yükümlüdür. 
+
+(43) Görevlendirildiği işyerinde yapılan çalışmalara ilişkin tespit ve tavsiyeleri ile işyeri 
+hekiminin görevleri başlıklı dokuzuncu maddede belirtilen hususlara ait çalışmalarını, iş 
+güvenliği uzmanı ile birlikte yapılan çalışmaları ve gerekli gördüğü diğer hususları onaylı 
+deftere yazar. 
+
+(44) Meslek hastalığı ön tanısı koyduğu vakaları, Sosyal Güvenlik Kurumu tarafından 
+yetkilendirilen sağlık hizmeti sunucularına sevk eder.  
+
+ÜÇÜNCÜ BÖLÜM 
+
+İŞ SAĞLIĞI VE GÜVENLİĞİ KURULUNUN YAPISI, KURULUŞ ESASLARI 
+VE İŞLEYİŞİ 
+
+İş Sağlığı ve Güvenliği Kurulu 
+
+MADDE 9 – (1) İş Sağlığı ve Güvenliği Kurulu, 6331 sayılı İş Sağlığı ve Güvenliği 
+Kanunu 18.01.2013 tarihli ve 28532 sayılı Resmi Gazete’ de yayımlanan İş Sağlığı ve 
+Güvenliği Kurulları Hakkında Yönetmeliğe uygun olarak kurulur. 
+
+(2) Asıl işveren, alt işveren ve müteahhit firma kurulları arası koordinasyon, İstanbul 
+Gedik Üniversitesi İş Sağlığı ve Güvenliği Kurulu tarafından sağlanır. 
+
+(3) Kurul oluşturması zorunlu olmayan alt işveren firma, İstanbul Gedik Üniversitesi İş 
+Sağlığı ve Güvenliği Kuruluna çağırıldığında temsilci gönderir. 
+
+(4) Kurul en az 3 ayda bir toplanır. Toplantının gündemi, yeri, günü ve saati 
+toplantıdan en az kırk sekiz saat önce kurul üyelerine bildirilir. Gündem, sorunların ve 
+projelerin önem sırasına göre belirlenir. Kurul üyeleri gündemde değişiklik isteyebilirler. Bu 
+istek kurulca uygun görüldüğünde gündem buna göre değiştirilir. 
+
+(5) Ağır iş kazası halleri veya özel bir tedbiri gerektiren önemli hallerde kurul 
+üyelerinden herhangi biri kurulu olağanüstü toplantıya çağırabilir. Bu konudaki tekliflerin 
+Kurul Başkanına veya Sekreterine yapılması gerekir. Toplantı zamanı, konunun ivedilik ve 
+önemine göre tespit olunur. 
+
+(6) İşyerinde İş Sağlığı ve Güvenliği açısından kendisinin sağlığını bozacak ve vücut 
+bütünlüğünü tehlikeye sokacak acil ve hayati bir tehlike ile karşı karşıya kalan çalışan, İş 
+Sağlığı ve Güvenliği Kuruluna başvurarak durumun tespit edilmesini ve gerekli tedbirlerin 
+alınmasını talep edebilir. Kurul, aynı gün içinde acilen toplanarak kararını verir, bu durumu 
+tutanakla tespit eder ve karar çalışana  yazılı olarak bildirilir. 
+
+(7) Kurulun olağan toplantılarının süresi toplam olarak ayda yirmi dört saati geçemez. 
+Bu toplantıların günlük çalışma saatleri içinde yapılması asıldır. Kurul toplantılarında geçecek 
+süreler günlük çalışma süresinden sayılır. Kurul üyeleri yaptıkları görev dolayısıyla maddi- 
+manevi zarara uğratılamaz. 
+
+(8) Kurul, üyelerin çoğunluğu ile toplanır, kararlar toplantıya katılanların oy çokluğu 
+ile alınır. Oyların eşitliği halinde başkanın oyu kararı belirler. 
+
+ 10 
+
+
+
+(9) Çoğunluğun sağlanamadığı veya başka bir nedenle toplantının yapılmadığı hallerde 
+durumu belirten bir tutanak düzenlenir. 
+
+(10) Her toplantıda, görüşülen konularla ilgili alınan kararları içeren bir toplantı tutanağı 
+düzenlenir. Tutanak, toplantıya katılan başkan ve üyeler tarafından imzalanır ve gereği 
+yapılmak üzere işverene bildirilir. İmzalı tutanak ve kararlar sırasıyla özel dosyasında saklanır. 
+
+(11) Toplantıda alınan kararlar gereği yapılmak üzere ilgililere duyurulur. Ayrıca 
+çalışanlara duyurulması faydalı görülen konular işyerinde ilân edilir. 
+
+(12) Tebliğ edilen iyileştirmeler için verilen süre sonrası kontrolü yapılır.  
+
+(13) Verilen sürede tamamlanmayan iyileştirmeler, kurul gündemine taşınarak tekrar 
+değerlendirilir.  
+
+Yöneticilerin Sorumlulukları 
+
+MADDE 10 – (1) Çalışanların işle ilgili sağlık ve güvenliğini sağlamak için İş Sağlığı 
+ve Güvenliği Kurulu ile iletişim içinde olur, tespit ettikleri olumsuzlukların yazılı olarak kurul 
+üyeleri aracılığı ile kurul gündemine taşınmasını sağlar. 
+
+(2) Çalışanların İş Sağlığı ve Güvenliği koşullarının sağlanması ve mesleki risklerin 
+önlenmesi için risk değerlendirmesi ekibine her konuda yardımcı olur, eğitim ve bilgi verilmesi 
+dâhil her türlü tedbirin alınmasını sağlar. 
+
+(3) Risk değerlendirmesi sonrası tespit edilen olumsuzlukların giderilmesi için İş 
+Güvenliği Uzmanı ve İşyeri Hekimi ile koordineli çalışır ve önerilerini dikkate alır. 
+
+(4) İşyerinde alınan İş Sağlığı ve Güvenliği tedbirlerine uyulup uyulmadığını kendi 
+sorumluluk alanı içerisinde izler ve denetler. 
+
+(5) Bu yönergeyle belirlenen usul ve esasların çalışanları tarafından uygulanmasını 
+sağlar. 
+
+Çalışanların Sorumlulukları 
+
+MADDE 11 – (1) Çalışanlar, uygulamaya konulan eğitim programları çerçevesinde İş 
+Sağlığı ve Güvenliği eğitimlerine katılır, eğitimlerde edindiği bilgileri yaptığı iş ve işlemlerde 
+uygular ve bu konudaki talimatlara uyarlar. 
+
+(2) Çalışanlar, İş Sağlığı ve Güvenliği ile ilgili aldıkları eğitim ve İşverenin bu konudaki 
+talimatları doğrultusunda, kendilerinin ve hareketlerinden veya yaptıkları işten etkilenen diğer 
+çalışanların sağlık ve güvenliklerini tehlikeye düşürecek hareketlerden kaçınırlar. 
+
+(2) Çalışanlar işyerindeki makine, cihaz, araç, gereç, tehlikeli madde, taşıma ekipmanı 
+ve diğer araçları kurallara uygun şekilde kullanırlar, bunların güvenlik donanımlarını 
+çıkarmazlar, değiştirmezler ve talimatlara uygun şekilde kullanırlar. 
+
+(3) İşyerindeki makine, cihaz, araç, gereç, tesis ve binalarda sağlık ve güvenlik 
+yönünden ciddi ve yakın bir tehlike ile karşılaştıklarında ve koruma tedbirlerinde bir eksiklik 
+gördüklerinde, İşverene, İş Güvenliği Uzmanına veya İş Sağlığı ve Güvenliği Çalışan 
+Temsilcisine hemen haber verirler. 
+
+(4) İşyerinde, Bakanlık tarafından tespit edilen noksanlık ve mevzuata aykırılıkların 
+ 11 
+
+
+
+giderilmesinde, İşveren, İş Güvenliği Uzmanı ve İş Sağlığı ve Güvenliği Çalışan Temsilcisi ile 
+sağlık ve güvenliğin korunması için işbirliği yaparlar.  
+
+Çalışan Temsilcisinin Sorumlulukları 
+
+MADDE 12 – (1) İş Sağlığı ve Güvenliği Çalışan Temsilcileri, tehlike kaynağının yok 
+edilmesi veya tehlikeden kaynaklanan riskin azaltılması için İşverene önerilerde bulunur ve 
+İşverenden gerekli tedbirlerin alınmasını ister. 
+
+Alt İşverenin ve Müteahhit Firmanın Sorumlulukları 
+
+MADDE 13 – (1) Alt işveren ve müteahhit firma, İş Sağlığı ve Güvenliği Risk 
+Değerlendirmesi Yönetmeliği’ne uygun olarak risk değerlendirmesi yapmakla ve risk 
+değerlendirmesinde belirtilen tüm koruyucu ve önleyici tedbirleri almakla yükümlüdür. 
+
+(2) Alt işveren ve müteahhit firma, yapılan risk değerlendirmesi sonucu İstanbul Gedik 
+Üniversitesi’nin alması gerekli önlemler konusunda Üniversitenin İş Güvenliği Uzmanını 
+bilgilendirir. 
+
+(3) İstanbul Gedik Üniversitesi İş Güvenliği Uzmanı tarafından yapılacak denetimler, 
+alt işveren ve müteahhit firmaların kendi denetimlerini yapma yükümlülüklerini ortadan 
+kaldırmaz. 
+
+(4) Alt işverenler ve müteahhit firmalar, İstanbul Gedik Üniversitesi ve yerleşkelerinde 
+kendilerine ait iş ekipmanlarının periyodik kontrollerini İş Ekipmanlarının Kullanımında 
+Sağlık ve Güvenlik Şartları Yönetmeliği’ne uygun olarak yaptırmak ve istenildiği takdirde 
+raporlarını yetkililere vermek ile yükümlüdürler. 
+
+(5) Alt işverenin ve müteahhit firmanın İş Sağlığı ve Güvenliği yasa ve yönetmelikleri 
+kapsamında yükümlülüğü mevcut ise, İş Güvenliği Uzmanı ve İşyeri Hekimi bulundurması 
+gereklidir. İstanbul Gedik Üniversitesi bu konuda denetim yapma hakkına sahiptir. 
+
+(6) Alt işverenin ve müteahhit firmanın, elli (50) ve daha fazla çalışan istihdam ettiği 
+durumlarda, İş Sağlığı ve Güvenliği yasa ve yönetmelikleri kapsamında İş Sağlığı ve Güvenliği 
+Kurulu oluşturması gerekir. Aynı zamanda asıl işverenin kurduğu İş Sağlığı ve Güvenliği 
+Kuruluna çağırılması halinde bir temsilci görevlendirir. 
+
+(7) Alt işveren ve müteahhit firma, kendi çalışanlarına gerekli eğitimin verilmesini 
+sağlar ve bu eğitimlerin verildiğini gösteren sertifikaların bir suretini İstanbul Gedik  
+Üniversitesi İş Sağlığı ve Güvenliği Uzmanına iletir. 
+
+(8)  Alt işveren ve müteahhit firmalar çalıştıracakları kişilere işbaşı yapmadan önce işe 
+giriş muayenesi yaptırır.   
+
+DÖRDÜNCÜ BÖLÜM 
+
+İŞ GÜVENLİĞİ YÖNETİMİ 
+
+Ana giriş kontrol ve güvenlik 
+
+MADDE 14 – (1) İstanbul Gedik Üniversitesi yerleşkelerinin güvenliği, hizmet alınan 
+özel güvenlik şirketi tarafından sağlanmaktadır.  İstanbul Gedik Üniversitesi akademik, idari 
+çalışanlarının, stajyerlerinin, alt işveren firma temsilcileri ve çalışanları ile Üniversiteyi her 
+türlü sebeple ziyaret eden ve Üniversiteye hizmet sunan üçüncü kişilerin yerleşkelere girişinden 
+
+ 12 
+
+
+
+çıkışına kadar olan süre içindeki uymaları gereken kurallar Güvenlik Müdürlüğü tarafından 
+yürütülür.  
+
+MADDE 15 – (1) Yerleşke içinde araçların, yangın müdahale ekipmanlarının önüne, 
+bina çıkışlarının önüne, yürüyüş yollarına ve kaldırım üstüne park edilmesi yasaktır. Araçlar 
+park çizgilerinin belirtildiği alanlara park edilir.  
+
+Laboratuvarlarda Uyulması Gereken Kurallar 
+
+MADDE 16 – (1) Laboratuvarlardaki kimyasalları ve basınçlı gaz tüplerini kullanacak 
+kişiler, kullanım öncesinde malzemelerin güvenlik bilgi formunu okuyarak gerekli kişisel 
+koruyucuları kullanmak zorundadırlar. 
+
+(2) Laboratuvarlarda yedek olarak tutulan basınçlı gaz tüplerinin yangın güvenliği ve 
+patlama riskine karşı laboratuvar içlerinde bulundurulması, özellikle LPG tüpü kullanılan 
+laboratuvarlarda gaz dedektörünün tesis edilmesi gerekir. 
+
+(3) Laboratuvarlarda İş Sağlığı ve Güvenliği kuralları kapsamında oluşturulan 
+talimatlara uygun şekilde hareket edilmesi gerekir. 
+
+Ortam Ölçümleri 
+
+MADDE 17 – (1) Risk değerlendirmeleri sonucu ihtiyaç duyulan yerlerde gerekli ortam 
+ölçümleri yetkili olan bir kuruluşa yaptırılır ve İşveren Vekiline raporlanır ve bu rapora göre 
+gerekli iyileştirmeler yapılır. 
+
+İş Ekipmanlarının Periyodik Kontrolü 
+
+MADDE 18 – (1) İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları 
+Yönetmeliğinde belirtilmiş olan tüm iş ekipmanları periyodik kontrole tabi tutulur. 
+
+(2) Üniversite bünyesinde periyodik kontrole tabi olan tüm iş ekipmanları ilgili birim ve 
+İş Güvenliği Uzmanı tarafından belirlenir. İş ekipmanlarının periyodik kontrolleri yetkili bir 
+kuruluşa yaptırılır. Periyodik kontrol sonucu bulunan eksiklikler ilgili Birim Yöneticisi 
+tarafından giderilir. Periyodik kontrol raporları ilgili birim tarafından dosyalanır. 
+
+Yüksekte Çalışma 
+
+MADDE 19 – (1)Yüksekte çalışmaya başlamadan önce, çalışanların veya malzemelerin 
+yüksekten düşmemesi için gereken önlemler ilgili birim tarafından alınır. 
+
+(2) Yerleşkelerde bu tür çalışmalar yürütülürken uyulması gereken minimum 
+standartlar ve yöntemler, Yüksekte Emniyetli Çalışma Talimatında açıklanır. 
+
+(3) Tüm çalışanların işe başlamadan önce kişisel koruyucu donanım kullanıp 
+kullanmadığı Birim Yöneticisi tarafından kontrol edilir. Yüksekte yapılacak çalışmalar için 
+Yüksekte Çalışma İzin Formu doldurulur. İş Güvenliği Uzmanı tarafından onaylanmasının 
+ardından kişi yüksekte çalışabilir. 
+
+(4) Yükselebilen hidrolik/mekanik platformlarda veya vinç sepetinde çalışan personel, 
+mutlaka emniyet kemeri kullanır. 
+
+ 
+
+ 13 
+
+
+
+Hijyen Uygulamaları Gıda 
+
+MADDE 20 – (1) İstanbul Gedik Üniversitesinde yiyecek ve içecek hizmetlerinin dış 
+firmalar tarafından sağlandığı durumlarda da İşyeri Hekimi, İş Güvenliği Uzmanı yiyecek ve 
+içecek hizmet noktalarında belirli periyotlarda denetim yapar. Denetimlerin periyotlarının 
+değiştirilmesi veya ihtiyaç duyulduğunda anlık denetimler yapılması hakkı saklıdır. 
+
+Çevre 
+
+MADDE 21 – (1) İstanbul Gedik Üniversitesine ait kapalı ve açık mekânların 
+temizliğinin, temizlik firması tarafından yapıldığı durumlarda da temizlik firması, yapılan 
+çalışmalar sırasında gerekli İş Sağlığı ve Güvenliği önlemlerini almak ve uygulamakla 
+sorumludur. İş Güvenliği Uzmanı ve İşyeri Hekimi gerekli gördükleri zamanlarda sahada 
+denetim yaparlar. 
+
+Atık 
+
+MADDE 22 – (1) İstanbul Gedik Üniversitesi yerleşkelerinde yapılan faaliyetlerin 
+sonucunda çıkan atıklar, atık sınıfına göre ayrıştırılır, çevreye zarar vermesi engellenerek 
+depolanır ve daha sonra bertaraf edilmesi sağlanır. 
+
+Kişisel Koruyucu Donanımlar 
+
+MADDE 23 – (1) İşveren, çalışanlara gerekli koruyucu ekipmanı ücretsiz olarak temin 
+eder ve kullandırır. Kişisel koruyucu donanımlar mevzuatta belirlenen standartlara uygun 
+olarak temin edilerek Kişisel Koruyucu Donanım Teslim Tutanağı doldurularak çalışanlara 
+teslim edilir. 
+
+(2) Çalışma alanlarına göre belirlenmiş olan kişisel koruyucu donanımların çalışanlar 
+tarafından kullanılması İş Sağlığı ve Güvenliği açısından zorunludur. 
+
+Risk Değerlendirmesi 
+
+MADDE 24 – (1) Risk değerlendirmesi, ilgili yönetmeliğin değişmesi durumunda 
+hemen, herhangi bir değişikliğin olmadığında ise 6 yıl sonra revize edilir. 
+
+İş Sağlığı ve Güvenliği Denetimleri 
+
+MADDE 25 – (1) İstanbul Gedik Üniversitesi ve yerleşkeleri düzenli olarak İş 
+Güvenliği Uzmanı ve İşyeri Hekimi tarafından denetlenir. 
+
+(2) Tespit edilen iyileştirme konuları ve uygunsuzluklar, İşveren Vekiline raporlanarak 
+gerekli tedbirlerin alınması talep edilir. 
+
+(3) Denetimler sırasında, İş Güvenliği Uzmanı veya İşyeri Hekimi hayati bir risk tespit 
+ettiğinde çalışmayı durdurur. 
+
+(4) İş Güvenliği Uzmanı veya İşyeri Hekimi tarafından yapılan bu denetimler, 
+bölümlerdeki faaliyetlerden sorumlu Birim Yöneticilerinin, alt işverenlerin ve müteahhit 
+firmaların kendi denetimlerini yapmalarını engellemez. 
+
+(5) İş Sağlığı ve Güvenliği denetimleri sırasında, İş Güvenliği Uzmanı ve İşyeri 
+Hekimi tespit ve önerilerini öneri tespit defterine yazar. 
+
+ 14 
+
+
+
+ 
+
+BEŞİNCİ BÖLÜM 
+
+İŞ SAĞLIĞI YÖNETİMİ 
+
+İşe Giriş Muayeneleri 
+
+MADDE 26 – (1) Yeni işe başlayan çalışanlar, İşyeri Hekimi tarafından muayene edilir. 
+Her çalışan için işe giriş muayene sonuç belgesi düzenlenir. 
+
+Periyodik Muayeneler 
+
+MADDE 27 – (1) Tüm çalışanlar, İşyeri Hekimi tarafından 6331 sayılı İş Sağlığı ve 
+Güvenliği Kanunu’nun ilgili yönetmeliğine göre beş (5) yılda bir periyodik muayene edilir. 
+
+İlkyardım 
+
+MADDE 28 – (1) İşyeri Hekiminin bir acil durum ortaya çıktığında ilkyardım 
+yapabilmesi için ilgili Kanun/Yönetmelikte belirtilen ilaç ve diğer tıbbi ekipmanlar her zaman 
+eksiksiz şekilde revirde bulundurulur. Ayrıca Üniversite yerleşkelerinde belirlenmiş çalışma 
+alanlarında (Mutfak, Depolar, Laboratuvarlar vb.) ilkyardım malzemelerinin yer aldığı dolaplar 
+bulundurulur. 
+
+(2) Toplam çalışan sayısı ve tehlike sınıfına göre ilgili yönetmelikçe belirlenen 
+düzenlemeler ışığında yeterli sayıda Temel İlkyardım Eğitimi sertifikası almış İlkyardımcının 
+bulundurulması zorunludur. 
+
+Acil Durum 
+
+MADDE 29 – (1) Acil Durum Konuları; 
+
+a. Yangın 
+
+b. Sel 
+
+c. Patlama 
+
+d. Bomba Tehdidi 
+
+e. Kasıtlı Eylemler 
+
+f. Tıbbı Acil Durumlar 
+
+g. Ağır Yaralanma Veya Ölümlü Kazalar 
+
+h. Doğal Afetler (Deprem, Fırtına, vb.) 
+
+Yerleşkelerinde oluşturulacak acil müdahale ekibinin görevi, dışarıdan yardım gelene 
+kadar durumun daha da kötüleşmesini önlemeye yönelik çalışmalar yapar ve dış yardım 
+geldiğinde görevini bu ekibe devreder. Acil müdahale ekibinin üyeleri, kendi hayatlarını hiç bir 
+zaman riske atmaz. 
+
+ 15 
+
+
+
+ 
+
+Yangın Önleme ve Yangından Korunma 
+
+MADDE 30 – (1) Üniversite Yönetimi, yangın önleme ve yangından korunma sistemi 
+uygulayarak, yangın çıkma tehlikesini en aza indirmeyi ve bundan doğabilecek yaralanmaları 
+önlemeyi amaçlar. Uygulanacak yöntem ve alınacak tedbirler hazırlanan Acil Durum Planında 
+detaylı olarak açıklanır. 
+
+(2) Yangın söndürme / korunma sistem ve ekipmanları bu konuda yetkilendirilmiş 
+kurum tarafından düzenli olarak denetlenir, bakımları yapılır ve kayıtları tutulur. 
+
+ALTINCI BÖLÜM 
+
+EĞİTİM 
+
+MADDE 31 – (1) Eğitimlerin yıllık planlamaları, uygulanmaları ve değerlendirilmeleri 
+Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkındaki 
+Yönetmelikte  belirlenen prensipler çerçevesinde yürütülür. 
+
+(2) İşveren, çalışanların fiilen çalışmaya başlamadan önce yapacakları işler, işyerine 
+özgü riskler ve korunma tedbirleri konularında eğitim almasını sağlar. 
+
+(3) Teknik birimde ya da laboratuvarlarda görevlendirilecek kişiler, en geç üç (3) gün 
+içinde genel İş Sağlığı ve Güvenliği eğitimi alırlar ve çalışacağı iş ile ilgili ve İş Sağlığı ve 
+Güvenliği konuları ile ilişkili tüm eğitimlerden geçirilir ve belgelendirilirler. 
+
+(4) Üniversitede verilmesi gereken eğitimlerin belirlenmesi ve uygulamaya geçilmesi 
+için yıllık eğitim planı İnsan Kaynakları Direktörlüğünün koordinasyonunda hazırlanır. Yıllık 
+eğitim planında, verilecek eğitimlerin amacı, konusu, süresi, hangi tarihlerde düzenleneceği ve 
+kimlerin eğitime katılacağı hususlarına yer verilir. Yıllık eğitim planı kapsamında gerek 
+görüldüğü takdirde ilave eğitimler eklenebilir. 
+
+(5) Eğitime katılımın ardından katılımcılar, konuya ilişkin bir sınava tabi tutulurlar. 
+Sınav sonucun minimum yüz (100) üzerinden yetmiş (70) olması beklenir. Sınavı başarı ile 
+tamamlayan çalışanlara eğitime katılım belgesi düzenlenir. 
+
+YEDİNCİ BÖLÜM SON HÜKÜMLER 
+
+MADDE 32 – (1) Uygulama sırasında ortaya çıkacak herhangi bir ihtilaf halinde veya 
+dokümanın yetersiz olduğu durumlarda ilgili Kanun ve Yönetmelikler uygulanacaktır. 
+
+Kayıtlar 
+
+MADDE 33 – (1) Bu Yönergede düzenlenen hususlar doğrultusunda kayıt altına 
+alınması gereken konular,  ilgili birimler  tarafından  belirlenir ve ilgili kanun ve 
+yönetmeliklerde belirtilen sürelerde kayıt altında tutulur. 
+
+Gözden Geçirme 
+
+MADDE 34 – (1) Bu yönergeyi gözden geçirme ve güncelleştirme sorumluluğu İş 
+Sağlığı ve Güvenliği Kuruluna aittir. 
+
+Yürürlük 
+ 16 
+
+
+
+MADDE 35 – (1) Bu Yönerge, yayımı tarihinde yürürlüğe girer. 
+
+Yürütme 
+
+MADDE 36 – (1) Yönerge hükümlerini Rektörlük makamı yürütür. 
+
+Dağıtım 
+
+MADDE 37 – (1)  Akademik ve idari çalışanlar, stajyerler ve alt işverenler. 
+
+ 17

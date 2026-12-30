@@ -1,0 +1,421 @@
+﻿T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+  
+BİRİNCİ BÖLÜM 
+
+Amaç, Kapsam, Dayanak, Tanımlar ve Kısaltmalar 
+Amaç 
+
+Madde 1 - Bu yönergenin amacı, İstanbul Gedik Üniversitesinde üretilen bilgi ve teknolojinin 
+uygulamaya dönüştürülerek ticarileştirilmesine, üniversite ile sanayi arasında işbirliği oluşturulmasına, 
+mevcut işbirliklerinin geliştirilmesine, sanayinin ihtiyaç duyduğu bilgi ve teknolojinin üniversitede 
+üretilmesine yardımcı olmak, yeni proje fikirlerini ve fon imkânlarını duyurmak, patent ve faydalı model 
+başvurularının yapılması, izlenmesi, sürdürülmesi ve girişimcilik ekosisteminin geliştirilmesine katkı 
+sağlamak üzere ‘İstanbul Gedik Üniversitesi Teknoloji Transfer Ofisi Koordinatörlüğü’nün yapısı, 
+organları, çalışma şekli, görevleri, yetki ve sorumlulukları ile hedeflerine ilişkin esasları düzenlemektir. 
+
+Kapsam 
+
+Madde 2 - Bu yönerge, ulusal bilim, teknoloji ve yenilik stratejisi kapsamında bilimsel araştırma, 
+geliştirme ve hayat boyu öğrenme kapsamındaki yurt içi ve yurt dışı desteklerin tek bir çatı altında 
+toplanıp, ulusal ve uluslararası bilimsel araştırma ve geliştirme destek fırsatlarının üniversite 
+paydaşlarına duyurulması, bilimsel araştırmaların teşvik edilmesi ile üniversitede geliştirilen projelerin 
+yatırımcılara tanıtılarak, proje çıktılarının lisanslanması ve ticarileştirilmesi amacıyla mali, idari ve 
+hukuki destek verilmesi konularındaki tüm faaliyetlerin yürütülmesine ilişkin hükümleri kapsar. 
+
+Dayanak 
+
+Madde 3 - 2547 sayılı Yükseköğretim Kanunu 32. maddesi, 2809 sayılı Yükseköğretim Kurumları 
+Teşkilat Kanunu, 6769 sayılı Sınai Mülkiyet Kanunu, Sınai Mülkiyet Kanununun Uygulamasına Dair 
+Yönetmeliği, Yükseköğretim Kurumları Teknoloji Transfer Ofisi Yönetmeliği (7/12/2017-30263 sayılı 
+Resmi Gazete), İstanbul Gedik Üniversitesi Bilimsel Araştırma Projeleri (BAP) hakkındaki mevzuat bu 
+yönergenin dayanağını oluşturur. 
+
+Tanımlar ve Kısaltmalar 
+
+Madde 4 - Bu yönergede geçen; 
+
+a) Akademik Birimler: Üniversitenin; Fakültelerini, Enstitülerini, Meslek Yüksek Okullarını, 
+Araştırma ve Uygulama Merkezlerini ve Rektörlüğe Bağlı Bölümlerini, 
+
+b) Rektör: İstanbul Gedik Üniversitesi Rektörü 
+
+c) Başkan: İstanbul Gedik Üniversitesi Teknoloji Transfer Ofisi Koordinatörlüğü Başkanı 
+
+d) Koordinatör: İstanbul Gedik Üniversitesi Teknoloji Transfer Ofisi Koordinatörü 
+
+e) Ar-Ge: Araştırma ve Geliştirme ile ilgili faaliyetleri, 
+
+f) TTO: Yüksek Öğretim Kurumu’nun 7 Aralık 2017 tarihli 30263 sayılı Resmi Gazete’de 
+yayınlanan yönetmelikte tarif edilen Teknoloji Transfer Ofisi Koordinatörlüğü’nü, 
+
+g) Senato: İstanbul Gedik Üniversitesi Senatosunu, 
+
+ 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+
+ 
+
+
+
+ 
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+ 
+
+h) Kuruluş: Üniversite’den danışmanlık almak isteyen şirket, vakıf, kamu idaresi vb. tüzel kişilik, 
+
+i) İç Paydaş: Üniversite öğretim elemanlarını, üniversitenin teknik ve idari personelini, 
+öğrencilerini ve mezunlarını, 
+
+j) Dış Paydaşlar: Ulusal ve uluslararası özel/kamu sektörünü, küçük-orta-büyük işletmeler ve 
+kurumları, meslek temsilciliklerini, diğer yükseköğretim kurumlarını, 
+
+k) Üniversite Personeli: Üniversite bünyesinde çalışan ve dışarıya danışmanlık hizmeti verecek 
+olan öğretim elemanını (2547 sayılı Kanunun 3. Maddesinin birinci fıkrasının (1) bendinde 
+tanımlanan öğretim elemanlarını ve 31. Maddesindeki öğretim görevlileri), teknik, idari 
+personelini ve uzmanlarını, 
+
+l) Danışmanlık Hizmeti: Kuruluşun talep ettiği ve üniversite personeli ile üzerinde ayrıntılı 
+mutabakat sağladıkları işi, 
+
+m) Danışmanlık Sözleşmesi: Üniversite bünyesinde çalışan üniversite personeli tarafından 
+verilecek danışmanlık hizmetinin kapsamını, hizmetin veriliş yerini ve şeklini, hizmetin 
+süresini, bütçesini vb. bilgileri içeren ve ilgili kuruluş ile üniversite arasında imzalanan 
+sözleşmeyi, 
+
+n) MİDB: Mali İşler Daire Başkanlığı’nı, 
+
+o) Proje: Bu yönerge kapsamında “p, q , r , s ve t ” şıklarında tamamlanan tüm projeleri; 
+
+p) Sanayi Kontratlı Projeler: Ulusal ve yabancı sanayi kuruluşları tarafından fonlanarak 
+desteklenen kontratlı araştırmaları, 
+
+q) Ulusal Projeler: Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK), 
+Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı, Sanayi Tezleri (SAN-TEZ), Türkiye İş Kurumu 
+(İŞKUR), Küçük ve Orta Ölçekli Sanayiyi Geliştirme ve Destekleme İdaresi (KOSGEB), 
+Türkiye Teknoloji Geliştirme Vakfı (TTGV), Kırsal Kalkınma Yardımlarının Desteklenmesi 
+Programı (KKYDP), Türkiye Sağlık Enstitüleri Başkanlığı (TÜSEB), Kalkınma Ajansları ve 
+Belediyeler tarafından desteklenen projeler, Bakanlık destekli projeler, Farabi vb. ulusal 
+kaynaklı projeleri, 
+
+r) Uluslararası Projeler: Hayat boyu öğrenme dahil AB fonlarından desteklenen tüm projeler ile 
+Avrupa Araştırma Koordinasyon Ajansı (EUREKA), Bilimsel ve Teknik Araştırma Alanında 
+Avrupa İş Birliği (COST), Uluslararası Genetik Mühendisliği ve Biyoteknoloji Araştırma 
+Merkezi (ICGEB), Ulusal Bilim Kurumu (NSF), Ekonomik İş Birliği ve Kalkınma Örgütü 
+(OECD), Gıda ve Tarım Örgütü (FAO), Ulusal Sağlık Kurumu (NIH), EUROSTAR, Dünya 
+Sağlık Örgütü (WHO) vb. dış kaynaklı uluslararası projeleri, 
+
+s) Üniversite Projeleri: İstanbul Gedik Üniversitesi BAP veya diğer birimler tarafından fonlanan 
+projeler ile İstanbul Gedik Üniversitesi’nde iş dünyası tarafından fonlanan projeleri, 
+
+t) Üniversite-Sanayi İş Birliği Projeleri: Ulusal ve uluslararası sanayi kuruluşları tarafından 
+fonlanan kontratlı projeleri, danışmanlık ve endüstriyel hizmet projelerini, 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+
+ 
+
+
+
+ 
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+ 
+
+u) Mütevelli Heyeti: İstanbul Gedik Üniversitesi’nin Mütevelli Heyetini, 
+
+v) ÜYK: Üniversite Yönetim Kurulunu, 
+
+w) Üniversite: İstanbul Gedik Üniversitesi’ni ifade etmektedir. 
+
+İKİNCİ BÖLÜM 
+ 
+
+İstanbul Gedik Üniversitesi Teknoloji Transfer Ofisi Yapısı, Yönetim Organları ve Görevleri 
+
+TTO’nun Yapısı 
+
+Madde 5 - (1) TTO; Üniversite çalışanları tarafından yürütülen veya ortak olunan projelerin başvuru, 
+yönetimi ve ticarileşme süreçlerine yasal, idari, teknik ve bütçe konularında hizmetleri vermek ve ilgili 
+birimleri koordine etmek, 
+
+(2) Üniversitenin ticari olarak kurum dışı vereceği tüm danışmanlık hizmetlerini tek elden koordine 
+etmek üzere Rektörlüğe bağlı olarak kurulmuş birimi ifade eder. 
+
+Yönetim Organları 
+
+Madde 6 
+
+a) Başkan: Rektör veya Rektör tarafından belirlenen Rektör Yardımcısı 
+
+b) TTO Koordinatörü: Rektör tarafından görevlendirilen kişi 
+
+Teknik ve İdari Personel 
+
+Madde 7 – TTO ‘nun akademik, teknik ve idari personel ihtiyacı, usulüne göre, Rektörlük tarafından 
+görevlendirilecek tam zamanlı ya da stajyer personel veya 2547 Sayılı Kanunun 13/b maddesi gereği 
+Rektör tarafından görevlendirilecek personel ile karşılanır. Gerek görüldüğü alanlarda hizmet alımı ile 
+de personel çalıştırabilir. 
+
+Başkan 
+
+Madde 8 – TTO başkanlığını Rektör veya Rektör tarafından görevlendirilen Rektör Yardımcısı, yürütür. 
+Başkan gerektiğinde kendisine en fazla iki yardımcı atayabilir. 
+
+Başkanın Görevleri 
+
+Madde 9 - Başkan, 
+
+a) TTO’nun temsil edilmesi, 
+
+b) TTO’nun çalışmalarının düzenlenmesi, 
+
+c) TTO kurullarının toplantıya çağırılması, 
+
+ 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+
+ 
+
+
+
+ 
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+ 
+
+d) TTO’nun ve Üniversitede yürütülen projeler sürecinde görev alan tüm birimlerin, 
+komisyonların, kurulların, proje gruplarının ve idari personelin düzenli ve etkin çalışmasının 
+sağlanması ile görevlidir. 
+
+TTO Koordinatörü 
+
+Madde 10 - TTO Koordinatörü, Rektör tarafından görevlendirilen kişidir. 
+
+ 
+
+TTO Koordinatörünün Görevleri 
+
+Madde 11 - TTO Koordinatörü, 
+
+a) TTO’nun bir yıllık çalışma programının hazırlanmasında ve uygulanmasında koordinasyonun 
+sağlanması, 
+
+b) TTO faaliyetlerinin başarılı şekilde yürütülmesi için her türlü koordinasyonu ve iletişimi 
+sağlamak, 
+
+c) TTO’nun yıllık faaliyet raporlarının TTO Başkanına sunulması, 
+
+d) TTO ve bağlı birimleri, komisyonları, kurulları, proje grupları ve idari personelin düzenli ve 
+etkin çalışmasının sağlanması konusunda Başkan’a destek verilmesi, 
+
+e) Yönetim ve deneyimlerin paylaşımını da içeren proje yönetimi eğitimlerinin yönlendirilmesi, 
+
+f) Ulusal ve uluslararası araştırma fonları ve çağrılar hakkında bilgilendirme, fonlara ulaşım, ortak 
+bulma, proje oluşturma ve geliştirme, hazırlama, bütçeleme, başvuru ve yürütülmesi hakkında 
+eğitim ve danışmanlık hizmetlerinin koordinasyonunun sağlanması ile görevlidir. 
+
+ÜÇÜNCÜ BÖLÜM 
+
+Komisyonlar, Proje Grupları, Projelerin Ticarileştirilmesi ve Danışmanlık Hizmeti 
+
+Komisyonlar ve Proje Grupları 
+
+Madde 12 - TTO, ihtiyaç duyması halinde, proje araştırma, geliştirme ve eğitim çalışmaları gibi 
+faaliyetleri iş bölümü çerçevesinde yürütmek üzere Rektörün onayı ile kendi çalışma alanlarında 
+Araştırma ve Uygulama Komisyonları, Birimleri ve Proje Grupları kurabilir. 
+
+Projelerin Ticarileştirilmesi 
+
+Madde 13 –  
+
+          1- TTO projelerin ticarileştirilmesi kapsamında aşağıdaki faaliyetlerde bulunur: 
+
+a) Ticarileştirilme potansiyeli olan projelerin seçilmesi ve iş planlarının hazırlanmasına destek 
+olunması, 
+
+b) Araştırma sonuçlarından patent, faydalı model çıkma potansiyeli ve farkındalığı konularında 
+bilgilendirme toplantılarının yapılması, 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+
+ 
+
+
+
+ 
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+ 
+
+c) Ticarileştirilme potansiyeli olan araştırma sonuçlarının ve patentlerin ilgili yerli, yabancı 
+paydaşlara tanıtılması, ikili görüşmelerin düzenlenmesi, 
+
+d) Lisans anlaşmalarının yapılması, girişimciliğin teşviki ve start-up veya spin-off şirketlerin 
+kurulmasına destek olmak, 
+
+e) Üniversitenin Sınai ve Fikri Mülkiyet Hakları Politikasının oluşturulması ve yürütülmesi. 
+Patent haklarının üniversite ve buluş sahibi arasında nasıl düzenleneceği ayrı bir yönerge ile 
+tanımlanır. 
+
+2-Yukarıda belirtilen işlemlerin yürütülmesi ve gerekli durumlarda hizmet alımında 
+bulunulması için ilgili birimler ile koordinasyonu sağlar. 
+
+Danışmanlık Hizmeti 
+
+Madde 14 - Danışmanlık hizmetinin hazırlığı, danışmanlık sözleşmesi ve sürecin takibini kapsayacak 
+şekilde TTO tarafından denetlenir ve yürütülür. 
+
+Danışmanlık Hizmeti Sunma Kriterleri 
+
+Madde 15 - Üniversite personelinin danışmanlık hizmeti verebilmesi için; 
+
+(1) Kuruluş tarafından danışmanlık hizmeti talep yazısı ile başvuru yapılmalıdır. 
+
+(2) Danışmanlık hizmeti vermek isteyen üniversite personeli vereceği danışmanlık hizmetine dair 
+temel bilgileri belirtmek üzere danışmanlık hizmeti onay formunu doldurur ve TTO’ ya iletir. 
+
+(3) TTO, danışmanlık hizmet onay formunda belirtilen bilgileri dikkate alarak ilgili üniversite 
+personeli ve vereceği hizmetin ilgili fakültenin bölümüne sunar. Bölüm, danışmanlık hizmet kriterlerine 
+uygunluğu konusunda inceleme yapar ve bölüm kurulu onayına sunar. 
+
+(4) İlgili fakültenin bölüm kurulu, üniversite personelinden Üniversite’deki görev ve sorumluluklarını 
+aksatmayacağına dair onay aldıktan sonra Bölüm Kurulu onay formunu danışmanlık hizmeti için ilgili 
+dekanlığa sunarak kabul edilmesi takdirde Dekanlık Yönetim Kurulu onay yazısı alınır. 
+
+(5) Bölüm ve Dekanlığın onayı sonrası danışmanlık hizmeti için Üniversite Yönetim Kurulu’na 
+sunulur ve kabul edilmesi halinde Üniversite Yönetim Kurulu onay yazısı alınır. Karar üniversite 
+personelinin görev yaptığı birime, MİDB’e ve Personel Daire Başkanlığına iletilir. 
+
+(6) Danışmanlık hizmeti için Üniversite ile kuruluş arasında danışmanlık sözleşmesi imzalanmalıdır. 
+Danışmanlık sözleşmesi imzalanmadan projeye başlanılamaz. 
+
+(7) Danışmanlık hizmeti sırasında danışmanlık sözleşmesinde belirtilmediği takdirde üniversitenin ve 
+iştiraklerinin diğer çalışanları, mekan, cihaz ve altyapısı kullanılamaz. Bu tür kullanımlar için 
+Üniversite’den hizmet alımı vb. seçenekler değerlendirilmelidir. 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+
+ 
+
+
+
+ 
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+ 
+
+Danışmanlık Hizmet Bedeli 
+
+Madde 16 - (1) Danışmanlık sözleşmesindeki bedel (danışmanlık hizmeti ve proje bedeli + KDV), 
+Üniversite’nin keseceği fatura mukabilinde kuruluş tarafından danışmanlık sözleşmesinde belirtilen 
+hesaba yatırılır. 
+
+(2) Danışmanlık hizmeti ve projeleri Üniversite üzerinden faturalandırma ve tahsilatların sağlanması 
+gerçekleştirilir. 
+
+(3) Proje gelir paylaşımında yürütücü akademisyen ile birlikte varsa destek akademisyenlere ödenecek 
+tutarlar, yürütücü akademisyen tarafından TTO’ya bildirilir. 
+
+(4) Proje gelir paylaşımı talebinin hazırlanması ve sunumu TTO tarafından sağlanır. 
+
+(5) Proje süresince düzenlenen faturaların tamamının tahsil edilmiş olması koşulu ile TTO tarafından 
+Senato kararı ile belirlenen danışmanlık projelerinde gelir paylaşımı için %85 Üniversite personeline ve 
+%15 Üniversite’ye olacak şekilde gelir paylaşımı hesaplaması ve ödeme isteği MİDB’e iletilir. 
+
+(6) Proje bitişi ve gelir paylaşımı gündeme geldiğinde danışmanın Üniversite’den ayrılmış olması, gelir 
+paylaşımını durdurmaz. 
+
+(7) Üniversite ile Üniversite personel(ler)i arasındaki proje gelir paylaşımı oranları, projenin bitiş 
+tarihinde geçerli oranlarla uygulanır. 
+
+Danışmanlık Hizmet Süresi 
+
+Madde 17 - Danışmanlık sözleşmesinde belirtilen hizmetin devam edeceği süre ile ilgili herhangi bir 
+alt ve üst sınır yoktur. Proje bitişi, üniversite personeli ve kuruluş arasında yazılı mutabakat ile sağlanır. 
+
+Danışmanlık Sözleşmesi’nin Feshi 
+
+Madde 18 - (1) Danışmanlık sözleşmesinde yazılı süre öncesinde sözleşmeden cayılması, projenin 
+gerçekleştirilemeyecek olması vb. nedenlerle sözleşmenin feshedilmek istenmesi halinde karşı taraf 15 
+(on beş) iş günü içerisinde yazılı olarak yapacağı ihtar ile bu ihlale son verilmesini talep eder. Sözleşme 
+karşı tarafa yazılı olarak fesih bildiriminin tebliğ edilmesinden itibaren 7 (yedi) iş günü geçmekle 
+kendiliğinden sona erer. 
+
+(2) Sona eren danışmanlık sözleşmeleri TTO tarafından Dekanlık ve Rektörlüğe bildirilir. 
+
+DÖRDÜNCÜ BÖLÜM 
+
+Çeşitli ve Son Hükümler 
+
+Hüküm Bulunmaya Haller 
+
+Madde 19 - Bu yönerge hüküm bulunmayan hallerde Yükseköğretim Kurumları Teknoloji Transfer 
+Ofisi Yönetmeliği (7/12/2017-30263 sayılı Resmi Gazete) ile diğer mevzuat hükümleri kapsamında, 
+Yönetim Kurulu kararları, Senato kararları, ilgili kurul kararları ve mütevelli heyeti kararları uygulanır. 
+
+ 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/-- 
+
+ 
+
+
+
+ 
+
+T.C. 
+İSTANBUL GEDİK ÜNİVERSİTESİ 
+
+TEKNOLOJİ TRANSFER OFİSİ KOORDİNATÖRLÜĞÜ YÖNERGESİ 
+ 
+
+ 
+
+Yürürlük 
+
+Madde 20 - Bu yönerge Senato kararıyla yürürlüğe girer. 
+
+ 
+
+Yürütme 
+
+Madde 21 – TTO Yönergesini İstanbul Gedik Üniversitesi Rektörlüğü yürütür. 
+
+ 
+
+ 
+
+Doküman no: TTO.YNG.01 Yayın Tarihi: 05.04.2023 Rev no/Tarih: 00/--

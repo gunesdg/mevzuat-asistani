@@ -1,0 +1,1649 @@
+﻿İstanbul Gedik Üniversitesi  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+AKREDİTASYON HAZIRLIK PAKETİ YÖNERGESİ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Mart, 2024 
+
+  
+
+1 
+ 
+
+
+
+ 
+
+ 
+
+ 
+
+İÇİNDEKİLER 
+
+1. Giriş ....................................................................................................................................... 4 
+
+2. Misyon, Vizyon ve Program Yeterliği Oluşturma ............................................................ 4 
+
+• Misyon ve Vizyon ................................................................................................... 4 
+
+• Program Yeterliklerinin Belirlenmesi .................................................................. 4 
+
+3. Ders Bilgi Formu (Syllabus) Hazırlama .............................................................................. 5 
+
+4. Dönem Sonu Ders “Öz Değerlendirme Raporu” Hazırlama ............................................ 7 
+
+5. Dönem Sonu Ders “İç Değerlendirme Raporu” Hazırlama ............................................. 8 
+
+6. Müfredat Hazırlama ve Akreditasyon İçin Önemli Hususlar ........................................... 9 
+
+EKLER: 
+
+• EK-1: TYÇÇ-Program Yeterlilikleri Matrisi Örneği ........................................................ 10 
+
+• EK-2: Ders Öğrenim Çıktıları-Program Yeterlilikleri Matrisi Örneği ...........................12  
+
+• EK-3: Ders Bilgi Formu Şablonu Türkçe ............................................................................13  
+
+• EK-4: Ders Bilgi Formu Şablonu İngilizce ......................................................................... 18 
+
+• EK-5: Örnek Öğrenme Çıktıları ve Sınav Örneği .............................................................. 22 
+
+• EK-6: Ders Öğrenme Çıktıları Öz Değerlendirme Raporu Şablonu ............................... 25 
+
+• EK-7: Ders İç Değerlendirme Raporu Şablonu ................................................................. 27 
+
+  
+
+2 
+ 
+
+
+
+1. Giriş  
+ 
+İstanbul Gedik Üniversitesi'nin "Akreditasyon Hazırlık Paketi Yönergesi" belgesi, 
+üniversitelerin akademik programlarının kalitesini artırmak ve ulusal ve uluslararası 
+akreditasyon standartlarına uyum sağlamak için tasarlanmış kapsamlı bir rehberdir. Bu yönerge, 
+misyon ve vizyon oluşturmadan, program yeterliliklerinin belirlenmesine, müfredat 
+entegrasyonundan geri bildirim ve sürekli iyileştirme süreçlerine kadar eğitim programlarının 
+geliştirilmesi ve değerlendirilmesi için gereken adımları detaylı bir şekilde sunar. Ayrıca, ders 
+bilgi formu hazırlama ve program yeterlilikleri ile öğrenim çıktıları arasındaki ilişkilerin nasıl 
+belirleneceğine dair yönergeler içerir. Bu doküman, İstanbul Gedik Üniversitesi'nin akademik 
+mükemmellik ve kalite güvencesi konusundaki kararlılığını yansıtmakta olup, akreditasyon 
+sürecine hazırlık için bir temel teşkil eder. 
+ 
+
+2. Misyon, Vizyon ve Program Yeterliği Oluşturma 
+ 
+
+2.1. Misyon ve Vizyon:  
+
+Bölümler, eğitim-öğretim ve araştırma faaliyetlerindeki temel amaçlarını (misyon) ve geleceğe 
+yönelik uzun vadeli hedeflerini (vizyon) belirlemelidir. Misyon, bölümün varlık nedenini, günlük 
+işlevlerini ve temel değerlerini yansıtırken; vizyon, bölümün gelecekte neyi başarmayı umduğunu, 
+ileriye dönük ideallerini ve hedeflerini ifade eder. 
+
+Misyon ifadesi, bölümün şu anki kimliğini ve ana faaliyet alanlarını belirtir. Öğrencilere sağladığı 
+eğitim türü, akademik ve araştırma hedefleri ve toplumla olan etkileşimi üzerinde durur. Örneğin, 
+“X Bölümü, disiplinlerarası bir yaklaşımla, kritik düşünme becerileri ve pratik bilgiler sunarak 
+öğrencilerini çağımızın zorluklarına karşı donanımlı hale getirmeyi amaçlar.” 
+
+Vizyon ifadesi ise, bölümün gelecekte ulaşmayı hedeflediği arzu edilen ve ilham verici bir resmini 
+çizer. Uzun vadeli amaçlar, hedef kitle ve istenilen global etki bu bölümde yer alır. Örneğin, “X 
+Bölümü, alanında öncü, yenilikçi ve global düzeyde tanınan bir merkez olmayı hedefler.” 
+
+Her iki ifade de, üniversitenin genel misyon ve vizyonuyla uyumlu olmalı, ayrıca disiplinin kendine 
+özgü özelliklerini ve toplumdaki rolünü net bir şekilde yansıtmalıdır. Misyon ve vizyon 
+oluştururken iç ve dış paydaşlardan görüş alınması da önemlidir.  
+
+2.2. Program Yeterliklerinin Belirlenmesi 
+
+Program yeterliklerinin (çıktılarının) geliştirilmesi, üniversitenin eğitim misyonunu yerine 
+getirmesinin ve mezunlarının çağdaş meslek standartlarına uyum sağlamasının temel bir parçasıdır. 
+Bu süreç, aşağıdaki adımları içermelidir: 
+
+2.2.1. Türkiye Yeterlilikler Çerçevesi  
+a. Türkiye Yeterlikler Çerçevesi'nde (TYÇÇ) yer alan ilgili yeterlik çerçevesi incelenmelidir. 
+b. TYÇÇ'den alınan bilgiler ışığında, programın bilgi, beceri ve yetkinlik başlıkları altında 
+
+özgün program çıktıları tanımlanmalıdır. 
+c. TYÇÇ ile program yeterlilikleri arasındaki uyum bir matris şeklinde çapraz tablo olarak 
+
+gösterilecektir (EK-1: TYÇÇ-Program Yeterlilikleri Matrisi Örneği)  
+2.2.2. Paydaşların Katılımı 
+a. Mezun ve mevcut öğrencilerin görüşleri anketler, toplantılar veya odak grupları aracılığıyla 
+
+alınmalıdır. 
+
+3 
+ 
+
+
+
+b. Danışma kurulu, özel ve kamu sektör temsilcileri ile istişareler yapılmalı, sektörün beklentileri 
+ve ihtiyaçları doğrultusunda yeterlikler şekillendirilmelidir. 
+
+c. Akademik danışma kurulunda yer alan diğer üniversitelerde görevli kıdemli profesör ve 
+uzmanların görüşleri, yeterliklerin akademik içeriğini güçlendirmek için alınmalıdır. 
+ 
+
+2.2.3. Sektör ve Meslek Alanları İle Uyum 
+a. Yeterlikler, mezunların iş dünyasına sorunsuz entegrasyonu için meslek alanlarının ve 
+
+sektörlerin gerçek ihtiyaçlarını yansıtmalıdır. 
+b. Yeterlikler, ulusal ve uluslararası alanda kabul gören Bologna süreci yeterlik çerçevesi ile 
+
+uyumlu olmalı, aynı zamanda mezunların uluslararası hareketlilik ve kariyer olanaklarına katkı 
+sağlamalıdır. 
+ 
+
+2.2.4. Müfredat ile Entegrasyon 
+a. Geliştirilen yeterlikler listesi, bölümün müfredatını ve derslerin öğrenme çıktılarını belirleyen 
+
+ana unsur olarak kabul edilmelidir. 
+b. Her bir dersin öğrenme çıktıları, bu yeterliklere uygun olarak geliştirilmeli ve derslerin, program 
+
+yeterliklerine doğrudan katkı sağlaması sağlanmalıdır.  
+c. Program Yeterlilikleri ile derslerin öğrenim çıktıları arasındaki uyum bir matris şeklinde çapraz 
+
+tablo olarak gösterilecektir (EK-2: Ders Öğrenim Çıktıları- Program Yeterlilikleri Matrisi 
+Örneği). 
+ 
+
+2.2.5. Geri Bildirim ve Sürekli İyileştirme 
+a. Program yeterlikleri, düzenli aralıklarla mezunların iş piyasasındaki başarıları ve alanın 
+
+ihtiyaçlarına göre gözden geçirilmeli ve güncellenmelidir. 
+b. Tüm paydaşlardan alınan geri bildirimler, yeterliklerin ve programın sürekli iyileştirilmesi için 
+
+kullanılmalıdır. Yeterliklerin güncellenmesi, endüstri trendleri, akademik gelişmeler ve 
+pedagojik yenilikler göz önünde bulundurularak yapılmalıdır. 
+ 
+
+3. Ders Bilgi Formu (Syllabus) Hazırlama 
+(EK-3: Ders Bilgi Formu Şablonu_Türkçe) 
+(EK-4: Ders Bilgi Formu Şablonu_İngilizce)   
+ 
+
+3.1. Dersin Kodu ve Adı 
+
+İlgili dersin programda yer alan diğer derslere göre belirlenmiş olan kodu ve dersin adı açık şekilde 
+yazılacaktır. 
+
+3.2. Dersin Kredisi (AKTS) 
+
+Dersin Bologna sistemine uygun şekilde, yarıyıl AKTS ve dersin yer aldığı programdan mezuniyet 
+için gerekli olan AKTS değerleri göz önünde tutularak belirlenmiş dersin kredisi yazılacaktır. 
+Belirlenen kredi haftalık ders saatini değil, Bologna sistemine göre mezuniyet için gerekli olan 
+AKTS değerlerini ifade etmektedir. 
+
+Belirlenen AKTS değeri öğrencinin ders ile ilgili toplam haftalık iş yükünün 25.5’e bölünmesi ile 
+bulunan değerdir. Bu nedenle burada belirtilmiş olan AKTS değeri, bu formun devamında 
+belirtilecek olan iş yükü tablosu ile uyumlu olmalıdır. 
+
+4 
+ 
+
+
+
+Her yarıyıl için programda belirlenen AKTS değerleri 30 AKTS, yıllık programlar için 60 AKTS 
+değerinde olmalıdır. 
+
+3.3. Dersin Yarıyılı 
+
+Dersin kaçıncı yarıyılda okutulacağının mutlaka belirtilmesi gerekmektedir. Dersin hangi yarıyıl 
+(yıllık programlarda yıl) içinde yer aldığına bağlı olarak öğrencinin alacağı AKTS değeri 
+etkileneceği için dersin ilgili yarıyılı mutlaka belirtilmelidir.  
+
+3.4. Akademik Birim 
+
+Dersin bağlı olduğu bölüm yazılır.  
+
+3.5. Dersin Ön Koşulları 
+
+Bu kısma sadece Üniversite Senatosu tarafından onaylanmış bölüm müfredatındaki ön-koşullar 
+yazılabilir.  
+
+3.6. Dersin Türü ve Düzeyi 
+
+İlgili dersin “seçmeli” veya “zorunlu” kategorisi içinden hangisinde yer aldığı mutlaka 
+belirtilmelidir. Burada belirtilen dersin türünün, öğrenci yönetmeliklerinde belirtilen ve öğrencinin 
+ilgili programdan mezuniyeti için gerekli olan “zorunlu” ve “seçmeli” sayılarına uygun olması 
+gerekmektedir.  
+
+İlgili dersin düzeyi ön-lisans, lisans, yüksek lisans, doktora şeklinde belirtilmelidir. 
+
+3.7. Dersin Öğretim Dili 
+
+Dersin verildiği dil (Türkçe veya İngilizce) belirtilmelidir. 
+ 
+3.8. Dersin Amacı 
+
+Dersin neyi hedeflediği bir cümle ile ifade edilir.  (Örnek: “Bu dersin amacı karşılaştırmalı siyaset 
+alanındaki temel kuram, yaklaşım ve araştırma modellerinin kapsamlı bir değerlendirmesini 
+yapmaktır.”) 
+
+3.9.  Dersin İçeriği 
+
+Dersin amacını gerçekleştirmek için derste neler yapılacağı daha kapsamlı bir şekilde ifade edilir. 
+(Örnek: “Bu ders dünyadaki farklı sistemlerin karşılaştırmasını konu edinir. Bunun için ders 
+kapsamında öncelikle karşılaştırmalı siyaset çalışmalarında kullanılan yöntem ve yaklaşımlar ele 
+alınacaktır. Bunu takiben, siyasal rejimler, rejim değişiklikleri, siyasal kurum ve süreçler, siyasal 
+kültür ve karşılaştırmalı ekonomi politik başlıkları üzerinde durulacaktır. Bu başlıklar pek çok faklı 
+ülkeye dair vaka çalışmaları ile örneklendirilecektir. Böylelikle karşılaştırmalı siyaset yönteminin 
+nasıl uygulandığını da gösterecektir.”) 
+
+3.10. Dersin Öğrenim Çıktıları:  
+
+Öğrenme çıktıları ilgili dersi alan öğrencinin dersi aldıktan sonra ortaya çıkacak yeni davranışlarının 
+ve kazanımlarının neler olacağını belirtmektedir. Dersin öğrenme sürecini tamamlayan öğrencinin 
+neleri anlayacağı, yapabileceği veya bileceğini ortaya koyan ifadelerdir. (EK-5: Örnek Öğrenme 
+Çıktıları ve Sınav Örneği)  
+
+5 
+ 
+
+
+
+Belirtilen öğrenme çıktıları gözlemlenebilen ve ölçülebilen bilgi, beceri veya davranışları 
+tanımlamaktadır. 
+
+Dersin öğrenme çıktıları; 
+
+• Anlaşılır ve açık olmalıdır, karmaşık ve uzun cümlelerden oluşmamalıdır. 
+
+• Gözlemlenebilir ve ölçülebilir olmalıdır. 
+
+• Ders öğrenme çıktılarının kazandırılabilmesi için belirtilen kaynaklar, haftalık ders konuları 
+ve dersin süresi yeterli ve gerçekçi olmalıdır. 
+
+• Bir öğrenme çıktısı içinde bir fiil yer almalıdır, birden fazla fiil var ise yeni bir öğrenme 
+çıktısı yazılmalıdır. 
+
+• Öğrenmek, anlamak gibi belirsiz terimler yerine kesin terimler olmalıdır. 
+
+• Öğrencinin ders süreci içinde yapacakları değil, bunun yerine ders süreci sonunda 
+öğrencinin kazanacaklarını açıklar. 
+
+Dersin öğrenme çıktılarını 3 ile 8 arasında olması bilişsel süreç açısından daha uygun olacaktır. 
+
+Bilmek, anlamak, farkında olmak, inanmak, takdir etmek gibi fiiller kullanmaktan kaçınmak 
+gerekir. 
+
+Çizer, örnek verir, hesaplar, belirler, karar verir, tasarlar, gösterir, problem çözer, inceler, planlar, 
+kullanır, açıklar, karşılaştırır vb. fiilleri kullanmak doğru olacaktır. 
+
+Öğrenme çıktılarının aşağıda listede belirtilen unsurlara uygunluğu değerlendirilmelidir. 
+
+ÖĞRENME ÇIKTILARININ YAZIMI SONRASI KONTROL LİSTESİ 
+1) Dersin yer aldığı programın ve dersin amaçların uygun yazıldı mı? 
+2) Dersin sürecine değil sonuca odaklanıldı mı? 
+3) Öğrenme çıktıları gözlemlenebilir ve ölçülebilir mi? 
+4) Yeterli sayıda yazılmış mı? 
+5) Her bir öğrenme çıktısı için bir fiil belirtilmiş mi? 
+6) Genel ifadeler belirten bilmek, anlamak, öğrenmek gibi ifadelerden kaçınıldı mı? 
+7) Öğrenciye yönelik yazılmış mı? 
+
+ 
+
+3.11. Öğrenme Yöntem ve Teknikleri  
+
+(1) Ders, tartışmalı ders, (2) vaka çalışması, (3) küçük grup tartışması, (4) seminer, (5) grup 
+çalışması, (6) araştırma ödevi, (7) sözlü, (8) sunum, (9) anket çalışması, (10) panel, (11) konuk 
+konuşmacı, (12) öğrenci topluluğu faaliyetleri/projeleri.  
+
+  
+
+6 
+ 
+
+
+
+3.12. Dersin Koordinatörü ve Dersi Veren Öğretim Elemanı 
+
+Dersin Koordinatörü o dönem dersi veren ve dersin bilgi paketini değiştirmek yetkisi olan kişidir. 
+Eğer dersin birden fazla şubesi var ise, bu durumda ders veren öğretim elemanları içinde ilk ismi 
+yazılan öğretim elemanı dersin koordinatörü olarak atanacaktır. İlgili öğretim elamanlarının 
+iletişim bilgileri (e-posta) mutlaka belirtilmelidir. 
+
+3.13. Haftalık Program 
+
+Dersin haftalık olarak konuları belirtilecektir. Her hafta anlatılacak konular için belirtilen 
+kaynaklardan veya başkaca kaynaklardan ön hazırlık gerekli ise “ön hazırlık” sütunu içinde 
+belirtilmelidir. Eğer ön hazırlık gerekli değil ise bu alan boş bırakılabilir veya ön hazırlığa gerek 
+olmadığı “ön hazırlık gerektirmez” şeklinde belirtilebilir. Akademik takvime uygun şekilde 8. 
+haftalar “ara sınav”, 15. haftalar ise “yarıyıl sonu sınavı” şeklinde belirtilmelidir. 
+ 
+3.14. Zorunlu ve Önerilen Okumalar 
+
+Dersin akışı içinde öğretim elemanı tarafından belirlenecek temel ders kitapları, ders notları, 
+makaleler ve diğer yardımcı kaynaklar belirtilecektir. Ders kitaplarının ve makalelerin tam 
+künyesinin burada yer alması gerekmektedir. 
+
+3.15. Değerlendirme Sistemi 
+
+Değerlendirme sistemleri katkı oranları belirlenirken İstanbul Gedik Üniversitesi Üniversitesi 
+yönetmeliklerinde yer alan ilgili maddeler geçerlidir. 
+
+3.16. AKTS Hesaplaması/İş Yükü Tablosu 
+
+Ders için belirlenen AKTS değerinin içeriği ve kanıtı bu alanda yer almaktadır. Öğrencinin 
+belirlenen etkinliklere dersin dönemi boyunca kaç kez katıldıkları ve her bir etkinlik için ne kadar 
+süre ayırdıkları bu alanda belirtilecektir. Etkinlik sayısı ile etkinlik süresinin çarpımı ile belirlenen 
+toplam iş yükleri toplanarak “Toplam İş Yükü” belirlenecek ve bu iş yükü haftalık 25.5 sayısına 
+bölünerek dersin AKTS değeri belirlenecektir. Bu alanda bulunacak AKTS değeri ile formun 
+başında belirtilen AKTS değeri uyumlu olmalıdır. 
+
+3.17. 2.17 Ders Çıktıları ile Program Çıktıları Arasındaki Katkı Düzeyi 
+
+Dersin her bir öğrenim çıktısının, dersin yer aldığı program çıktısına katkı düzeyi sayı ile 
+belirtilmelidir. Belirtilen katkı düzeyleri gerçekçi olmalıdır. Bir öğrenim çıktısının bütün program 
+çıktılarına katkı sağlaması gerekli değildir, yalnızda birkaç program çıktısına farklı düzeylerde katkı 
+sağlayabilir. Program çıktılarından hiçbirine katkı sağlamayan bir ders öğrenim çıktısı var ise bu 
+öğrenim çıktısı ders öğrenim çıktılarından çıkarılmalıdır. 
+
+Öğrenme çıktıları ile program yeterlilikleri arasındaki ilişkinin gücünü aşağıdaki gibi rakamla ifade 
+ediniz: 0= İlişki Yok, 1= Başlangıç Seviyesi, 2= Geliştirme Seviyesi, 3= Uzmanlık Seviyesi.  
+
+4. Dönem Sonu Ders “Öz Değerlendirme Raporu” Hazırlama 
+(EK-6: Ders Öğrenme Çıktıları Öz Değerlendirme Raporu Şablonu) 
+ 
+
+4.1. Öğrenme Çıktılarının Değerlendirilmesi 
+
+Her bir öğrenme çıktısı için aşağıdaki unsurlar üzerinden bir değerlendirme yapılır:  
+
+7 
+ 
+
+
+
+• Öğrenme Çıktısı: Dönem başında ders bilgi formunda belirtilen hedefi buraya yazınız. 
+
+• Değerlendirme Yöntemi: Bu öğrenme çıktısını ölçmek için kullanılan aracı (sınav sorusu, 
+
+proje, ödev vb.) belirtiniz. Birden fazla araç varsa hepsini listeyiniz. 
+
+• Öğrenci Başarı Oranı: Değerlendirme araçlarından alınan ortalama puanları yüzde olarak 
+
+yazınız. Örneğin öğrenim çıktısını bir sınav sorusu ile ölçümlediyseniz, öğrencilerin o sorudan 
+
+aldıkları ortalama notu yüzde olarak yazınız. İki soru ile ölçümlediyseniz iki sorunun 
+
+ortalamasını toplayıp ikiye bölünüz…  
+
+• Önlem Planı: Başarı oranı düşükse, planlanan önlemleri buraya yazınız. 
+
+1. Öğrenme Çıktısı Öz Değerlendirme 
+
+Öğrenme Çıktısı  
+
+Değerlendirme Yöntemi  
+
+Öğrenci Başarı Oranı  
+
+Önlem Planı  
+
+ 
+
+4.2. Dersin Genel Değerlendirmesi ve İyileştirme Planı 
+
+• Genel Değerlendirme: Hedeflenen öğrenme çıktılarına ulaşıldı mı? Kendi değerlendirmenizi 
+
+kısa bir paragraf ile yazınız. 
+
+• İyileştirme Planı: Gelecek dönemler için planlanan iyileştirmeleri kısa bir paragraf ile yazınız. 
+
+ 
+5. Dönem Sonu Ders “İç Değerlendirme Raporu” Hazırlama  
+
+(EK-7: Ders İç Değerlendirme Raporu Şablonu)  
+
+İç değerlendirme raporunda şu hususlar kısaca ele alınır:  
+
+(1) Dersin hedefleri ve öğrenme çıktıları açıkça belirtilmiş mi? 
+
+(2) Değerlendirme yöntemleri (sınavlar, projeler, ödevler) ve bunların öğrenme çıktılarına katkıları 
+
+net bir şekilde açıklanmış mı? 
+
+(3) Öğrenme çıktısını ölçmek için kullanılan araçlar uygun seçilmiş mi? 
+
+(4) Değerlendirme araçlarından alınan ortalama puanlar doğru hesaplanmış mı?  
+
+(5) Başarı oranı düşükse, bir önlem planı yapılmış mı?  
+
+(6) Materyaller ve kaynaklar güncel ve yeterli mi?  
+
+(7) Dersin amaç ve içeriğine uygun öğretim yöntemleri kullanılmış mı?  
+
+(8) Öğrenci katılımını ve sınıf içi etkileşimi teşvik eden yöntemler uygulanmış mı? 
+
+(9) Hedeflenen öğrenme çıktılarına ulaşılmış mı?   
+
+(10)  Gelecek dönemler için değerlendirmecinin iyileştirme önerileri var mı?  
+
+ 
+
+ 
+6. Müfredat Hazırlama ve Akreditasyon İçin Önemli Hususlar 
+
+8 
+ 
+
+
+
+Akreditasyon sürecinde denetleyici kuruluşların özellikle dikkat ettikleri bazı müfredat hazırlama ve 
+düzenleme ilkelerine dikkatinizi çekmek istiyoruz.  
+
+a. Toplam AKTS Değeri: 
+
+• Lisans programlarının müfredatı toplam 240 AKTS'den oluşmalıdır. Bu, Bologna 
+süreci ile uyumlu bir yapı sağlar ve öğrencilerin Avrupa Yükseköğretim Alanı'nda 
+hareketliliğini kolaylaştırır. 
+
+b. Seçmeli Dersler: 
+
+• Toplam müfredatın 60 AKTS'si seçmeli derslerden oluşmalıdır. 
+
+• Bu seçmeli derslerden en az iki tanesi, öğrencilere geniş bir perspektif sunmak amacıyla 
+üniversitenin sunduğu havuz derslerinden seçilmelidir. 
+
+• Kalan seçmeli dersler, öğrencilerin ilgi alanlarına ve kariyer hedeflerine uygun olarak 
+bölüm seçmeli ve tamamlayıcı (fakülte) seçmeli dersleri arasından seçilebilir. 
+
+c. Uzmanlık Dersleri: 
+
+• Müfredatta, bölümün temel disiplin alanlarını kapsayan ve öğrencilere uzmanlık 
+kazandıracak 90 AKTS değerinde dersler bulunmalıdır. Bu dersler, öğrencilerin 
+mesleki yeterliliklerini geliştirmeye yönelik olmalıdır. 
+
+d. Temel Bilimler ve Giriş Dersleri: 
+
+• Programın başlangıç seviyesinde, öğrencilere disiplinin temel kavramlarını tanıtan ve 
+akademik becerilerini geliştiren 60 AKTS değerinde temel bilimler ve giriş dersleri yer 
+almalıdır. 
+
+e. YÖK Zorunlu Dersleri: 
+
+• Her müfredatta, Atatürk İlkeleri ve İnkılap Tarihi, Türk Dili, İngilizce ve Temel 
+Bilgisayar Bilimleri gibi genel kültür ve temel beceri dersleri bulunmalıdır. Bu derslerin 
+toplam AKTS değeri 12-18 arasında olmalıdır. 
+
+f. Esneklik ve Bütünlük: 
+
+• Geriye kalan krediler, bölümün ihtiyaçlarına ve tercihlerine göre kullanılarak 
+müfredatın toplam 240 AKTS kredisi tamamlanmalıdır. Bu, programın bütünlüğünü 
+sağlarken aynı zamanda esnek bir yapıya da izin verir. 
+
+Akreditasyon sürecinde, bu ilkelerin takip edilmesi, programın kalitesinin artırılması ve öğrencilere 
+uluslararası düzeyde rekabetçi bir eğitim sunulması açısından kritik öneme sahiptir. 
+
+9 
+ 
+
+
+
+EK-1: TYÇÇ-Program Yeterlilikleri Matrisi Örneği 
+
+Türkiye Yeterlilikler Çerçevesi P P P P P P P P
+Y Y Y Y Y Y Y Y
+
+İlgili Alan Yeterlilikleri 1 2 3 4 5 6 7 8 
+
+Alanla ilgili temel kavramsal bilgilere, 
+Kuramsal / uygulamadaki yansımalarını da göz 
+
+Bilgi 
+Olgusal önünde bulunduracak şekilde ileri         
+
+düzeyde sahiptir. 
+
+Alana ilişkin bilgileri teknik olanaklarla 
+işleyerek bilgi elde eder ve bu bilgileri 
+alanın gerektirdiği teknik donanımla         
+(bilgisayar ortamında vb.) rapor haline 
+
+Bilişsel / getirip sunma becerisine sahiptir. 
+Beceriler Uygulamal
+
+ı 
+Karar alma, kararı uygulama ve davranış 
+haline getirmede alana ilişkin sahip 
+olunan bilgileri kullanabilme becerisine         
+
+sahiptir. 
+
+Üstlendiği görev ve sorumlulukları yerine 
+getirme bilincine sahiptir.         
+
+Bağımsız Alanla ilgili bir meseleyi gerek ekip 
+Çalışabilm olarak gerekse de kendi başına bağımsız         
+e ve bir şekilde çözer. 
+Sorumlulu
+k Alabilme 
+Yetkinliği Alanla ilgili uygulamada görülebilecek 
+
+herhangi bir aksaklığı veya sorunu 
+Yetkinlikl
+
+çözmek için bireysel düzeyde ve ekip 
+er         
+
+olarak sorumluluk yüklenir, gerektiğinde 
+inisiyatif alır. 
+
+Alanla ilgili elde edilen bilgileri neden ? 
+sonuç ve eleştiri süzgecinden geçirir ve         
+değerlendirir. 
+
+Öğrenme 
+Yetkinliği 
+
+Alanla ilgili bilgi ve uygulama 
+eksikliklerini tespit eder.         
+
+10 
+ 
+
+
+
+Alanı ile ilgili edindiği bilgi ve becerileri, 
+yazılı ve sözlü olarak aktarır.         
+
+Öğrenim sürecinde elde ettiği verileri iş 
+yaşamında değerlendirir ve uygulama         
+yetkinliğine sahiptir. 
+
+İletişim ve 
+Sosyal 
+
+İş yaşamına dahil olduğunda kuramsal 
+Yetkinlik 
+
+altyapı ve kavramsal zenginliğinin 
+yarattığı farklılığı bireysel kariyerine         
+
+yansıtır. 
+
+Alanla ilgili bilgi ve uygulamaları, sosyal 
+sorumluluk yaklaşımı çerçevesinde proje         
+ve etkinliklere dönüştürür. 
+
+Alanla ilgili bilgi ve birikimlerin 
+oluşturulması (toplama, yorumlama ve 
+sonuçların duyurulması) sürecinde         
+toplumsal, kültürel, bilimsel ve etik 
+değerlere uygun hareket eder. 
+
+Sosyal hakların evrenselliği, sosyal 
+adalet, kalite ve kültürel değerler ile 
+çevre koruma, iş sağlığı ve güvenliği         
+
+konularında yeterli bilince sahiptir. 
+
+Alana 
+Özgü 
+
+Değişime ve yeniliğe karşı açık tutuma 
+Yetkinlik 
+
+sahiptir.         
+
+Sosyal ve davranışsal olgulara dair 
+görüşlerini alanın sağladığı yöntem ve 
+bilgi kümesini kullanarak geliştirme ve         
+
+olayları yorumlamada yetkinlik sahibidir. 
+
+Öğrenimini aynı alanda bir ileri eğitim 
+düzeyine veya aynı düzeydeki bir         
+mesleğe yönlendirir. 
+
+ 
+
+  
+
+11 
+ 
+
+
+
+EK-2: Ders Öğrenim Çıktıları- Program Yeterlilikleri Matrisi Örneği 
+
+Dersler ile Program Öğrenme Çıktıları İlişkileri  
+
+Ders PÇ1 PÇ2 PÇ3 PÇ4 PÇ5 PÇ6 PÇ7 PÇ8 PÇ9 PÇ10 PÇ11 
+
+ATATÜRK İLKELERİ VE 
+0 0 0 0 0 0 0 0 0 0 0 
+
+İNKİLAP TARİHİ  
+
+BİLİMSEL ARAŞTIRMA 
+3 3 0 0 0 0 0 0 0 0 0 
+
+YÖNTEMLERİ  
+
+BİREYLE PSİKOLOJİK 
+4 0 3 4 3 5 5 2 0 4 4 
+
+DANIŞMA UYGULAMASI  
+
+DAVRANIŞ BOZUKLUKLARI  4 5 3 3 4 4 1 1 0 0 0 
+
+EĞİTİM BİLİMİNE GİRİŞ  3 2 3 2 0 2 1 0 2 2 3 
+
+FİZYOLOJİK PSİKOLOJİ  0 3 0 0 3 0 0 0 0 0 0 
+
+GELİŞİM PSİKOLOJİSİ  0 2 5 3 1 3 3 2 0 3 0 
+
+GRUPLA PSİKOLOJİK 
+5 0 0 5 3 3 5 3 4 3 4 
+
+DANIŞMA  
+
+İNGİLİZCE  0 0 0 0 0 3 0 3 0 0 0 
+
+İNSAN İLİŞKİLERİ VE 
+2 2 2 3 3 3 3 0 4 3 5 
+
+İLETİŞİM  
+
+İSTATİSTİK  0 5 0 0 0 3 0 0 2 3 0 
+
+KAYNAK TARAMA VE RAPOR 
+0 4 0 0 0 2 2 0 0 0 0 
+
+YAZMA 
+
+KİŞİLİK KURAMLARI  3 3 0 2 2 2 4 4 0 5 2 
+
+KURUM DENEYİMİ  4 4 4 4 3 5 5 3 5 5 5 
+
+MESLEK ETİĞİ VE YASAL 
+3 3 0 4 0 4 4 3 0 0 0 
+
+KONULAR  
+
+MESLEKİ REHBERLİK VE 
+4 2 3 2 0 4 3 1 1 2 1 
+
+DANIŞMA  
+
+OKULLARDA GÖZLEM  0 3 3 2 3 3 3 0 2 3 3 
+
+ÖĞRENME PSİKOLOJİSİ  0 3 2 3 1 3 4 4 2 3 2 
+
+ÖLÇME VE DEĞERLENDİRME  1 1 4 0 2 0 1 1 2 1 0 
+
+ÖZEL EĞİTİM  1 4 4 4 2 4 3 3 3 5 5 
+
+PSİKOLOJİK DANIŞMA İLKE 
+5 2 3 4 2 5 4 0 1 3 1 
+
+VE TEKNİKLERİ  
+
+PSİKOLOJİK DANIŞMA 
+5 1 2 4 2 4 5 5 2 4 4 
+
+KURAMLARI  
+
+PSİKOLOJİK TESTLER  2 4 0 0 0 2 0 0 0 2 0 
+
+PSİKOLOJİYE GİRİŞ  3 2 4 5 2 3 2 5 1 2 1 
+
+REHBERLİK VE PSİKOLOJİK 
+5 2 3 5 2 3 4 3 2 4 3 
+
+DANIŞMA  
+
+12 
+ 
+
+
+
+ 
+
+İstanbul Gedik Üniversitesi 
+…………Fakültesi  
+
+…………….Bölümü 
+Ders Bilgi Formu 
+
+ 
+
+Dersin Adı Kodu Yarıyıl T+U (saat/hafta) Kredi AKTS 
+
+   3 + 0 3  
+
+ 
+
+Akademik Birim Dersi veren bölüm 
+
+Bu kısma sadece Üniversite Senatosu tarafından onaylanmış bölüm müfredatındaki ön-
+Ön-Koşul Dersleri 
+
+koşullar yazılabilir.  
+
+Dersin Türü ve Düzeyi Zorunlu veya Seçmeli-Lisans 
+
+Dersin Dili İngilizce veya Türkçe 
+
+Yılı ve Dönemi  
+
+Zamanı ve Yeri  
+
+Dersin neyi hedeflediği bir cümle ile ifade edilir.  (Örnek: “Bu dersin amacı 
+Dersin Amacı karşılaştırmalı siyaset alanındaki temel kuram, yaklaşım ve araştırma modellerinin 
+
+kapsamlı bir değerlendirmesini yapmaktır.”) 
+
+Dersin amacını gerçekleştirmek için derste neler yapılacağı daha kapsamlı bir şekilde 
+ifade edilir. (Örnek: “Bu ders dünyadaki farklı sistemlerin karşılaştırmasını konu edinir. 
+Bunun için ders kapsamında öncelikle karşılaştırmalı siyaset çalışmalarında kullanılan 
+yöntem ve yaklaşımlar ele alınacaktır. Bunu takiben, siyasal rejimler, rejim değişiklikleri, 
+
+Dersin İçeriği 
+siyasal kurum ve süreçler, siyasal kültür ve karşılaştırmalı ekonomi politik başlıkları 
+üzerinde durulacaktır. Bu başlıklar pek çok faklı ülkeye dair vaka çalışmaları ile 
+örneklendirilecektir. Böylelikle karşılaştırmalı siyaset yönteminin nasıl uygulandığını da 
+gösterecektir.”) 
+
+Dersin başarıyla tamamlanması, gerekli okuma ve faaliyetlerin yapılmış olması 
+durumunda öğrenciler şu yetkinliklere sahip olacaklar: 
+
+Öğrenme Çıktıları 
+Dersin Öğrenme Çıktıları 
+
+1.  
+
+2. 
+
+13 
+ 
+
+
+
+3. 
+
+4. 
+
+5. 
+
+6. 
+
+Olası yöntem ve teknikler: (1) ders, tartışmalı ders, (2) vaka çalışması, (3) küçük grup 
+
+Dersin Öğrenme Yöntem ve tartışması, (4) seminer, (5) grup çalışması, (6) araştırma ödevi, (7) sözlü, (8) sunum, 
+Teknikleri (9) anket çalışması, (10) panel, (11) konuk konuşmacı, (12) öğrenci topluluğu 
+
+faaliyetleri/projeleri.  
+
+ 
+
+DERS KOORDİNATÖRÜ VE ÖĞRETİM ÜYELERİ 
+
+Ders Koordinatörü  
+
+Öğretim Üyeleri  
+
+Ofis Saatleri  
+
+E-Posta  
+
+Ders Asistanı  
+
+E-Posta  
+
+ 
+
+HAFTALIK PROGRAM 
+
+Hafta Konular Ön Hazırlık (Okumalar) 
+
+Ön hazırlık olarak öğrencilerin izlemesi beklenen 
+belgesel/video linki ya da okumaları beklenen kitap ya 
+
+Söz konusu hafta işlenmesi planlanan konu başlığı 
+1.  da makalenin referansı. Ör: (Malici and Smith, 
+
+2013:188-200) 
+
+2.    
+
+ 
+3.  
+
+ 
+
+4.    
+
+  
+5.  
+
+6.    
+
+14 
+ 
+
+
+
+7.   
+ 
+
+8.    
+
+9.   
+ 
+
+10.    
+
+  
+11.  
+
+12.    
+
+  
+13.  
+
+14.    
+
+ 
+
+ZORUNLU VE ÖNERİLEN OKUMALAR 
+
+Yazar soyadına göre alfabetik sırayla tüm okumalar bu kısımda listelenir.  
+
+Halperin, Sandra and Oliver Heath (2012) Political Research: Methods and Practical Skills (Oxford University Press). 
+
+Malici, Akan and Elizabeth S. Smith (2013) Political Science Research in Practice (New York : Routledge).  
+
+... 
+
+ 
+
+ 
+
+DEĞERLENDİRME SİSTEMİ 
+
+ Adet Katkı Payı 
+
+Devam/Katılım   
+
+Uygulama   
+
+Saha Çalışması   
+
+Derse Özgü Staj   
+
+Kısa Sınavlar   
+
+Ödev   
+
+Sunum/Jüri   
+
+15 
+ 
+
+
+
+Projeler   
+
+Seminer   
+
+Ara Sınavlar/Sözlü Sınav   
+
+Final Sınavı/Sözlü Sınav   
+
+Toplam  100 
+
+ 
+
+AKTS/İŞ YÜKÜ HESAPLAMASI 
+
+Toplam İş 
+Etkinlikler Sayısı Süresi (Saat) 
+
+Yükü 
+
+Ders Saati  14 3 42 
+
+Uygulama    
+
+Derse Özgü Staj    
+
+Saha Çalışması    
+
+Sınıf Dışı Ders Çalışma Süresi (Ön çalışma, pekiştirme)    
+
+Sunum/Jüri    
+
+Seminer    
+
+Proje    
+
+Ödevler    
+
+Kısa Sınavlar     
+
+Ara Sınav/Sözlü Sınav    
+
+Final/Sözlü Sınav    
+
+Toplam İş Yükü    
+
+Toplam İş Yükü / 25.5 saat     
+
+Dersin AKTS Kredisi    
+
+ 
+
+  
+
+16 
+ 
+
+
+
+PROGRAM YETERLİKLERİ VE ÖĞRENİM ÇIKTILARI İLİŞKİSİ 
+
+Öğrenme çıktıları, program yeterliklerinin karşılandığının göstergesidir. Her çıktı en az bir program 
+yeterliğine denk gelmelidir. Öğrenme çıktıları ile program yeterlilikleri arasındaki ilişkinin gücünü 
+aşağıdaki gibi rakamla ifade ediniz: 
+
+0= İlişki Yok 
+
+1= Başlangıç Seviyesi  
+
+2= Geliştirme Seviyesi 
+
+3= Uzmanlık Seviyesi 
+
+ 
+
+ PY1 PY2 PY3 PY4 PY5 PY6 PY7 PY8 PY9 PY10 
+
+ÖÇ1           
+
+ÖÇ2           
+
+ÖÇ3           
+
+ÖÇ4           
+
+ÖÇ5           
+
+ÖÇ6           
+
+ 
+
+ 
+
+  
+
+17 
+ 
+
+
+
+Istanbul Gedik University 
+Faculty of _______________________________ 
+
+Department of ________________________________ 
+
+Course Syllabus 
+
+ 
+
+Theory + Practice  
+Course Name Course Code Academic Semester Local Credits ECTS 
+
+(hours per week) 
+
+  1 3 + 0 3 5 
+
+ 
+
+Offered By Department of …  
+
+Prerequisites  
+
+Type & Level of Course Unit Elective or Compulsory, Bachelor of Arts/Science  
+
+Language of Instruction English/Turkish  
+
+Course Objectives This course aims to… 
+
+Course Description  A description of course content, and activities to reach course objectives… 
+
+Please note that a learning outcome should reflect at least one of the program 
+qualifications in EK-1.  
+
+ 
+
+Upon successful completion of this course, students will be able to: 
+
+1. 
+
+Learning Outcomes 2. 
+
+3. 
+
+4. 
+
+5. 
+
+… 
+
+ 
+
+Planned Learning Activities 
+A list of learning and teaching methods. 
+
+and Teaching Methods  
+
+18 
+ 
+
+
+
+COURSE COORDNIATORS & INSTRUCTORS 
+
+Name of Lecturer(s)  
+
+Office Hours  
+
+e-mail  
+
+Teaching Assistant(s)  
+
+e-mail  
+
+ 
+
+WEEKLY SCHEDULE  
+
+Weeks Topics  Assignments  
+
+1.  Introduction: Research Ethics Malici and Smith (2013): 188-200. 
+
+Halperin and Heath (2012): 25-100. 
+
+2.  Philosophy of Social and Political Sciences 
+ 
+
+Malici and Smith (2013): 13-24.  
+
+3.  Structuring of Inquiry in Political Science 
+ 
+
+4.  … … 
+
+5.    
+
+6.    
+
+7.    
+
+8.    
+
+9.    
+
+10.    
+
+11.    
+
+12.    
+
+13.    
+
+14.    
+
+ 
+
+19 
+ 
+
+
+
+REQUIRED AND RECOMMENDED READINGS 
+
+Halperin, Sandra and Oliver Heath (2012) Political Research: Methods and Practical Skills (Oxford University Press). 
+
+Kuhn, Thomas (1996) The Structure of Scientific Revolutions (Chicago: University of Chicago Press). 
+
+Malici, Akan and Elizabeth S. Smith, (2013) Political Science Research in Practice, (New York: Routledge). 
+
+Popper, Karl (2002) The Logic of Scientific Discovery (New York: Routledge). 
+
+… 
+
+ 
+
+GRADING 
+
+ Percentage in 
+Frequency 
+
+Grading 
+
+Attendance and Participation   
+
+Practice   
+
+Fieldwork   
+
+Internship   
+
+(Pop-) Quizzes   
+
+Homework   
+
+Presentation and Interviews   
+
+Projects   
+
+Seminars   
+
+Mid-term Exam(s)/Oral Exams   
+
+Final Exam/Oral Exams 1 50 
+
+Total  100 
+
+ 
+
+ECTS ALLOCATION/STUDENT WORKLOAD 
+
+Learning Activities Frequency Time (hours) Workload 
+
+20 
+ 
+
+
+
+Lecture Hours (including the mid-term exam week) 14 3 42 
+
+Practice Hours    
+
+Internship    
+
+Fieldwork    
+
+Self Study     
+
+Presentation/Interviews    
+
+Seminars    
+
+Projects     
+
+Homework    
+
+(Pop-) Quizzes    
+
+Mid-term Exam(s)/Oral Exams    
+
+Final Exam/Oral Exam    
+
+Total Workload (hours)    
+
+Total Workload / 25.5 hours    
+
+ECTS     
+
+ 
+
+COURSE (CLO) AND PROGRAM (PLO) LEARNING OUTCOMES 
+
+Please note that a learning outcome should reflect at least one of the program qualifications.  
+
+ PLO1 PLO2 PLO3 PLO4 PLO5 PLO6 PLO7 PLO8 PLO9 PLO10 
+
+CLO1           
+
+CLO2           
+
+CLO3           
+
+CLO4           
+
+CLO5           
+
+CLO6           
+
+21 
+ 
+
+
+
+EK-5: Öğrenme Çıktıları ve Proje-Sınav Örnekleri 
+
+I. Öğrenme Çıktıları Örnek:  
+
+Dersin Adı: Karşılaştırmalı Siyaset 
+
+Dersin başarıyla tamamlanması, gerekli okuma ve faaliyetlerin yapılmış olması durumunda 
+öğrenciler şu yetkinliklere sahip olacaklar: 
+
+1. Yöntem ve Yaklaşım Analizi: Öğrenciler, karşılaştırmalı siyaset alanının tarihsel 
+gelişimini inceleyerek, temel kavramlar, yöntemler ve yaklaşımlar arasındaki ilişkileri 
+analiz edebileceklerdir. 
+
+2. Demokrasi ve Diktatörlükler Üzerine Analiz: Öğrenciler, demokrasi ve 
+diktatörlüklerin sosyal ve ekonomik kökenlerini disiplinlerarası bir yaklaşımla analiz 
+edecek ve ülke örnekleri üzerinden geleceğe yönelik tahminlerde bulunabileceklerdir. 
+
+3. Karşılaştırmalı Siyasal Analiz: Öğrenciler, popülizm, ırkçılık, milliyetçilik, baskı 
+grupları, sivil toplum, siyasal katılım ve davranış gibi konularda karşılaştırmalı siyasal 
+analizler yapabileceklerdir. 
+
+4. Devlet Sistemlerinin Değerlendirilmesi: Öğrenciler, farklı devlet sistemlerini 
+karşılaştırarak, bu sistemlerin özelliklerini ve işleyişlerini değerlendirebileceklerdir. 
+
+5. Eleştirel Analiz ve İfade: Öğrenciler, karşılaştırmalı siyaset alanındaki çalışmaları 
+değerlendirip, eleştirel bir analiz yapabilecek ve bulgularını akademik etik kurallarına 
+uygun olarak açık ve net bir şekilde ifade edip sunabileceklerdir. 
+
+ 
+
+II. Sınav Örneği  
+
+İstanbul Gedik Üniversitesi 
+
+İktisadi İdari ve Sosyal Bilimler Fakültesi 
+Siyaset Bilimi ve Uluslararası İlişkiler Bölümü 
+
+Bahar 2024, Vize Ödevi (Dönem Projesi) 
+ 
+
+Proje Başlığı: Karşılaştırmalı Siyaset Alanında Yapılmış Bir Çalışmanın Eleştirel 
+Değerlendirmesi 
+
+ 
+İlgili Öğrenim Çıktısına Göre Proje Açıklaması: Bu dönem projesi, Karşılaştırmalı Siyaset 
+alanında yapılmış bir akademik çalışmanın eleştirel bir şekilde incelenmesini amaçlamaktadır. 
+Öğrenciler, bu alanda yapılmış önemli bir çalışmayı seçecek, çalışmanın metodolojisini, ana 
+bulgularını ve sonuçlarını detaylı bir şekilde eleştirel bir gözle değerlendirecektir. Bu proje, 
+Karşılaştırmalı Siyaset dersinin Öğrenim Çıktısı 5'i ölçümlemek için tasarlanmıştır. 
+Projeler, aşağıdaki kriterlere göre 100 puan üzerinden değerlendirilecektir: 
+  
+
+22 
+ 
+
+
+
+Proje Kapsamı ve Yapısı: 
+ 
+
+1. Giriş ve Proje Seçiminin Önemi (10 puan): Projenin kapsamının açıkça tanımlanması 
+ve seçilen çalışmanın öneminin vurgulanması. 
+
+2. Metodoloji Analizi (20 puan): Seçilen çalışmanın metodolojisinin detaylı ve anlaşılır 
+bir şekilde ele alınması. 
+
+3. Bulgular ve Sonuçların Sunumu (20 puan): Çalışmanın ana bulgularının ve 
+sonuçlarının net bir şekilde özetlenmesi ve alandaki öneminin değerlendirilmesi. 
+
+4. Eleştirel Değerlendirme (30 puan): Çalışmanın güçlü ve zayıf yönlerinin kapsamlı bir 
+analizi. Eleştirel analizin derinliği ve seçilen çalışmanın alanına katkıları ve sınırlılıkları 
+üzerine yorumlar. 
+
+5. Kendi Analizin ve Bulguların Sunumu (10 puan): Eleştirel değerlendirmeyle uyumlu 
+karşılaştırmalı veri setleri veya ek analizlerle desteklenen kendi bulguların sunumu. 
+
+6. Sonuç ve Öneriler (5 puan): Projenin ana noktalarının özeti ve gelecekteki 
+araştırmalara yönelik yapıcı öneriler. 
+
+7. Yazım Kalitesi ve Akademik Standartlara Uygunluk (5 puan):Yazım ve dilbilgisi 
+kurallarına uygunluk, atıf stili ve kaynakça kullanımının doğruluğu. 
+
+Proje Uzunluğu: 2000 kelime (Kaynakça hariç) 
+Teslim Tarihi: 15 Mayıs 2024 saat 16:00’a kadar. 
+ 
+Format ve Stil: 
+
+• Yazım ve dilbilgisi açısından akademik standartlara uygun olmalıdır. 
+• APA, MLA veya Chicago gibi kabul edilen bir atıf stili kullanılmalıdır. 
+• Tüm alıntılar ve veri setleri, akademik etik kurallarına uygun olarak belirtilmeli ve 
+
+kaynakça bölümünde detaylı bir şekilde listelenmelidir. 
+•  
+
+Değerlendirme Kriterleri: 
+• Seçilen çalışmanın önemi ve eleştirel analizin derinliği. 
+• Metodoloji, bulgular ve sonuçların anlaşılır bir şekilde açıklanması. 
+• Eleştirel değerlendirme ve özgün analizin bütünlüğü ve ikna ediciliği. 
+• Akademik yazım standartlarına ve etik kurallarına uyum. 
+
+ 
+Bu dönem projesi, öğrencilere karşılaştırmalı siyaset alanındaki araştırmaları daha 
+derinlemesine anlama ve eleştirel düşünme becerilerini geliştirme fırsatı sunar. Başarılı bir 
+projenin anahtarı, seçilen çalışmayı kapsamlı bir şekilde analiz etmek ve eleştirel bir 
+perspektiften değerlendirmektir. 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+23 
+ 
+
+
+
+İstanbul Gedik Üniversitesi 
+
+İktisadi İdari ve Sosyal Bilimler Fakültesi 
+Siyaset Bilimi ve Uluslararası İlişkiler Bölümü 
+
+Bahar 2024, Final Sınavı 
+ 
+
+1) Karşılaştırmalı siyasetin tarihsel gelişimini özetleyiniz. Bu alandaki temel 
+kavramlar ve yöntemler arasındaki ilişkileri iki farklı örnek üzerinden 
+açıklayınız. (Öğrenme Çıktısı 1) 
+ 
+
+2) Bir demokrasi ve bir diktatörlüğün sosyal ve ekonomik kökenlerini 
+karşılaştırınız. Her iki rejim tipi için birer ülke örneği seçerek, geleceğe yönelik 
+iki tahminde bulununuz ve bu tahminlerinizi destekleyen argümanları 
+sununuz.(Öğrenme Çıktısı 2)  
+
+ 
+3) Popülizmin ve milliyetçiliğin seçilmiş bir ülkede siyasal katılım ve davranışlar 
+
+üzerindeki etkilerini karşılaştırmalı olarak analiz ediniz. Analizinizi somut 
+örneklerle destekleyiniz.(Öğrenme Çıktısı 3)  
+
+ 
+4) Parlamenter sistem ile başkanlık sisteminin avantajlarını ve dezavantajlarını 
+
+karşılaştırarak tartışınız. Her iki sistem için birer ülke örneği kullanarak, siyasal 
+istikrar üzerindeki etkilerini değerlendiriniz. (Öğrenme Çıktısı 4)  
+ 
+ 
+
+Sınav süresi 120 dakikadır.  
+ 
+Her bir soru, ilgili öğrenme çıktısını ne derece başarıyla öğrendiğinizi ve uygulayabildiğinizi 
+ölçmek üzere tasarlanmıştır. Cevaplarınızın derinliği, analiz yeteneği ve eleştirel düşünme 
+becerileriniz değerlendirilecektir. 
+ 
+Başarılar! 
+  
+
+24 
+ 
+
+
+
+EK-6: Öğrenim Çıktısı Öz Değerlendirme Formu 
+
+ 
+
+İstanbul Gedik Üniversitesi  
+
+Öğrenim Çıktısı Öz Değerlendirme Formu 
+
+Ders Kodu ve Adı: .................................................... 
+
+Öğretim Elemanı: .................................................... 
+
+Dönem/Yıl: .............................................................. 
+
+Öğrenme Çıktılarının Değerlendirilmesi 
+
+Her bir öğrenme çıktısı için: 
+
+(1) Öğrenme Çıktısı: Dönem başında ders bilgi formunda belirtilen hedefi buraya yazınız. 
+
+(2) Değerlendirme Yöntemi: Bu öğrenme çıktısını ölçmek için kullanılan aracı (sınav 
+
+sorusu, proje, ödev vb.) belirtiniz. Birden fazla araç varsa hepsini listeyiniz. 
+
+(3) Öğrenci Başarı Oranı: Değerlendirme araçlarından alınan ortalama puanları yüzde 
+
+olarak yazınız. Örneğin öğrenim çıktısını bir sınav sorusu ile ölçümlediyseniz, 
+
+öğrencilerin o sorudan aldıkları ortalama notu yüzde olarak yazınız. İki soru ile 
+
+ölçümlediyseniz iki sorunun ortalamasını toplayıp ikiye bölünüz…  
+
+(4) Önlem Planı: Başarı oranı düşükse, planlanan önlemleri buraya yazınız. 
+
+ 
+2. Öğrenme Çıktısı Öz Değerlendirme 
+
+Öğrenme Çıktısı  
+Değerlendirme  
+Yöntemi 
+
+Öğrenci Başarı Oranı  
+Önlem Planı  
+
+ 
+3. Öğrenme Çıktısı Öz Değerlendirme 
+
+Öğrenme Çıktısı  
+
+Değerlendirme  
+Yöntemi 
+
+Öğrenci Başarı Oranı  
+
+Önlem Planı  
+ 
+
+ 
+
+25 
+ 
+
+
+
+4. Öğrenme Çıktısı Öz Değerlendirme 
+
+Öğrenme Çıktısı  
+Değerlendirme  
+Yöntemi 
+
+Öğrenci Başarı Oranı  
+Önlem Planı  
+
+ 
+
+5. Öğrenme Çıktısı Öz Değerlendirme 
+
+Öğrenme Çıktısı  
+Değerlendirme  
+Yöntemi 
+
+Öğrenci Başarı Oranı  
+Önlem Planı  
+
+ 
+
+6. Öğrenme Çıktısı Öz Değerlendirme 
+
+Öğrenme Çıktısı  
+Değerlendirme  
+Yöntemi 
+
+Öğrenci Başarı Oranı  
+Önlem Planı  
+
+ 
+
+I. Dersin Genel Değerlendirmesi ve İyileştirme Planı 
+Genel Değerlendirme: 
+
+Hedeflenen öğrenme çıktılarına ulaşıldı mı? Kendi değerlendirmenizi kısa bir paragraf ile 
+yazınız. 
+
+.................................................... 
+
+ 
+
+İyileştirme Planı: 
+
+Gelecek dönemler için planlanan iyileştirmeleri kısa bir paragraf ile yazınız. 
+
+.................................................... 
+
+Öğretim Elemanı:  
+
+İmzası: _________  
+
+Tarih: __________ 
+
+ 
+
+26 
+ 
+
+
+
+İstanbul Gedik Üniversitesi  
+
+Ders Dosyası İç Değerlendirme Formu 
+
+ 
+
+Ders Kodu ve Adı: __________________________________________________________ 
+
+Öğretim Elemanı: __________________________________________________________ 
+
+Dönem/Yıl:________________________________________________________________ 
+
+ 
+
+I. Syllabus İncelemesi 
+
+(11) Dersin hedefleri ve öğrenme çıktıları açıkça belirtilmiş mi? 
+
+___________________________________________________________________________
+
+___________________________________________________________________________ 
+
+(12) Değerlendirme yöntemleri (sınavlar, projeler, ödevler) ve bunların öğrenme 
+
+çıktılarına katkıları net bir şekilde açıklanmış mı? 
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+ 
+
+II. Öğrenme Çıktılarına Ulaşma Derecesi 
+
+Her bir öğrenme çıktısı için: 
+
+(5) Öğrenme çıktısını ölçmek için kullanılan araçlar uygun seçilmiş mi? 
+
+___________________________________________________________________________
+
+___________________________________________________________________________ 
+
+(6) Değerlendirme araçlarından alınan ortalama puanlar doğru hesaplanmış mı?  
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+(7)  Başarı oranı düşükse, bir önlem planı yapılmış mı?  
+
+___________________________________________________________________________
+
+___________________________________________________________________________ 
+
+27 
+ 
+
+
+
+III. Ders İçeriği ve Yöntemlerin Gözden Geçirilmesi 
+
+Ders Materyalleri ve Kaynakları: Materyaller ve kaynaklar güncel ve yeterli mi?  
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+Öğretim Yöntemleri: Dersin amaç ve içeriğine uygun öğretim yöntemleri kullanılmış mı?  
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+Öğrenci Katılımı ve Etkileşimi: 
+
+Öğrenci katılımını ve sınıf içi etkileşimi teşvik eden yöntemler uygulanmış mı? 
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+IV. Dersin Genel Değerlendirmesi ve İyileştirme Planı 
+
+Genel Değerlendirme ve İyileştirme Önerileri: 
+
+Hedeflenen öğrenme çıktılarına ulaşılmış mı?  Gelecek dönemler için iyileştirmeleri 
+
+önerileriniz var mı?  
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+___________________________________________________________________________
+
+__________________________________________________________________________ 
+
+ 
+
+ 
+
+İç Değerlendirmecinin 
+
+Adı Soyadı Unvanı:   
+
+İmzası: 
+
+Tarih:  
+
+28

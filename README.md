@@ -98,6 +98,21 @@ Pek çok birimin benzer yönergesi var (ör. Meslek Yüksekokulu, Adalet MYO, Mi
 
 Ağırlıkların etkisini görmek için `python ask.py --sweep` değerlendirme setini farklı ağırlıklarla çalıştırır. Set yalnızca 12 sorudan oluştuğu için sonuçlar yön gösterir, ağırlıkları bu sete göre ince ayarlamak aşırı uyum riski taşır.
 
+## 📊 Değerlendirme
+
+`tests/eval_questions.json`, beklenen döküman ve maddesi elle belirlenmiş 12 gerçek sorudan oluşur. Gerçek embedding modeliyle (`python ask.py --sweep`, 30 Aralık 2026):
+
+| Semantik / anahtar kelime ağırlığı | Yanıt doğru maddeden | Doğru madde ilk 3'te |
+|---|---|---|
+| 1.0 / 0.0 (yalnızca embedding) | 4/12 | 6/12 |
+| 0.5 / 0.5 | 8/12 | 11/12 |
+| **0.7 / 0.3 (varsayılan)** | **8/12** | **11/12** |
+| 0.8 / 0.2 | 7/12 | 11/12 |
+
+Yalnızca embedding ile arama zayıf kalıyor; BM25 ve başlık eşleşmesi doğru maddeyi ilk 3'e taşıyan asıl katkı. Set küçük olduğu için bu sayılar kesin bir doğruluk oranı değil, değişikliklerin yönünü gösteren bir kontroldür.
+
+Model yüklenirken görülen `UNEXPECTED ... can be ignored` notu `transformers` kütüphanesinin bilgi mesajıdır; sonucu etkilemez.
+
 ## 📄 Veri
 
 `data/mevzuat_dosyalari/` içindeki 96 metin, İstanbul Gedik Üniversitesi'nin yayımlanmış yönetmelik ve yönergelerinden PDF'ten çıkarılmış hâlleridir; yönetmeliklerin bir kısmı Resmî Gazete'de ve KAYSİS'te yayımlanmıştır. Dosya adları çoğunlukla KAYSİS belge numarasıdır. Metinler projenin kutudan çıktığı gibi çalışması için depoya eklendi; **güncel ve resmî metin için üniversitenin ve Resmî Gazete'nin kendi yayınları esas alınmalıdır.** Bu asistan hukuki danışmanlık yerine geçmez.

@@ -1,7 +1,7 @@
 import { motion } from "motion/react";
 import { ArrowUpRight, BookOpenText } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { durum as durumGetir, sor, type Cevap, type Durum } from "./api";
+import { durum as durumGetir, sor, YanlisSunucu, type Cevap, type Durum } from "./api";
 import AIChatInput, { type Bicim } from "./components/AIChatInput";
 import CevapKarti from "./components/CevapKarti";
 import MaddePenceresi from "./components/MaddePenceresi";
@@ -35,7 +35,11 @@ export default function App() {
           setDurum(d);
           if (d.hazir && !d.dil_modeli) setBicim("alinti");
         })
-        .catch(() => !iptal && setTimeout(dene, 1500));
+        .catch((e) => {
+          if (iptal) return;
+          if (e instanceof YanlisSunucu) setDurum({ hazir: false, hata: "Bu adreste Mevzuat Asistanı çalışmıyor. Terminalde python server.py komutunun yazdığı adresi açın." });
+          else setTimeout(dene, 1500);
+        });
     dene();
     return () => { iptal = true; };
   }, []);

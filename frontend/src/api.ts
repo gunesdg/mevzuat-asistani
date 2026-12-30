@@ -21,9 +21,16 @@ export type Durum =
   | { hazir: true; dokuman: number; madde: number; dil_modeli: boolean; dil_modeli_adi: string }
   | { hazir: false; hata: string };
 
+/** Bu adreste Mevzuat Asistanı sunucusu değil başka bir uygulama çalışıyorsa fırlatılır. */
+export class YanlisSunucu extends Error {}
+
 export async function durum(): Promise<Durum> {
   const r = await fetch("/api/durum");
-  return r.json();
+  const tur = r.headers.get("content-type") ?? "";
+  if (!tur.includes("application/json")) throw new YanlisSunucu("Bu adreste Mevzuat Asistanı sunucusu çalışmıyor.");
+  const d = await r.json();
+  if (d?.uygulama !== "mevzuat-asistani") throw new YanlisSunucu("Bu adreste Mevzuat Asistanı sunucusu çalışmıyor.");
+  return d;
 }
 
 export async function sor(soru: string, bicim: string): Promise<Cevap> {

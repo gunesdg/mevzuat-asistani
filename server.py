@@ -8,7 +8,7 @@ Arayüz (web/ klasöründeki derlenmiş React uygulaması) ile arama/cevap kodun
 web/ klasörü depoda hazır gelir.
 
 Çalıştırma:
-    python server.py            # http://127.0.0.1:8000 adresini tarayıcıda açar
+    python server.py            # http://127.0.0.1:8765 adresini tarayıcıda açar
     python server.py --port 8080 --no-browser
 
 API:
@@ -20,6 +20,8 @@ API:
 from __future__ import annotations
 
 import argparse
+import asyncio
+import socket
 import threading
 import time
 import webbrowser
@@ -98,8 +100,9 @@ def durum() -> Dict[str, Any]:
     try:
         k = kaynak.yukle()
     except FileNotFoundError as exc:
-        return {"hazir": False, "hata": f"Mevzuat dizini bulunamadı ({exc}). Önce python data_processor.py ve python vector_storage.py çalıştırın."}
+        return {"uygulama": "mevzuat-asistani", "hazir": False, "hata": f"Mevzuat dizini bulunamadı ({exc}). Önce python data_processor.py ve python vector_storage.py çalıştırın."}
     return {
+        "uygulama": "mevzuat-asistani",
         "hazir": True,
         "dokuman": len({c["source_file"] for c in k.metadata}),
         "madde": len(k.metadata),
@@ -143,6 +146,8 @@ if (WEB_DIR / "assets").exists():
 
 @app.get("/{path:path}", include_in_schema=False)
 def sayfa(path: str) -> FileResponse:
+    if path.startswith("api/"):
+        raise HTTPException(404, "Böyle bir API adresi yok")
     target = (WEB_DIR / path).resolve()
     if path and target.is_file() and WEB_DIR.resolve() in target.parents:
         return FileResponse(target)
@@ -152,20 +157,74 @@ def sayfa(path: str) -> FileResponse:
     return FileResponse(index)
 
 
+def bos_port(host: str, port: int, deneme: int = 20) -> int:
+    """
+    İstenen port doluysa (ör. bilgisayarda 8000'de başka bir uygulama çalışıyorsa)
+    sıradaki boş portu bulur. Böylece tarayıcı yanlışlıkla başka bir uygulamayı açmaz.
+    """
+    for p in range(port, port + deneme):
+        # Önce biri bu portta cevap veriyor mu bak (Windows'ta bind tek başına yetmeyebilir)
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as c:
+            c.settimeout(0.3)
+            if c.connect_ex((host if host != "0.0.0.0" else "127.0.0.1", p)) == 0:
+                continue
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+            try:
+                s.bind((host, p))
+                return p
+            except OSError:
+                continue
+    raise SystemExit(f"{port}-{port + deneme - 1} arasında boş port bulunamadı. --port ile başka bir port deneyin.")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Mevzuat Asistanı web arayüzü")
     parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--port", type=int, default=8000)
+    # 8000 gibi yaygın portlarda başka uygulamalar sık çalıştığı için daha az kullanılan bir port
+    parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--no-browser", action="store_true", help="Tarayıcıyı otomatik açma")
     args = parser.parse_args()
 
-    url = f"http://{args.host}:{args.port}"
+    port = bos_port(args.host, args.port)
+    if port != args.port:
+        print(f"\n⚠️  {args.port} portu başka bir uygulama tarafından kullanılıyor; {port} portu kullanılacak.")
+    url = f"http://{args.host}:{port}"
     print(f"\n📚 Mevzuat Asistanı: {url}\n   Kapatmak için Ctrl+C\n")
     # Model ilk açılışta arka planda yüklenir; sayfa beklerken "hazırlanıyor" der.
     threading.Thread(target=lambda: _safe_load(), daemon=True).start()
+
+    config = uvicorn.Config(app, host=args.host, port=port, log_level="warning")
+    server = uvicorn.Server(config)
     if not args.no_browser:
-        threading.Timer(1.2, lambda: webbrowser.open(url)).start()
-    uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
+        # Tarayıcı ancak sunucu gerçekten dinlemeye başlayınca açılır
+        def ac() -> None:
+            for _ in range(100):
+                if server.started:
+                    webbrowser.open(url)
+                    return
+                time.sleep(0.1)
+        threading.Thread(target=ac, daemon=True).start()
+    asyncio.run(_calistir(server))
+
+
+async def _calistir(server: "uvicorn.Server") -> None:
+    """
+    Windows'ta tarayıcı bir bağlantıyı kapattığında asyncio, zararsız bir
+    'WinError 10054' hata izi basar. Bu yalnızca gürültüdür; burada susturulur.
+    """
+    loop = asyncio.get_running_loop()
+    varsayilan = loop.get_exception_handler()
+
+    def handler(lp: asyncio.AbstractEventLoop, ctx: Dict[str, Any]) -> None:
+        if isinstance(ctx.get("exception"), (ConnectionResetError, ConnectionAbortedError)):
+            return
+        if varsayilan is not None:
+            varsayilan(lp, ctx)
+        else:
+            lp.default_exception_handler(ctx)
+
+    loop.set_exception_handler(handler)
+    await server.serve()
 
 
 def _safe_load() -> Optional[Kaynaklar]:

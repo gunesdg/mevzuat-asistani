@@ -59,10 +59,10 @@ pip install -r requirements.txt
 
 python data_processor.py            # 1) metinleri MADDE bazlı parçalara böl
 python vector_storage.py            # 2) embedding + FAISS index (ilk seferde model ~470 MB iner)
-python server.py                    # 3) arayüzü aç: tarayıcıda http://127.0.0.1:8000 açılır
+python server.py                    # 3) arayüzü aç: tarayıcıda http://127.0.0.1:8765 açılır
 ```
 
-Node.js gerekmez: arayüz `web/` klasöründe derlenmiş olarak gelir. Kapatmak için terminalde Ctrl+C. Başka bir port için `python server.py --port 8080`.
+Node.js gerekmez: arayüz `web/` klasöründe derlenmiş olarak gelir. Kapatmak için terminalde Ctrl+C. Port doluysa sunucu sıradaki boş portu seçer ve terminale yazar; tarayıcıda o adresi açın. Belirli bir port için `python server.py --port 8080`.
 
 Komut satırından:
 

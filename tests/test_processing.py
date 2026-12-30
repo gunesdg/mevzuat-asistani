@@ -125,6 +125,56 @@ class PassageAndBm25Tests(unittest.TestCase):
         self.assertEqual(int(scores.argmax()), 0)
         self.assertGreater(lex.idf[retrieval.stem("psikoloji")], lex.idf[retrieval.stem("staj")])
 
+    def test_unknown_word_lowers_coverage(self):
+        lex = retrieval.LexicalIndex(self.CHUNKS)
+        in_scope = lex.coverage(retrieval.extract_keywords("kütüphaneden kitap ödünç"), 2)
+        out_scope = lex.coverage(retrieval.extract_keywords("kütüphanede yemekhane menüsü"), 2)
+        self.assertEqual(in_scope, 1.0)
+        self.assertLess(out_scope, 0.5)
+
+
+class OnlyFromRegulationsTests(unittest.TestCase):
+    def _res(self, sem, cov, keywords=(["staj"],)):
+        top = {"semantic_score": sem, "coverage": cov, "text": "x", "source_file": "a.txt", "hybrid_score": sem}
+        return retrieval.SearchResult(query="q", keywords=list(keywords), results=[top])
+
+    def test_out_of_scope_rules(self):
+        self.assertFalse(retrieval.is_in_scope(self._res(0.30, 0.0)))   # ne anlam ne kelime
+        self.assertTrue(retrieval.is_in_scope(self._res(0.40, 0.8)))    # kelimeler maddede geçiyor
+        self.assertFalse(retrieval.is_in_scope(self._res(0.20, 0.8)))   # kelime geçiyor ama anlam çok uzak
+        self.assertTrue(retrieval.is_in_scope(self._res(0.75, 0.0)))    # anlamca çok yakın
+        self.assertFalse(retrieval.is_in_scope(retrieval.SearchResult("q", [], [])))
+
+    def test_not_found_gives_no_quote(self):
+        res = self._res(0.2, 0.0)
+        res.not_found = True
+        out = retrieval.extractive_answer(res, model=None)
+        self.assertEqual(out.answer, retrieval.NOT_FOUND_MESSAGE)
+        self.assertEqual(out.evidence, [])
+
+    def test_llm_answer_without_citation_is_rejected(self):
+        res = self._res(0.7, 0.9)
+        res.results[0].update(document_title="D", madde_no="MADDE 1")
+        original = retrieval.urllib.request.urlopen
+
+        class Fake:
+            def __init__(self, body): self.body = body
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return self.body
+
+        try:
+            retrieval.urllib.request.urlopen = lambda *a, **k: Fake(b'{"response": "Staj 20 gundur."}')
+            with self.assertRaises(ValueError):
+                retrieval.llm_answer(res)
+            retrieval.urllib.request.urlopen = lambda *a, **k: Fake(b'{"response": "Staj 20 gundur [1]."}')
+            self.assertIn("[1]", retrieval.llm_answer(res).answer)
+            refusal = ('{"response": "%s"}' % retrieval.LLM_REFUSAL).encode()
+            retrieval.urllib.request.urlopen = lambda *a, **k: Fake(refusal)
+            self.assertTrue(retrieval.llm_answer(res).not_found)
+        finally:
+            retrieval.urllib.request.urlopen = original
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,15 @@
 # 📚 Mevzuat Asistanı
 
-İstanbul Gedik Üniversitesi'nin yönetmelik ve yönergeleri üzerinde çalışan, **tamamen yerel ve ücretsiz** bir RAG (Retrieval-Augmented Generation) soru-cevap asistanı. Soruya en uygun **maddeyi bulur, yanıtı o maddeden verir ve kaynağını (döküman + madde no) gösterir.** Ücretli bir LLM API'si kullanmaz.
+İstanbul Gedik Üniversitesi'nin yönetmelik ve yönergeleri üzerinde çalışan, **tamamen yerel ve ücretsiz** bir RAG (Retrieval-Augmented Generation) soru-cevap asistanı. Ücretli bir LLM API'si kullanmaz.
+
+> **🔒 Temel ilke: asistan yalnızca mevzuattan yanıt verir.**
+> Her yanıt yüklü yönetmelik ve yönergelerden birindeki bir maddeye dayanır ve o maddeyi (döküman + madde no) kaynak olarak gösterir. Mevzuatta karşılığı olmayan sorulara genel bilgiyle ya da tahminle yanıt vermez; "mevzuatta bulamadım" der.
+
+Bu ilke kodda üç yerde uygulanır:
+
+1. **Alıntı yanıt (varsayılan):** yanıt, bulunan maddenin kendi cümlelerinden değiştirilmeden seçilir; model metin üretmez.
+2. **Kapsam kontrolü:** en iyi madde sorunun anahtar kelimelerini yeterince içermiyor ve anlamca da yeterince yakın değilse (`retrieval.is_in_scope`), en yakın madde yanıt diye sunulmaz; "bulamadım" mesajı gösterilir ve LLM hiç çağrılmaz.
+3. **Yerel LLM modu (isteğe bağlı):** LLM'e yalnızca bulunan maddeler verilir, genel bilgi kullanması yasaklanır ve her cümlede `[1]` gibi madde atfı istenir. Geçerli bir atıf içermeyen yanıt reddedilir ve alıntı moduna dönülür.
 
 ```
 Soru ─┬─► embedding ──► FAISS (pasajlar) ──┐
@@ -34,8 +43,8 @@ mevzuat-asistani/
 ├── app.py                    # Streamlit arayüzü
 ├── ask.py                    # komut satırından soru sorma ve değerlendirme
 ├── tests/
-│   ├── test_processing.py    # chunking ve anahtar kelime testleri (model gerektirmez)
-│   └── eval_questions.json   # beklenen döküman+maddesiyle 12 gerçek soru
+│   ├── test_processing.py    # chunking, anahtar kelime ve kapsam testleri (model gerektirmez)
+│   └── eval_questions.json   # 12 kapsam içi (beklenen madde ile) + 4 kapsam dışı soru
 └── requirements.txt
 ```
 
@@ -69,7 +78,7 @@ ollama pull qwen2.5:3b
 streamlit run app.py                # kenar çubuğunda "Yerel LLM" modu açılır
 ```
 
-Model `OLLAMA_MODEL`, adres `OLLAMA_URL` ortam değişkeniyle değiştirilebilir. LLM'e yalnızca bulunan 4 madde bağlam olarak verilir ve her bilgiye `[1]` gibi kaynak numarası koyması istenir. Ollama çalışmıyorsa uygulama kendiliğinden alıntı moduna döner.
+Model `OLLAMA_MODEL`, adres `OLLAMA_URL` ortam değişkeniyle değiştirilebilir. LLM'e yalnızca bulunan 4 madde bağlam olarak verilir; kaynak numarası içermeyen ya da olmayan bir kaynağa atıf yapan yanıt kabul edilmez. Ollama çalışmıyorsa uygulama kendiliğinden alıntı moduna döner.
 
 ## 🧠 Neden "MADDE" bazlı parçalama?
 
@@ -100,7 +109,11 @@ Ağırlıkların etkisini görmek için `python ask.py --sweep` değerlendirme s
 
 ## 📊 Değerlendirme
 
-`tests/eval_questions.json`, beklenen döküman ve maddesi elle belirlenmiş 12 gerçek sorudan oluşur. Gerçek embedding modeliyle (`python ask.py --sweep`, 30 Aralık 2026):
+`tests/eval_questions.json`, beklenen döküman ve maddesi elle belirlenmiş 12 gerçek soru ile mevzuatta karşılığı olmayan 4 kapsam dışı sorudan (ör. "Türkiye'nin başkenti neresidir?") oluşur. Kapsam dışı sorularda doğru davranış "bulamadım" demektir; `ask.py --eval` ikisini ayrı ayrı raporlar.
+
+Kapsam eşikleri ortam değişkeniyle denenebilir (PowerShell'de `$env:MEVZUAT_MIN_SEMANTIC="0.4"`, bash'te `MEVZUAT_MIN_SEMANTIC=0.4 python ask.py --eval`): `MEVZUAT_MIN_COVERAGE` (varsayılan 0.5), `MEVZUAT_MIN_SEMANTIC` (0.35), `MEVZUAT_STRONG_SEMANTIC` (0.6).
+
+Arama sonuçları (kapsam kontrolü eklenmeden önce ölçüldü): Gerçek embedding modeliyle (`python ask.py --sweep`, 30 Aralık 2026):
 
 | Semantik / anahtar kelime ağırlığı | Yanıt doğru maddeden | Doğru madde ilk 3'te |
 |---|---|---|

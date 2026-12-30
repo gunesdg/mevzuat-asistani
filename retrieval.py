@@ -4,19 +4,18 @@ retrieval.py
 Arama ve yanıt üretimi mantığı. Streamlit'ten bağımsızdır; hem `app.py`
 (arayüz) hem `ask.py` (komut satırı) bu modülü kullanır.
 
+Temel ilke: asistan YALNIZCA mevzuat metinlerinden yanıt verir.
+    * Yanıt, bulunan maddenin kendi cümlelerinden alıntılanır (varsayılan) ya da
+      yerel LLM'e yalnızca bulunan maddeler verilip her cümlede madde atfı istenir.
+    * Soru mevzuatta karşılık bulmazsa (bkz. is_in_scope) en yakın madde yanıt
+      diye sunulmaz; "mevzuatta bulamadım" denir ve LLM hiç çağrılmaz.
+    * LLM yanıtı geçerli bir kaynak numarası içermiyorsa reddedilir, alıntıya dönülür.
+
 Akış:
-    1. Soru, yerel embedding modeliyle vektörleştirilir.
-    2. FAISS'ten geniş bir aday havuzu çekilir (TOP_K_CANDIDATES).
-    3. Adaylar hibrit skorla yeniden sıralanır:
-           %70 semantik benzerlik + %30 anahtar kelime örtüşmesi
-       Anahtar kelime örtüşmesi döküman/madde başlığında ayrıca ödüllendirilir;
-       böylece "mühendislik fakültesi stajı" sorusunda Mimarlık Fakültesi'nin
-       staj yönergesi öne çıkmaz.
-    4. Yanıt:
-         * varsayılan: en iyi maddelerden soruya en yakın cümleler seçilir
-           (çıkarımsal / extractive yanıt — LLM gerekmez, uydurma riski yok)
-         * isteğe bağlı: bilgisayarda Ollama çalışıyorsa, bulunan maddeler
-           bağlam olarak verilip yerel bir LLM'e kaynaklı yanıt yazdırılır.
+    1. Soru, yerel embedding modeliyle vektörleştirilir; FAISS'te pasaj araması yapılır.
+    2. Kök tabanlı BM25 ile kelimesi geçen maddeler de aday havuzuna eklenir.
+    3. Hibrit skor: %70 semantik + %30 anahtar kelime (BM25 + başlık eşleşmesi).
+    4. Kapsam kontrolü, ardından yanıt: alıntı (varsayılan) ya da Ollama ile yerel LLM.
 """
 
 from __future__ import annotations
@@ -43,7 +42,21 @@ LEXICAL_CANDIDATES = 20 # BM25'ten eklenen madde adayı
 TOP_N_RESULTS = 5       # Kullanıcıya gösterilecek en fazla kaynak
 SEMANTIC_WEIGHT = 0.7
 KEYWORD_WEIGHT = 0.3
-LOW_CONFIDENCE = 0.45   # en iyi hibrit skor bunun altındaysa "emin değilim" denir
+# --- "Yalnızca mevzuattan yanıt" eşikleri ---------------------------------
+# Soru, en iyi madde şu iki koşuldan birini sağlarsa kapsam içi sayılır:
+#   * semantik benzerlik >= STRONG_SEMANTIC, ya da
+#   * sorunun anahtar kelimelerinin (IDF ağırlıklı) en az MIN_COVERAGE kadarı
+#     maddede geçiyor VE semantik benzerlik >= MIN_SEMANTIC.
+# Aksi halde en yakın madde yanıt diye sunulmaz, "bulamadım" denir. Değerleri `python ask.py --eval` çıktısına bakarak ayarlayın.
+MIN_COVERAGE = float(os.environ.get("MEVZUAT_MIN_COVERAGE", "0.5"))
+MIN_SEMANTIC = float(os.environ.get("MEVZUAT_MIN_SEMANTIC", "0.35"))
+STRONG_SEMANTIC = float(os.environ.get("MEVZUAT_STRONG_SEMANTIC", "0.6"))
+
+NOT_FOUND_MESSAGE = (
+    "Bu sorunun yanıtını yüklü mevzuat metinlerinde bulamadım. "
+    "Asistan yalnızca İstanbul Gedik Üniversitesi yönetmelik ve yönergelerindeki "
+    "maddelere dayanarak yanıt verir; genel bilgi ya da tahminle yanıt üretmez."
+)
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
 OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:3b")
@@ -56,6 +69,7 @@ TURKISH_STOPWORDS = {
     "neler", "nelerdir", "nereye", "nerede", "kim", "kimdir", "kimler", "zaman", "ne zaman",
     "olur", "olmalı", "gerekir", "gerekiyor", "yapılır", "edilir", "mümkün", "müdür", "midir",
     "alabilir", "alabilirler", "yapabilir", "girebilir", "verilir", "olabilir", "istiyorum",
+    "neresi", "neresidir", "nedir", "bugün", "yarın", "şimdi",
 }
 
 # Neredeyse her dökümanda geçtiği için ayırt edici olmayan kökler
@@ -125,6 +139,7 @@ def extract_keywords(query: str) -> List[List[str]]:
     köklerden biri geçerse o kelime "eşleşti" sayılır. Böylece eş anlamlı
     genişletme, skoru seyreltmeden eşleşme ihtimalini artırır.
     """
+    query = re.sub(r"['’][a-zA-ZçğıöşüÇĞİÖŞÜ]+", "", query)  # "Türkiye'nin" -> "Türkiye"
     words = [w for w in tokenize(query.lower()) if w not in TURKISH_STOPWORDS and len(w) > 2]
     groups: Dict[str, List[str]] = {}
     for w in words:
@@ -241,6 +256,14 @@ class LexicalIndex:
     def term_idf(self, term: str) -> float:
         return self.idf.get(term, 0.0)
 
+    def weight(self, term: str) -> float:
+        """
+        Kapsama/başlık hesabında terimin ağırlığı. Hiçbir maddede geçmeyen bir
+        kelime (ör. "yemekhane") en yüksek ağırlığı alır: sorunun mevzuatta
+        karşılığı olmadığının güçlü bir işaretidir.
+        """
+        return self.idf.get(term, math.log(1 + (self.n + 0.5) / 0.5))
+
     def scores(self, groups: Sequence[Sequence[str]]) -> np.ndarray:
         """Her chunk için BM25 skoru. Grubun ilk kökü 1.0, eş anlamlıları 0.5 ağırlıklı."""
         out = np.zeros(self.n, dtype="float32")
@@ -255,13 +278,26 @@ class LexicalIndex:
                 out += w * idf * tf * (self.k1 + 1) / (tf + norm)
         return out
 
+    def coverage(self, groups: Sequence[Sequence[str]], idx: int) -> float:
+        """Sorudaki kelime gruplarının bu maddede (başlık + metin) geçme oranı, IDF ağırlıklı."""
+        if not groups:
+            return 0.0
+        total = hit = 0.0
+        terms = self.docs[idx]
+        for g in groups:
+            w = max((self.weight(t) for t in g), default=1.0)
+            total += w
+            if any(t in terms for t in g):
+                hit += w
+        return hit / total if total else 0.0
+
     def title_score(self, groups: Sequence[Sequence[str]], idx: int) -> float:
         """Sorudaki kelime gruplarının döküman/madde başlığında geçme oranı (IDF ağırlıklı)."""
         if not groups:
             return 0.0
         total = hit = 0.0
         for g in groups:
-            w = max((self.term_idf(t) for t in g), default=0.0) or 1.0
+            w = max((self.weight(t) for t in g), default=1.0)
             total += w
             if any(t in self.titles[idx] for t in g):
                 hit += w
@@ -301,7 +337,7 @@ class SearchResult:
     answer: str = ""
     answer_mode: str = "alıntı"
     evidence: List[Dict[str, Any]] = field(default_factory=list)
-    low_confidence: bool = False
+    not_found: bool = False   # True: soru mevzuatta karşılık bulmadı, yanıt verilmedi
 
 
 def search(
@@ -357,6 +393,7 @@ def search(
         chunk["semantic_score"] = semantic.get(ci, 0.0)
         chunk["bm25_score"] = float(bm25[ci]) / max_bm25
         chunk["title_score"] = lex.title_score(keywords, ci)
+        chunk["coverage"] = lex.coverage(keywords, ci)
         chunk["keyword_boost"] = 0.5 * chunk["bm25_score"] + 0.5 * chunk["title_score"]
         chunk["hybrid_score"] = SEMANTIC_WEIGHT * chunk["semantic_score"] + KEYWORD_WEIGHT * chunk["keyword_boost"]
         candidates.append(chunk)
@@ -372,7 +409,23 @@ def search(
         results.append(c)
         if len(results) >= top_n:
             break
-    return SearchResult(query=query, keywords=keywords, results=results)
+    res = SearchResult(query=query, keywords=keywords, results=results)
+    res.not_found = not is_in_scope(res)
+    return res
+
+
+def is_in_scope(res: SearchResult) -> bool:
+    """
+    Sorunun mevzuatta karşılığı var mı? En iyi madde, sorunun anahtar
+    kelimelerini yeterince içermeli ya da anlamca çok yakın olmalı.
+    """
+    if not res.results:
+        return False
+    top = res.results[0]
+    if top["semantic_score"] >= STRONG_SEMANTIC:
+        return True
+    return (bool(res.keywords) and top.get("coverage", 0.0) >= MIN_COVERAGE
+            and top["semantic_score"] >= MIN_SEMANTIC)
 
 
 # ==============================================================================
@@ -404,9 +457,10 @@ def extractive_answer(res: SearchResult, model, max_sentences: int = 3) -> Searc
     seçer. Yanıtın kaynağı her zaman listedeki ilk kaynakla aynıdır; metin
     değiştirilmez.
     """
-    if not res.results:
-        res.answer = "Bu soruyla ilgili bir mevzuat maddesi bulamadım. Sorunuzu farklı kelimelerle deneyebilirsiniz."
-        res.low_confidence = True
+    if res.not_found or not res.results:
+        res.answer = NOT_FOUND_MESSAGE
+        res.answer_mode = "kapsam dışı"
+        res.evidence = []
         return res
 
     best_chunk = res.results[0]
@@ -423,10 +477,8 @@ def extractive_answer(res: SearchResult, model, max_sentences: int = 3) -> Searc
     chosen.sort(key=lambda x: x[1])  # belgedeki sırayla göster
 
     res.evidence = [best_chunk]
-    res.low_confidence = res.results[0]["hybrid_score"] < LOW_CONFIDENCE
     quote = " ".join(s for _, _, s in chosen)
-    lead = "Emin olamadım ama en yakın hüküm şu" if res.low_confidence else "İlgili hüküm"
-    res.answer = f"{lead}:\n\n> {quote}\n\n📌 **Kaynak:** {source_label(best_chunk)}"
+    res.answer = f"İlgili hüküm:\n\n> {quote}\n\n📌 **Kaynak:** {source_label(best_chunk)}"
     res.answer_mode = "alıntı"
     return res
 
@@ -443,9 +495,13 @@ def ollama_available(timeout: float = 1.5) -> bool:
         return False
 
 
-PROMPT_TEMPLATE = """Sen bir üniversite mevzuat asistanısın. Yalnızca aşağıdaki KAYNAKLAR'daki bilgilere dayanarak Türkçe, kısa ve net yanıt ver.
-Kaynaklarda yanıt yoksa "Bu bilgi verilen mevzuat maddelerinde yer almıyor." de; tahmin yürütme.
-Yanıtında kullandığın her bilginin sonunda köşeli parantezle kaynak numarasını belirt, örn. [1].
+LLM_REFUSAL = "Bu bilgi verilen mevzuat maddelerinde yer almıyor."
+
+PROMPT_TEMPLATE = """Sen İstanbul Gedik Üniversitesi mevzuatı için bir asistansın. Kurallar:
+1. YALNIZCA aşağıdaki KAYNAKLAR'da yazanları kullan. Kendi genel bilgini, başka üniversitelerin ya da YÖK'ün kurallarını, tahmin veya yorum EKLEME.
+2. Yazdığın her cümlenin sonuna dayandığı kaynağın numarasını köşeli parantezle koy, örn. [1]. Kaynağı olmayan cümle yazma.
+3. Kaynaklarda sorunun yanıtı yoksa ya da yalnızca kısmen varsa, eksik kısım için tam olarak şunu yaz: "{refusal}"
+4. Türkçe, kısa ve net yaz.
 
 KAYNAKLAR:
 {context}
@@ -466,7 +522,7 @@ def llm_answer(res: SearchResult, model_name: str = OLLAMA_MODEL, timeout: float
     top = res.results[:4]
     payload = {
         "model": model_name,
-        "prompt": PROMPT_TEMPLATE.format(context=build_context(top), question=res.query),
+        "prompt": PROMPT_TEMPLATE.format(context=build_context(top), question=res.query, refusal=LLM_REFUSAL),
         "stream": False,
         "options": {"temperature": 0.1},
     }
@@ -484,18 +540,28 @@ def llm_answer(res: SearchResult, model_name: str = OLLAMA_MODEL, timeout: float
     text = (body.get("response") or "").strip()
     if not text:
         raise ValueError("Ollama boş yanıt döndürdü.")
+    if text.startswith(LLM_REFUSAL[:30]):
+        res.not_found = True
+        res.answer, res.answer_mode, res.evidence = NOT_FOUND_MESSAGE, "kapsam dışı", []
+        return res
+    # Kaynak göstermeyen ya da olmayan kaynağa atıf yapan yanıt kabul edilmez
+    cited = {int(n) for n in re.findall(r"\[(\d+)\]", text)}
+    if not cited or not cited <= set(range(1, len(top) + 1)):
+        raise ValueError("LLM yanıtı geçerli kaynak numarası içermiyor.")
     refs = "\n".join(f"[{i}] {source_label(c)}" for i, c in enumerate(top, start=1))
     res.answer = f"{text}\n\n📌 **Kaynaklar:**\n{refs}"
     res.answer_mode = f"LLM ({model_name})"
-    res.evidence = list(top)
-    res.low_confidence = res.results[0]["hybrid_score"] < LOW_CONFIDENCE
+    res.evidence = [top[i - 1] for i in sorted(cited)]
     return res
 
 
 def answer(query: str, model, index, metadata, passage_owners=None, use_llm: bool = False) -> SearchResult:
-    """Tek çağrıda arama + yanıt. LLM başarısız olursa alıntı yanıta düşer."""
+    """
+    Tek çağrıda arama + yanıt. Soru mevzuat kapsamı dışındaysa LLM hiç
+    çağrılmaz. LLM başarısız olursa ya da kaynak göstermezse alıntı yanıta düşer.
+    """
     res = search(query, model, index, metadata, passage_owners)
-    if use_llm and res.results:
+    if use_llm and res.results and not res.not_found:
         try:
             return llm_answer(res)
         except ValueError:

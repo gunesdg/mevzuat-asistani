@@ -28,47 +28,67 @@ def print_result(res: retrieval.SearchResult) -> None:
     print(f"\n❓ {res.query}")
     print(f"🔑 {', '.join(retrieval.keyword_labels(res.keywords))}")
     print(res.answer)
-    print("\nKaynaklar:")
+    print("\nEn yakın maddeler (soruyu karşılamıyor olabilir):" if res.not_found else "\nKaynaklar:")
     for i, c in enumerate(res.results, start=1):
         print(f"  {i}. [{c['hybrid_score']:.2f}] {retrieval.source_label(c)}  <{c['source_file']}>")
 
 
 def _fmt(c) -> str:
     return (f"{c['source_file']} {c.get('madde_no') or '-'}  hibrit={c['hybrid_score']:.2f} "
-            f"sem={c['semantic_score']:.2f} bm25={c.get('bm25_score', 0):.2f} baslik={c.get('title_score', 0):.2f}")
+            f"sem={c['semantic_score']:.2f} bm25={c.get('bm25_score', 0):.2f} "
+            f"baslik={c.get('title_score', 0):.2f} kapsama={c.get('coverage', 0):.2f}")
 
 
-def run_eval(model, index, metadata, owners, verbose: bool = True) -> tuple[int, int, int]:
-    """Her soru için: yanıtın kaynağı beklenen madde mi, beklenen madde ilk 3'te mi?"""
+def run_eval(model, index, metadata, owners, verbose: bool = True) -> dict:
+    """
+    Kapsam içi sorular: yanıtın kaynağı beklenen madde mi, beklenen madde ilk 3'te mi,
+    soru yanlışlıkla "bulunamadı" diye reddedildi mi?
+    Kapsam dışı sorular: asistan "mevzuatta bulamadım" dedi mi?
+    """
     cases = json.loads(EVAL_FILE.read_text(encoding="utf-8"))
-    top1 = top3 = 0
+    st = {"top1": 0, "top3": 0, "n_in": 0, "false_refusal": 0, "refused_oos": 0, "n_oos": 0}
     for case in cases:
         res = retrieval.answer(case["question"], model, index, metadata, owners)
+        if case.get("out_of_scope"):
+            st["n_oos"] += 1
+            st["refused_oos"] += res.not_found
+            if verbose:
+                print(f"{'✅' if res.not_found else '❌'} [kapsam dışı] {case['question']}  ->  "
+                      f"{'reddedildi' if res.not_found else 'YANIT VERDİ'}")
+                if res.results:
+                    print(f"    en yakın: {_fmt(res.results[0])}")
+            continue
+        st["n_in"] += 1
         expected = {tuple(e) for e in case["expected"]}
         got = [(c["source_file"], c.get("madde_no")) for c in res.results]
-        hit1 = bool(got) and got[0] in expected
+        hit1 = bool(got) and got[0] in expected and not res.not_found
         hit3 = any(g in expected for g in got[:3])
-        top1 += hit1
-        top3 += hit3
+        st["top1"] += hit1
+        st["top3"] += hit3
+        st["false_refusal"] += res.not_found
         if verbose:
             mark = "✅" if hit1 else ("🟡" if hit3 else "❌")
-            print(f"{mark} {case['question']}\n    beklenen: {sorted(expected)}")
+            flag = "  ⚠️ yanlışlıkla reddedildi" if res.not_found else ""
+            print(f"{mark} {case['question']}{flag}\n    beklenen: {sorted(expected)}")
             for i, c in enumerate(res.results[:3], start=1):
                 print(f"    {i}. {_fmt(c)}")
-    n = len(cases)
     if verbose:
-        print(f"\nYanıt kaynağı doğru: {top1}/{n}   ·   ilk 3 içinde: {top3}/{n}")
-    return top1, top3, n
+        print(f"\nKapsam içi ({st['n_in']} soru): yanıt kaynağı doğru {st['top1']}/{st['n_in']} · "
+              f"ilk 3 içinde {st['top3']}/{st['n_in']} · yanlışlıkla reddedilen {st['false_refusal']}")
+        print(f"Kapsam dışı ({st['n_oos']} soru): doğru reddedilen {st['refused_oos']}/{st['n_oos']}")
+        print(f"Eşikler: MIN_COVERAGE={retrieval.MIN_COVERAGE}  MIN_SEMANTIC={retrieval.MIN_SEMANTIC}  STRONG_SEMANTIC={retrieval.STRONG_SEMANTIC}")
+    return st
 
 
 def run_sweep(model, index, metadata, owners) -> None:
     """Semantik ağırlığı değiştirerek değerlendirmeyi tekrarlar (yalnızca bilgi amaçlı)."""
     original = retrieval.SEMANTIC_WEIGHT
-    print("semantik  anahtar  yanıt_doğru  ilk_3")
+    print("semantik  anahtar  yanıt_doğru  ilk_3  yanlış_ret  kapsam_dışı_ret")
     for w in (0.4, 0.5, 0.6, 0.7, 0.8, 1.0):
         retrieval.SEMANTIC_WEIGHT, retrieval.KEYWORD_WEIGHT = w, round(1 - w, 2)
-        t1, t3, n = run_eval(model, index, metadata, owners, verbose=False)
-        print(f"  {w:.1f}      {1 - w:.1f}       {t1}/{n}        {t3}/{n}")
+        st = run_eval(model, index, metadata, owners, verbose=False)
+        print(f"  {w:.1f}      {1 - w:.1f}       {st['top1']}/{st['n_in']}        {st['top3']}/{st['n_in']}"
+              f"     {st['false_refusal']}          {st['refused_oos']}/{st['n_oos']}")
     retrieval.SEMANTIC_WEIGHT, retrieval.KEYWORD_WEIGHT = original, round(1 - original, 2)
 
 
@@ -87,8 +107,8 @@ def main() -> int:
         run_sweep(model, index, metadata, owners)
         return 0
     if args.eval:
-        t1, t3, n = run_eval(model, index, metadata, owners)
-        return 0 if t3 == n else 1
+        st = run_eval(model, index, metadata, owners)
+        return 0 if st["top3"] == st["n_in"] and st["refused_oos"] == st["n_oos"] else 1
     if not args.question:
         parser.error("bir soru yazın ya da --eval kullanın")
     use_llm = args.llm and retrieval.ollama_available()

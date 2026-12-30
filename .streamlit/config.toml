@@ -1,26 +1,27 @@
-# Mevzuat Asistanı arayüz teması. Streamlit'in sağ üst menüsünden
+# Mevzuat Asistanı arayüz teması: basılı yönetmelik kitapçığı gibi sıcak kâğıt
+# tonları ve tek bir mürekkep mavisi vurgu. Streamlit'in sağ üst menüsünden
 # (⋮ > Settings) açık / koyu tema arasında geçiş yapılabilir.
 [theme]
 font = "sans-serif"
 headingFont = "serif"
-baseRadius = "0.6rem"
+baseRadius = "0.5rem"
 showWidgetBorder = true
 
 [theme.light]
 primaryColor = "#24466F"
-backgroundColor = "#FAF9F6"
-secondaryBackgroundColor = "#F0EEE8"
-textColor = "#1C1F23"
-borderColor = "#DCD8CE"
+backgroundColor = "#F7F4EE"
+secondaryBackgroundColor = "#EFE9DF"
+textColor = "#1F1B16"
+borderColor = "#E2DBCE"
 linkColor = "#24466F"
 
 [theme.dark]
-primaryColor = "#8DB0DA"
-backgroundColor = "#121418"
-secondaryBackgroundColor = "#1B1E23"
-textColor = "#E7E5E0"
-borderColor = "#2E323A"
-linkColor = "#8DB0DA"
+primaryColor = "#9BB8DC"
+backgroundColor = "#161513"
+secondaryBackgroundColor = "#1C1A18"
+textColor = "#EFE9DE"
+borderColor = "#2C2925"
+linkColor = "#9BB8DC"
 
 [client]
 toolbarMode = "minimal"

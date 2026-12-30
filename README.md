@@ -7,9 +7,9 @@
 
 Bu ilke kodda üç yerde uygulanır:
 
-1. **Alıntı yanıt (varsayılan):** yanıt, bulunan maddenin kendi cümlelerinden değiştirilmeden seçilir; model metin üretmez.
+1. **Alıntı yanıt (dil modeli yoksa):** yanıt, bulunan maddelerin kendi cümlelerinden değiştirilmeden seçilir; model metin üretmez.
 2. **Kapsam kontrolü:** en iyi madde sorunun anahtar kelimelerini yeterince içermiyor ve anlamca da yeterince yakın değilse (`retrieval.is_in_scope`), en yakın madde yanıt diye sunulmaz; "bulamadım" mesajı gösterilir ve LLM hiç çağrılmaz.
-3. **Yerel LLM modu (isteğe bağlı):** LLM'e yalnızca bulunan maddeler verilir, genel bilgi kullanması yasaklanır ve her cümlede `[1]` gibi madde atfı istenir. Geçerli bir atıf içermeyen yanıt reddedilir ve alıntı moduna dönülür.
+3. **"Anlatarak" yanıt (yerel dil modeli, Ollama):** modele yalnızca bulunan maddeler verilir, genel bilgi kullanması yasaklanır ve her cümlede `[1]` gibi madde atfı istenir. Geçerli bir atıf içermeyen yanıt reddedilir ve alıntıya dönülür. Atıf işaretleri metinden çıkarılıp cevabın altında madde etiketi olarak gösterilir.
 
 ```
 Soru ─┬─► embedding ──► FAISS (pasajlar) ──┐
@@ -65,36 +65,36 @@ Komut satırından:
 
 ```bash
 python ask.py "Meslek yüksekokulunda staj süresi en az kaç iş günü?"
-python ask.py --eval                # 12 soruluk değerlendirme setini çalıştırır
+python ask.py --eval                # değerlendirme setini çalıştırır
+python ask.py --llm "soru"          # yerel dil modeliyle (Ollama) cevap
 python -m unittest discover tests   # hızlı birim testleri
 ```
 
-### İsteğe bağlı: yerel LLM ile yanıt (Ollama)
+### "Anlatarak" cevap için: yerel dil modeli (Ollama, ücretsiz)
 
-Varsayılan mod LLM kullanmaz: bulunan maddeden soruya en yakın cümleleri **olduğu gibi** alıntılar, böylece uydurma yanıt riski yoktur. Daha akıcı yanıt isterseniz:
+Dil modeli olmadan da çalışır: cevap, bulunan maddelerin kendi cümlelerinden **alıntıdır**. Soruyu doğrudan, kısa ve samimi bir dille ("sen" diye) cevaplaması için bilgisayarda küçük bir yerel model çalışmalıdır:
 
-```bash
-# https://ollama.com adresinden Ollama'yı kurun, sonra:
-ollama pull qwen2.5:3b
-streamlit run app.py                # kenar çubuğunda "Yerel LLM" modu açılır
-```
+1. https://ollama.com/download adresinden Ollama'yı kurun (Windows, macOS, Linux).
+2. Modeli indirin (~3,4 GB, bir kez): `ollama pull gemma3:4b`
+3. `streamlit run app.py`: soru kutusundaki seçici kendiliğinden "Anlatarak" olur.
 
-Model `OLLAMA_MODEL`, adres `OLLAMA_URL` ortam değişkeniyle değiştirilebilir. LLM'e yalnızca bulunan 4 madde bağlam olarak verilir; kaynak numarası içermeyen ya da olmayan bir kaynağa atıf yapan yanıt kabul edilmez. Ollama çalışmıyorsa uygulama kendiliğinden alıntı moduna döner.
+Gemma 3 4B, Türkçe dahil 140'tan fazla dili destekleyen ve sıradan bir dizüstünde çalışabilen bir model. Başka bir model için `OLLAMA_MODEL` (örn. `qwen2.5:3b`), başka bir adres için `OLLAMA_URL` ortam değişkeni kullanılır. Modele en fazla 5 madde verilir; kaynak numarası içermeyen ya da olmayan bir kaynağa atıf yapan cevap kabul edilmez. Ollama çalışmıyorsa uygulama kendiliğinden alıntıya döner.
 
 ## 🖥️ Arayüz
 
-Yanıt bir bakışta okunacak biçimde tasarlandı:
+Basılı bir yönetmelik kitapçığı gibi: sıcak kâğıt tonları, tek bir mürekkep mavisi vurgu, cevaplar ve madde metinleri serif yazıyla. Yazı tipleri Streamlit'in kendi paketlediği Source Sans / Source Serif / Source Code; internet gerekmez.
 
-- **Kısa yanıt:** bulunan maddeden en fazla 2 cümle (~320 karakter), değiştirilmeden.
-- **Tek satır kaynak:** madde rozeti (ör. `Madde 2.3 (Staj Süresi)`) ve döküman adı; döküman bir yönergenin ekiyse ek de yazılır (ör. `Mühendislik Fakültesi Staj Yönergesi › Ek 8: Yazılım Mühendisliği Bölümü…`).
-- **İsteyene açılan ayrıntı:** "Maddenin tam metni" ve "Diğer ilgili maddeler" kapalı gelir.
-- **"Bulamadım" durumu:** mevzuatta karşılığı yoksa net bir bilgi kutusu; en yakın maddeler yalnızca kapalı bir bölümde.
+- **Kısa cevap:** soruya doğrudan cevap veren 1-3 cümle. Alıntıda en fazla 2 cümle; "ne zaman" sorusunda zaman bildiren, "kaç" sorusunda sayı içeren cümle öne çıkar, ikinci cümle aynı yönergenin bölüm ekinden gelebilir.
+- **Madde etiketi:** cevabın hemen altında `Madde 2.3 · Staj Süresi` gibi etiketler; tıklayınca maddenin tam metni bir pencerede açılır. Altında yönerge adı (ve bölüm eki).
+- **İsteyene açılan ayrıntı:** "Diğer ilgili maddeler" kapalı gelir.
+- **"Bulamadım" durumu:** mevzuatta karşılığı yoksa kısa bir not; en yakın maddeler yalnızca kapalı bir bölümde.
 - **Teknik ayrıntılar gizli:** skorlar ve anahtar kelimeler kenar çubuğundaki "Geliştirici ayrıntıları" anahtarıyla açılır.
-- **Soru kutusu:** [21st.dev "AI chat input"](https://21st.dev/@jahed/components/ai-chat-input) bileşeninin görünüm ve davranışından uyarlandı. Kapalıyken ekranın altında hap biçiminde tek satır; tıklanınca yumuşak bir geçişle büyüyen kart, altında yanıt biçimi seçici (Maddeden alıntı / Yerel dil modeli) ve yuvarlak gönder düğmesi. Enter gönderir, Shift+Enter yeni satır açar, Esc kapatır; seçici klavyeyle de kullanılır.
+- **Soru kutusu:** [21st.dev "AI chat input"](https://21st.dev/@jahed/components/ai-chat-input) bileşeninin görünüm ve davranışından uyarlandı. Kapalıyken ekranın altında hap biçiminde tek satır; tıklanınca yumuşak bir geçişle büyüyen kart, altında cevap biçimi seçici (Anlatarak / Alıntı) ve yuvarlak gönder düğmesi. Enter gönderir, Shift+Enter yeni satır açar, Esc kapatır; seçici klavyeyle de kullanılır.
   - Orijinal bileşen React + Tailwind ile yazılmış. Projeye Node.js ve derleme adımı eklememek için aynı tasarım `bilesenler/soru_kutusu/` içinde düz HTML, CSS ve JavaScript olarak yeniden kuruldu ve Streamlit'in `st.components.v2` özelliğiyle çalışıyor. Kurulum değişmedi: `pip install -r requirements.txt` yeterli.
   - Orijinaldeki mikrofon, dosya ekleme ve "efor" düğmeleri alınmadı; bu uygulamada karşılıkları yok. Model seçicinin yerini yanıt biçimi seçici aldı.
   - Streamlit'in kendi sohbet kutusuna dönmek için: `MEVZUAT_NATIVE_INPUT=1` (Windows PowerShell: `$env:MEVZUAT_NATIVE_INPUT="1"`). Streamlit 1.51'den eskiyse uygulama buna kendiliğinden döner.
-- **Açık / koyu tema:** renkler `.streamlit/config.toml` içinde iki tema için tanımlı (Streamlit menüsü ⋮ › Settings). Madde metinleri okunurluk için serif yazı tipiyle gösterilir; yazı tipleri sistemden gelir, internet bağlantısı gerekmez.
+- **Açık / koyu tema:** renkler `.streamlit/config.toml` içinde iki tema için tanımlı (Streamlit menüsü ⋮ › Settings).
+- **Güncelledikten sonra hata görürseniz** (`Failed to fetch dynamically imported module`): Streamlit güncellenirken eski sayfa açık kalmıştır. Uygulamayı Ctrl+C ile durdurup yeniden başlatın ve tarayıcıda Ctrl+Shift+R ile yenileyin.
 
 ## 🧠 Neden "MADDE" bazlı parçalama?
 
@@ -127,7 +127,7 @@ Ağırlıkların etkisini görmek için `python ask.py --sweep` değerlendirme s
 
 ## 📊 Değerlendirme
 
-`tests/eval_questions.json`, beklenen döküman ve maddesi elle belirlenmiş 12 gerçek soru ile mevzuatta karşılığı olmayan 4 kapsam dışı sorudan (ör. "Türkiye'nin başkenti neresidir?") oluşur. Kapsam dışı sorularda doğru davranış "bulamadım" demektir; `ask.py --eval` ikisini ayrı ayrı raporlar.
+`tests/eval_questions.json`, beklenen döküman ve maddesi metinden elle doğrulanmış 16 gerçek soru ile mevzuatta karşılığı olmayan 4 kapsam dışı sorudan (ör. "Türkiye'nin başkenti neresidir?") oluşur. Kapsam dışı sorularda doğru davranış "bulamadım" demektir; `ask.py --eval` ikisini ayrı ayrı raporlar.
 
 Kapsam eşikleri ortam değişkeniyle denenebilir (PowerShell'de `$env:MEVZUAT_MIN_SEMANTIC="0.4"`, bash'te `MEVZUAT_MIN_SEMANTIC=0.4 python ask.py --eval`): `MEVZUAT_MIN_COVERAGE` (varsayılan 0.5), `MEVZUAT_MIN_SEMANTIC` (0.35), `MEVZUAT_STRONG_SEMANTIC` (0.6).
 
@@ -139,6 +139,8 @@ Arama sonuçları (kapsam kontrolü eklenmeden önce ölçüldü): Gerçek embed
 | 0.5 / 0.5 | 8/12 | 11/12 |
 | **0.7 / 0.3 (varsayılan)** | **8/12** | **11/12** |
 | 0.8 / 0.2 | 7/12 | 11/12 |
+
+Bu tablo 12 soruluk ilk setle ölçüldü. Set 16 soruya çıktı ve "yanıt kaynağı" artık cevabın dayandığı ilk madde olarak sayılıyor; yeni sonuç için `python ask.py --eval` çalıştırın.
 
 Yalnızca embedding ile arama zayıf kalıyor; BM25 ve başlık eşleşmesi doğru maddeyi ilk 3'e taşıyan asıl katkı. Set küçük olduğu için bu sayılar kesin bir doğruluk oranı değil, değişikliklerin yönünü gösteren bir kontroldür.
 
@@ -154,4 +156,6 @@ Orijinal 108 dosyadan 12'si eklenmedi: 11'i boş çıktı (büyük olasılıkla 
 
 - Kök bulma basit bir önek yaklaşımıdır; Zemberek gibi bir Türkçe morfoloji kütüphanesi eşleşmeyi iyileştirebilir.
 - `DOMAIN_SYNONYMS` (`retrieval.py`) gerçek birim adlarıyla genişletildikçe sıralama kalitesi artar.
-- Alıntı modu, yanıtı tek bir maddeden verir; birden çok maddeyi birleştirmesi gereken sorularda kaynak kartlarına bakmak gerekir.
+- Alıntı, cümleleri değiştirmeden seçer; birden çok maddeyi birleştirip yorumlaması gereken sorularda "Anlatarak" (dil modeli) daha iyi sonuç verir.
+- Bölüm ekine odaklanma (`LexicalIndex.part_focus`), soruda bir bölümün adı geçtiğinde o bölümün ekini öne alır, aynı yönergenin diğer bölüm eklerini geriye iter; ana metindeki genel kurallar (ör. stajın ne zaman yapılacağı) aday olarak kalır.
+- Resmî metne doğrudan bağlantı yok: dosya adlarını üniversitenin yayımladığı PDF'lerle güvenilir biçimde eşleyen bir liste henüz yok. Madde etiketi tam metni uygulama içinde açar.

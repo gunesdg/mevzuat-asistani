@@ -11,6 +11,10 @@ Bu ilke kodda üç yerde uygulanır:
 2. **Kapsam kontrolü:** en iyi madde sorunun anahtar kelimelerini yeterince içermiyor ve anlamca da yeterince yakın değilse (`retrieval.is_in_scope`), en yakın madde yanıt diye sunulmaz; "bulamadım" mesajı gösterilir ve LLM hiç çağrılmaz.
 3. **"Anlatarak" yanıt (yerel dil modeli, Ollama):** modele yalnızca bulunan maddeler verilir, genel bilgi kullanması yasaklanır ve her cümlede `[1]` gibi madde atfı istenir. Geçerli bir atıf içermeyen yanıt reddedilir ve alıntıya dönülür. Atıf işaretleri metinden çıkarılıp cevabın altında madde etiketi olarak gösterilir.
 
+![Mevzuat Asistanı açılış ekranı](docs/ekran/acilis-ekrani.jpg)
+
+![“Yazılım mühendisliği öğrencisi ne zaman staj yapar?” sorusunun cevabı ve dayandığı maddeler](docs/ekran/staj-cevabi.jpg)
+
 ```
 Soru ─┬─► embedding ──► FAISS (pasajlar) ──┐
       └─► kökler ─────► BM25 ───────────────┴─► hibrit sıralama ──► en iyi maddeler ──► yanıt + kaynak
@@ -29,7 +33,7 @@ Soru ─┬─► embedding ──► FAISS (pasajlar) ──┐
 | Anahtar kelime araması | Kök tabanlı `BM25` (saf Python/NumPy) + döküman/madde başlığı eşleşmesi |
 | Sıralama | Hibrit: semantik skor %70 + anahtar kelime skoru %30 |
 | Yanıt | Alıntı (madde metninden soruya en yakın cümleler) veya Ollama ile yerel LLM |
-| Arayüz | `Streamlit` (açık/koyu tema, 21st.dev tarzı soru kutusu, örnek sorular) |
+| Arayüz | React + Tailwind (derlenmiş hâli `web/` içinde) + küçük bir FastAPI sunucusu (`server.py`) |
 
 ## 📂 Klasör yapısı
 
@@ -40,12 +44,13 @@ mevzuat-asistani/
 ├── data_processor.py         # metin -> temizlik -> MADDE bazlı chunk JSON
 ├── vector_storage.py         # chunk JSON -> embedding -> FAISS index
 ├── retrieval.py              # arama, hibrit sıralama, yanıt üretimi (arayüzden bağımsız)
-├── app.py                    # Streamlit arayüzü
-├── bilesenler/soru_kutusu/   # soru kutusu bileşeni (HTML + CSS + JS, derleme gerektirmez)
+├── server.py                 # web arayüzünü ve API'yi sunar: python server.py
+├── web/                      # derlenmiş arayüz (hazır gelir, Node.js gerekmez)
+├── frontend/                 # arayüzün kaynak kodu (React + Tailwind; yalnızca değiştirmek için)
 ├── ask.py                    # komut satırından soru sorma ve değerlendirme
 ├── tests/
 │   ├── test_processing.py    # chunking, anahtar kelime ve kapsam testleri (model gerektirmez)
-│   └── eval_questions.json   # 12 kapsam içi (beklenen madde ile) + 4 kapsam dışı soru
+│   └── eval_questions.json   # 16 kapsam içi (beklenen madde ile) + 4 kapsam dışı soru
 └── requirements.txt
 ```
 
@@ -58,8 +63,10 @@ pip install -r requirements.txt
 
 python data_processor.py            # 1) metinleri MADDE bazlı parçalara böl
 python vector_storage.py            # 2) embedding + FAISS index (ilk seferde model ~470 MB iner)
-streamlit run app.py                # 3) arayüzü aç
+python server.py                    # 3) arayüzü aç: tarayıcıda http://127.0.0.1:8765 açılır
 ```
+
+Node.js gerekmez: arayüz `web/` klasöründe derlenmiş olarak gelir. Kapatmak için terminalde Ctrl+C. Port doluysa sunucu sıradaki boş portu seçer ve terminale yazar; tarayıcıda o adresi açın. Belirli bir port için `python server.py --port 8080`.
 
 Komut satırından:
 
@@ -76,25 +83,29 @@ Dil modeli olmadan da çalışır: cevap, bulunan maddelerin kendi cümlelerinde
 
 1. https://ollama.com/download adresinden Ollama'yı kurun (Windows, macOS, Linux).
 2. Modeli indirin (~3,4 GB, bir kez): `ollama pull gemma3:4b`
-3. `streamlit run app.py`: soru kutusundaki seçici kendiliğinden "Anlatarak" olur.
+3. `python server.py`: soru kutusundaki seçici kendiliğinden "Anlatarak" olur.
 
 Gemma 3 4B, Türkçe dahil 140'tan fazla dili destekleyen ve sıradan bir dizüstünde çalışabilen bir model. Başka bir model için `OLLAMA_MODEL` (örn. `qwen2.5:3b`), başka bir adres için `OLLAMA_URL` ortam değişkeni kullanılır. Modele en fazla 5 madde verilir; kaynak numarası içermeyen ya da olmayan bir kaynağa atıf yapan cevap kabul edilmez. Ollama çalışmıyorsa uygulama kendiliğinden alıntıya döner.
 
 ## 🖥️ Arayüz
 
-Basılı bir yönetmelik kitapçığı gibi: sıcak kâğıt tonları, tek bir mürekkep mavisi vurgu, cevaplar ve madde metinleri serif yazıyla. Yazı tipleri Streamlit'in kendi paketlediği Source Sans / Source Serif / Source Code; internet gerekmez.
+Arayüz React + Tailwind ile yazıldı; `server.py` hem derlenmiş sayfayı hem de arama/cevap API'sini (`/api/sor`, `/api/madde/{id}`, `/api/durum`) aynı adreste sunar.
 
-- **Kısa cevap:** soruya doğrudan cevap veren 1-3 cümle. Alıntıda en fazla 2 cümle; "ne zaman" sorusunda zaman bildiren, "kaç" sorusunda sayı içeren cümle öne çıkar, ikinci cümle aynı yönergenin bölüm ekinden gelebilir.
-- **Madde etiketi:** cevabın hemen altında `Madde 2.3 · Staj Süresi` gibi etiketler; tıklayınca maddenin tam metni bir pencerede açılır. Altında yönerge adı (ve bölüm eki).
-- **İsteyene açılan ayrıntı:** "Diğer ilgili maddeler" kapalı gelir.
+- **Soru kutusu:** [21st.dev "AI chat input"](https://21st.dev/@jahed/components/ai-chat-input) bileşeninin görünüm ve davranışından React + Tailwind + Motion ile yeniden kuruldu (bileşenin kaynak kodu hesap gerektirdiği için kopyalanmadı; örnek sayfasındaki davranış birebir alındı). Kapalıyken hap biçiminde tek satır ve siyah yuvarlak düğme; tıklanınca yay eğrisiyle büyüyen beyaz kart, altta cevap biçimi seçici (Anlatarak / Alıntı) ve gönder düğmesi. Orijinaldeki model seçicinin yerini cevap biçimi aldı; mikrofon, dosya ekleme ve efor düğmeleri bu uygulamada karşılığı olmadığı için yok.
+- **Arka plan:** örnekteki gibi alttan yükselen turuncu, üstte pembe ve gök mavisi bir şafak; sohbet başlayınca turuncu geri çekilir ve cevaplar beyaz kartlarda okunur.
+- **Kısa cevap:** soruya doğrudan cevap veren 1-3 cümle, serif yazıyla. Alıntıda en fazla 2 cümle; "ne zaman" sorusunda zaman bildiren, "kaç" sorusunda sayı içeren cümle öne çıkar.
+- **Madde etiketi:** cevabın altında `Madde 2.3 · Staj Süresi` gibi etiketler; tıklayınca maddenin tam metni bir pencerede açılır. Altında yönerge adı (ve bölüm eki). "Diğer ilgili maddeler" kapalı gelir.
 - **"Bulamadım" durumu:** mevzuatta karşılığı yoksa kısa bir not; en yakın maddeler yalnızca kapalı bir bölümde.
-- **Teknik ayrıntılar gizli:** skorlar ve anahtar kelimeler kenar çubuğundaki "Geliştirici ayrıntıları" anahtarıyla açılır.
-- **Soru kutusu:** [21st.dev "AI chat input"](https://21st.dev/@jahed/components/ai-chat-input) bileşeninin görünüm ve davranışından uyarlandı. Kapalıyken ekranın altında hap biçiminde tek satır; tıklanınca yumuşak bir geçişle büyüyen kart, altında cevap biçimi seçici (Anlatarak / Alıntı) ve yuvarlak gönder düğmesi. Enter gönderir, Shift+Enter yeni satır açar, Esc kapatır; seçici klavyeyle de kullanılır.
-  - Orijinal bileşen React + Tailwind ile yazılmış. Projeye Node.js ve derleme adımı eklememek için aynı tasarım `bilesenler/soru_kutusu/` içinde düz HTML, CSS ve JavaScript olarak yeniden kuruldu ve Streamlit'in `st.components.v2` özelliğiyle çalışıyor. Kurulum değişmedi: `pip install -r requirements.txt` yeterli.
-  - Orijinaldeki mikrofon, dosya ekleme ve "efor" düğmeleri alınmadı; bu uygulamada karşılıkları yok. Model seçicinin yerini yanıt biçimi seçici aldı.
-  - Streamlit'in kendi sohbet kutusuna dönmek için: `MEVZUAT_NATIVE_INPUT=1` (Windows PowerShell: `$env:MEVZUAT_NATIVE_INPUT="1"`). Streamlit 1.51'den eskiyse uygulama buna kendiliğinden döner.
-- **Açık / koyu tema:** renkler `.streamlit/config.toml` içinde iki tema için tanımlı (Streamlit menüsü ⋮ › Settings).
-- **Güncelledikten sonra hata görürseniz** (`Failed to fetch dynamically imported module`): Streamlit güncellenirken eski sayfa açık kalmıştır. Uygulamayı Ctrl+C ile durdurup yeniden başlatın ve tarayıcıda Ctrl+Shift+R ile yenileyin.
+- **Yazı tipleri** (Inter, Source Serif 4) sayfayla birlikte gelir; internet gerekmez.
+
+Arayüzü değiştirmek isterseniz (Node.js 20+ gerekir):
+
+```bash
+cd frontend
+npm install
+npm run dev        # http://localhost:5173 (API için ayrıca: python server.py --no-browser)
+npm run build      # sonucu ../web klasörüne yazar; bu klasör depoya eklenir
+```
 
 ## 🧠 Neden "MADDE" bazlı parçalama?
 

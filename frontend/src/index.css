@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, serif;
+  --color-ink: #171717;
+  --color-ink-2: #525252;
+  --color-ink-3: #737373;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  background: #f1d6e0;
+}
+
+/* Şafak: 21st.dev örneğindeki gibi alttan yükselen turuncu, üstte pembe ve gök mavisi */
+.safak {
+  position: fixed; inset: 0; z-index: -1;
+  background:
+    radial-gradient(120% 75% at 50% 112%, #f55a00 0%, #f7930c 18%, #f3b07c 34%, #eeadc9 52%, rgba(238,173,201,0) 72%),
+    linear-gradient(180deg, #a7c4e4 0%, #c4b6dc 32%, #e6afcf 60%, #eeadc9 100%);
+}
+/* Sohbet başlayınca turuncu biraz geri çekilir, okuma alanı sakinleşir */
+.safak[data-sohbet="1"] {
+  background:
+    radial-gradient(130% 60% at 50% 122%, #f7930c 0%, #f3b07c 22%, #eeadc9 46%, rgba(238,173,201,0) 70%),
+    linear-gradient(180deg, #c3d4ea 0%, #d6c9e4 40%, #ecc1d6 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}

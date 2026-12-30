@@ -1,8 +1,8 @@
 """
 retrieval.py
 ============
-Arama ve yanıt üretimi mantığı. Streamlit'ten bağımsızdır; hem `app.py`
-(arayüz) hem `ask.py` (komut satırı) bu modülü kullanır.
+Arama ve yanıt üretimi mantığı. Arayüzden bağımsızdır; hem `server.py`
+(web arayüzü) hem `ask.py` (komut satırı) bu modülü kullanır.
 
 Temel ilke: asistan YALNIZCA mevzuat metinlerinden yanıt verir.
     * Yanıt, bulunan maddenin kendi cümlelerinden alıntılanır (varsayılan) ya da

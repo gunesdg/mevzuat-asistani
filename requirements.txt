@@ -13,8 +13,9 @@ torch>=2.4
 # --- Vektör veritabanı ---
 faiss-cpu>=1.8
 
-# --- Arayüz ---
-streamlit>=1.51   # açık/koyu tema, width="stretch" ve st.components.v2 (soru kutusu) için
+# --- Arayüz (web/ klasöründeki hazır sayfayı ve API'yi sunar; Node.js gerekmez) ---
+fastapi>=0.110
+uvicorn>=0.29
 
 # --- Yardımcılar ---
 numpy>=1.26

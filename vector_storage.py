@@ -107,7 +107,7 @@ def save_index(index: faiss.Index, index_path: Path = INDEX_PATH) -> None:
 def save_metadata(chunks: List[Dict[str, Any]], metadata_path: Path = METADATA_PATH) -> None:
     """
     FAISS index'teki her vektörün sırası, bu listedeki aynı sıradaki
-    chunk'a karşılık gelir. app.py bu eşleşmeyi kullanarak arama
+    chunk'a karşılık gelir. retrieval.py bu eşleşmeyi kullanarak arama
     sonuçlarındaki metni ve kaynağı geri getirir.
     """
     with open(metadata_path, "w", encoding="utf-8") as f:
@@ -116,7 +116,7 @@ def save_metadata(chunks: List[Dict[str, Any]], metadata_path: Path = METADATA_P
 
 
 # ------------------------------------------------------------------------
-# Dışa Açık Yardımcı Fonksiyon (app.py tarafından da kullanılabilir)
+# Dışa Açık Yardımcı Fonksiyon (server.py ve ask.py kullanır)
 # ------------------------------------------------------------------------
 
 def load_index_and_metadata(
@@ -170,7 +170,7 @@ def main() -> None:
         json.dump(owners, f)
     print(f"✅ Pasaj eşlemesi kaydedildi -> {PASSAGES_PATH}")
 
-    print("\n🎉 Vektör veritabanı hazır! Artık `streamlit run app.py` çalıştırabilirsiniz.")
+    print("\n🎉 Vektör veritabanı hazır! Artık `python server.py` çalıştırabilirsiniz.")
 
 
 if __name__ == "__main__":

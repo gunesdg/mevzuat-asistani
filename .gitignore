@@ -13,3 +13,7 @@ output/*
 
 # Model önbellekleri
 .cache/
+
+# Arayüz kaynak kodunun bağımlılıkları (derlenmiş hâli web/ klasöründe depoda)
+frontend/node_modules/
+frontend/*.tsbuildinfo

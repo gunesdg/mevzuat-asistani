@@ -3,6 +3,9 @@ app.py
 ======
 Mevzuat Asistanı - Streamlit arayüzü
 
+Temel ilke: asistan YALNIZCA mevzuat metinlerinden yanıt verir. Mevzuatta
+karşılığı olmayan sorulara "bulamadım" der; genel bilgiyle yanıt üretmez.
+
 Tamamen yerel çalışan bu uygulama:
     1. Soruyu yerel embedding modeliyle vektörleştirir.
     2. FAISS index'inde geniş bir aday havuzu bulur.
@@ -52,6 +55,10 @@ CUSTOM_CSS = """
     .kaynak-baslik { font-weight: 600; color: #8FA8F8; font-size: 0.95rem; margin-bottom: 4px; }
     .kaynak-meta { font-size: 0.78rem; color: #8A93A6; margin-bottom: 8px; }
     .kaynak-metin { font-size: 0.88rem; color: #D4D7DD; line-height: 1.5; white-space: pre-line; }
+    .ilke-kutu {
+        background-color: #16202F; border: 1px solid #2E3D5C; border-radius: 10px;
+        padding: 10px 14px; margin: 4px 0 14px 0; font-size: 0.9rem; color: #C9D6F2;
+    }
     .skor-etiket {
         display: inline-block; background-color: #23283580; color: #93C47D;
         border-radius: 6px; padding: 1px 8px; font-size: 0.72rem; margin-left: 6px;
@@ -148,7 +155,7 @@ ollama_ok = check_ollama()
 
 with st.sidebar:
     st.markdown("## 📚 Mevzuat Asistanı")
-    st.caption("Yerel • Ücretsiz • Açık kaynak")
+    st.caption("Yalnızca mevzuattan • Yerel • Ücretsiz")
     st.divider()
 
     c1, c2 = st.columns(2)
@@ -187,9 +194,12 @@ with st.sidebar:
 # ==============================================================================
 
 st.title("📚 Mevzuat Asistanı")
-st.caption(
-    f"İstanbul Gedik Üniversitesi'nin {doc_count} yönetmelik ve yönergesi üzerinde, "
-    "kaynak maddesini göstererek yanıt veren yerel RAG asistanı."
+st.markdown(
+    f"""<div class="ilke-kutu">🔒 <b>Yalnızca mevzuattan yanıt verir.</b>
+    Her yanıt İstanbul Gedik Üniversitesi'nin {doc_count} yönetmelik ve yönergesinden birindeki
+    bir maddeye dayanır ve o maddeyi kaynak olarak gösterir. Mevzuatta karşılığı olmayan
+    sorulara tahminle yanıt vermez, "bulamadım" der.</div>""",
+    unsafe_allow_html=True,
 )
 
 for message in st.session_state["messages"]:
@@ -197,7 +207,9 @@ for message in st.session_state["messages"]:
         st.markdown(message["content"])
         if message.get("sources"):
             st.caption(f"Yanıt modu: {message.get('mode', 'alıntı')}")
-            with st.expander(f"📎 {len(message['sources'])} kaynak madde", expanded=False):
+            label = ("🔎 En yakın maddeler (soruyu karşılamıyor)" if message.get("not_found")
+                     else f"📎 {len(message['sources'])} kaynak madde")
+            with st.expander(label, expanded=False):
                 render_sources(message["sources"])
 
 typed = st.chat_input("Örn: Meslek yüksekokulunda staj süresi kaç iş günü?")
@@ -214,12 +226,20 @@ if user_query:
         with st.spinner(spinner):
             res = retrieval.answer(user_query, embedding_model, faiss_index, chunk_metadata, passage_owners, use_llm=use_llm)
 
-        st.markdown(res.answer)
+        if res.not_found:
+            st.info(res.answer, icon="🔒")
+        else:
+            st.markdown(res.answer)
         if res.results:
             st.caption(f"Yanıt modu: {res.answer_mode} · Anahtar kelimeler: {', '.join(retrieval.keyword_labels(res.keywords)[:8]) or '-'}")
-            with st.expander(f"📎 {len(res.results)} kaynak madde", expanded=True):
-                render_sources(res.results)
+            if res.not_found:
+                with st.expander("🔎 En yakın maddeler (soruyu karşılamıyor)", expanded=False):
+                    render_sources(res.results[:3])
+            else:
+                with st.expander(f"📎 {len(res.results)} kaynak madde", expanded=True):
+                    render_sources(res.results)
 
-    st.session_state["messages"].append(
-        {"role": "assistant", "content": res.answer, "sources": res.results, "mode": res.answer_mode}
-    )
+    st.session_state["messages"].append({
+        "role": "assistant", "content": res.answer, "mode": res.answer_mode, "not_found": res.not_found,
+        "sources": res.results[:3] if res.not_found else res.results,
+    })

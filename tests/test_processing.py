@@ -203,12 +203,36 @@ class OnlyFromRegulationsTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 retrieval.llm_answer(res)
             retrieval.urllib.request.urlopen = lambda *a, **k: Fake(b'{"response": "Staj 20 gundur [1]."}')
-            self.assertIn("[1]", retrieval.llm_answer(res).answer)
+            out = retrieval.llm_answer(res)
+            self.assertEqual(out.answer, "Staj 20 gundur.")      # atıf işaretleri metinden çıkar
+            self.assertEqual(out.evidence, [res.results[0]])     # ve kaynak olarak döner
+            retrieval.urllib.request.urlopen = lambda *a, **k: Fake(b'{"response": "Staj 20 gundur [3]."}')
+            with self.assertRaises(ValueError):                  # olmayan kaynağa atıf
+                retrieval.llm_answer(res)
             refusal = ('{"response": "%s"}' % retrieval.LLM_REFUSAL).encode()
             retrieval.urllib.request.urlopen = lambda *a, **k: Fake(refusal)
             self.assertTrue(retrieval.llm_answer(res).not_found)
         finally:
             retrieval.urllib.request.urlopen = original
+
+    def test_strip_citations(self):
+        self.assertEqual(retrieval.strip_citations("Yazın yapılır [1]. İki dönemdir [1, 2]."),
+                         "Yazın yapılır. İki dönemdir.")
+
+    def test_part_focus_picks_named_department(self):
+        chunks = [
+            {"id": "a", "source_file": "s.txt", "document_title": "STAJ YÖNERGESİ", "part": None, "text": "Staj yaz tatilinde yapılır."},
+            {"id": "b", "source_file": "s.txt", "document_title": "STAJ YÖNERGESİ", "part": "Ek 1: Bilgisayar Mühendisliği Bölümü", "text": "Yazılım stajı 20 gün."},
+            {"id": "c", "source_file": "s.txt", "document_title": "STAJ YÖNERGESİ", "part": "Ek 8: Yazılım Mühendisliği Bölümü", "text": "İki dönem staj."},
+        ]
+        lex = retrieval.LexicalIndex(chunks)
+        kw = retrieval.extract_keywords("yazılım mühendisliği öğrencisi ne zaman staj yapar")
+        self.assertEqual(lex.part_focus(kw, "s.txt"), "Ek 8: Yazılım Mühendisliği Bölümü")
+        self.assertIsNone(lex.part_focus(retrieval.extract_keywords("mühendislik stajı kaç gün"), "s.txt"))
+
+    def test_intent_hits_matches_suffixed_forms(self):
+        stems = {retrieval.stem(t) for t in retrieval.tokenize("Bir Dönemde yapılacak yaz stajı")}
+        self.assertEqual(retrieval.intent_hits([retrieval.stem("dönem")], stems), 1)
 
 
 if __name__ == "__main__":

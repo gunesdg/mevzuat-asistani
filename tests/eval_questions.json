@@ -118,9 +118,53 @@
         "206832.txt",
         "Madde 2.3",
         null
+      ],
+      [
+        "206832.txt",
+        "Madde 1.2",
+        "Ek 8: Yazılım Mühendisliği Bölümü Staj Uygulama Esasları"
       ]
     ],
-    "note": "Kullanıcının sorduğu biçimiyle; Mühendislik Fakültesi Staj Yönergesi ana metni 2.3"
+    "note": "Doğru yanıt: stajlar ders ve sınav dönemleri dışında (yaz tatili) yapılır (2.3); Yazılım Müh. için iki dönem, her biri en az 20 iş günü (Ek 8, 1.2)."
+  },
+  {
+    "question": "bilgisayar mühendisliği öğrencisi ne zaman staj yapar",
+    "expected": [
+      [
+        "206832.txt",
+        "Madde 2.3",
+        null
+      ],
+      [
+        "206832.txt",
+        "Madde 1.2",
+        "Ek 1: Bilgisayar Mühendisliği Bölümü Staj Uygulama Esasları"
+      ]
+    ],
+    "note": "Ek 1'de zaman yazmaz; genel kural 2.3 geçerli."
+  },
+  {
+    "question": "Meslek yüksekokulunda staj kaç iş günü?",
+    "expected": [
+      [
+        "159726.txt",
+        "MADDE 6"
+      ],
+      [
+        "180733.txt",
+        "MADDE 6"
+      ]
+    ]
+  },
+  {
+    "question": "Kurum içi yatay geçiş için not ortalaması kaç olmalı?",
+    "expected": [
+      [
+        "205258.txt",
+        "MADDE 4"
+      ]
+    ],
+    "note": "4,00 üzerinden en az 2,29 (Madde 4/1-a)."
   },
   {
     "question": "Türkiye'nin başkenti neresidir?",

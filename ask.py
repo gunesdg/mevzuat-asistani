@@ -70,7 +70,9 @@ def run_eval(model, index, metadata, owners, verbose: bool = True) -> dict:
             return any(c["source_file"] == e[0] and c.get("madde_no") == e[1]
                        and (len(e) < 3 or (c.get("part") or None) == e[2]) for e in expected)
 
-        hit1 = bool(res.results) and matches(res.results[0]) and not res.not_found
+        # Yanıt kaynağı: yanıtın dayandığı ilk madde (alıntıda birden çok madde olabilir)
+        answer_src = res.evidence[0] if res.evidence else (res.results[0] if res.results else None)
+        hit1 = answer_src is not None and matches(answer_src) and not res.not_found
         hit3 = any(matches(c) for c in res.results[:3])
         st["top1"] += hit1
         st["top3"] += hit3

@@ -42,9 +42,12 @@ TOP_K_PASSAGES = 150    # FAISS'ten çekilecek pasaj sayısı
 TOP_K_CANDIDATES = 40   # semantik aramadan gelen madde adayı
 LEXICAL_CANDIDATES = 20 # BM25'ten eklenen madde adayı
 TOP_N_RESULTS = 5       # Kullanıcıya gösterilecek en fazla kaynak
+POOL_SIZE = 12          # Yanıt cümlesi seçilirken bakılan madde sayısı
 SEMANTIC_WEIGHT = 0.7
 UNNUMBERED_PENALTY = 0.9  # madde numarası olmayan parçaların skor çarpanı
-INTENT_WEIGHT = 0.05      # soru türü ipuçlarının ("ne zaman" -> yarıyıl, tatil...) küçük katkısı
+INTENT_WEIGHT = 0.05       # soru türü ipuçlarının ("ne zaman" -> yarıyıl, tatil...) küçük katkısı
+PART_MATCH_BONUS = 0.08   # soruda adı geçen bölümün ekindeki maddelere eklenen skor
+OTHER_PART_FACTOR = 0.85  # aynı yönergenin BAŞKA bölümlerine ait eklerin skor çarpanı
 KEYWORD_WEIGHT = 0.3
 # --- "Yalnızca mevzuattan yanıt" eşikleri ---------------------------------
 # Soru, en iyi madde şu iki koşuldan birini sağlarsa kapsam içi sayılır:
@@ -55,15 +58,16 @@ KEYWORD_WEIGHT = 0.3
 MIN_COVERAGE = float(os.environ.get("MEVZUAT_MIN_COVERAGE", "0.5"))
 MIN_SEMANTIC = float(os.environ.get("MEVZUAT_MIN_SEMANTIC", "0.35"))
 STRONG_SEMANTIC = float(os.environ.get("MEVZUAT_STRONG_SEMANTIC", "0.6"))
+MIN_SEMANTIC_FULL_MATCH = float(os.environ.get("MEVZUAT_MIN_SEMANTIC_FULL_MATCH", "0.25"))
 
 NOT_FOUND_MESSAGE = (
-    "Bu sorunun yanıtını yüklü mevzuat metinlerinde bulamadım. "
-    "Asistan yalnızca İstanbul Gedik Üniversitesi yönetmelik ve yönergelerindeki "
-    "maddelere dayanarak yanıt verir; genel bilgi ya da tahminle yanıt üretmez."
+    "Bunu yönetmelik ve yönergelerde bulamadım. Ben yalnızca İstanbul Gedik "
+    "Üniversitesi mevzuatına bakarak cevap veriyorum, tahmin yürütmüyorum."
 )
 
 OLLAMA_URL = os.environ.get("OLLAMA_URL", "http://localhost:11434")
-OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:3b")
+# Gemma 3 4B: 140+ dili (Türkçe dahil) destekler, ~3,4 GB; sıradan bir dizüstünde çalışır.
+OLLAMA_MODEL = os.environ.get("OLLAMA_MODEL", "gemma3:4b")
 
 TURKISH_STOPWORDS = {
     "ve", "veya", "ile", "bir", "bu", "şu", "o", "de", "da", "mi", "mı", "mu", "mü",
@@ -122,7 +126,8 @@ ABBREVIATIONS = {
 # "yarıyıl tatili", "güz ve bahar" geçen cümle öne çıkar.
 QUESTION_INTENTS = [
     (r"\bne zaman\b|\bhangi (?:dönem|tarih|ay|yarıyıl)|\bzamanı\b",
-     ["dönem", "yarıyıl", "tatil", "tarih", "güz", "bahar", "sonra", "önce", "itibaren", "zaman", "dışında"]),
+     ["dönem", "yarıyıl", "tatil", "tarih", "güz", "bahar", "sonra", "önce", "itibaren", "zaman", "dışında",
+      "sınıf", "tamamladıktan"]),
     (r"\bkaç\b|\bne kadar\b|\bsüre(?:si)?\b|\ben az\b|\ben fazla\b",
      ["gün", "hafta", "ay", "yıl", "süre", "kredi", "fazla", "az"]),
     (r"\bnasıl\b|\bnereye\b|\bbaşvur",
@@ -134,6 +139,19 @@ def expand_abbreviations(query: str) -> str:
     def repl(m: re.Match) -> str:
         return ABBREVIATIONS.get(m.group(0).lower(), m.group(0)) or m.group(0)
     return re.sub(r"[a-zA-ZçğıöşüÇĞİÖŞÜ]+", repl, query)
+
+
+def intent_hits(intents: Sequence[str], stems) -> int:
+    """
+    Soru türü ipuçlarından kaçı metinde geçiyor? Kök bulma kaba olduğu için
+    ("dönem" -> "done", "dönemde" -> "donem") 4+ harfli ipuçları önek olarak eşlenir.
+    """
+    stems = set(stems)
+    hits = 0
+    for i in set(intents):
+        if i in stems or (len(i) >= 4 and any(s.startswith(i) for s in stems)):
+            hits += 1
+    return hits
 
 
 def intent_stems(query: str) -> List[str]:
@@ -321,6 +339,12 @@ class LexicalIndex:
         for i, c in enumerate(chunks):
             if not c.get("part") and c.get("source_file") in part_titles:
                 self.titles[i] |= part_titles[c.get("source_file")]
+        # Ek başlıkları ayrı ayrı: {döküman: {ek adı: kökler}}
+        self.parts: Dict[str, Dict[str, set]] = {}
+        for c in chunks:
+            if c.get("part"):
+                self.parts.setdefault(c.get("source_file"), {}).setdefault(
+                    c["part"], {stem(t) for t in tokenize(c["part"]) if len(t) > 2})
         self.n = len(chunks)
         self.lengths = np.array([sum(d.values()) for d in self.docs], dtype="float32")
         self.avgdl = float(self.lengths.mean()) if self.n else 1.0
@@ -372,6 +396,26 @@ class LexicalIndex:
                 hit += w
         return hit / total if total else 0.0
 
+    def part_focus(self, groups: Sequence[Sequence[str]], source_file: str) -> Optional[str]:
+        """
+        Soru, bir yönergenin eklerinden yalnızca birini adıyla anıyorsa o ekin
+        adı döner. Örn. "yazılım müh öğrencisi ne zaman staj yapar" ->
+        Mühendislik Fakültesi Staj Yönergesi'nin "Ek 8: Yazılım Mühendisliği
+        Bölümü..." eki. Tüm eklerde ortak kelimeler ("mühendislik", "staj")
+        ayırt edici sayılmaz.
+        """
+        parts = self.parts.get(source_file)
+        if not parts or len(parts) < 2 or not groups:
+            return None
+        hits = {name: {i for i, g in enumerate(groups) if any(t in st for t in g)} for name, st in parts.items()}
+        common = set.intersection(*hits.values()) if hits else set()
+        distinct = {name: len(h - common) for name, h in hits.items()}
+        best = max(distinct.values())
+        if best == 0:
+            return None
+        winners = [n for n, v in distinct.items() if v == best]
+        return winners[0] if len(winners) == 1 else None
+
     def title_score(self, groups: Sequence[Sequence[str]], idx: int) -> float:
         """Sorudaki kelime gruplarının döküman/madde başlığında geçme oranı (IDF ağırlıklı)."""
         if not groups:
@@ -420,6 +464,7 @@ class SearchResult:
     evidence: List[Dict[str, Any]] = field(default_factory=list)
     not_found: bool = False   # True: soru mevzuatta karşılık bulmadı, yanıt verilmedi
     intents: List[str] = field(default_factory=list)
+    pool: List[Dict[str, Any]] = field(default_factory=list)  # yanıt cümleleri için daha geniş aday listesi
 
 
 def search(
@@ -458,6 +503,23 @@ def search(
     if keywords and bm25.max() > 0:
         candidate_ids.update(int(i) for i in np.argsort(-bm25)[:LEXICAL_CANDIDATES] if bm25[i] > 0)
 
+    # Soru bir yönergenin belirli bir bölüm ekini anıyorsa (ör. Yazılım
+    # Mühendisliği), o yönergenin ana metnindeki soru türüne uyan genel kurallar
+    # da (ör. "staj ders ve sınav dönemleri dışında yapılır") aday olur.
+    focus: Dict[str, Optional[str]] = {}
+    for ci in list(candidate_ids):
+        src = metadata[ci].get("source_file")
+        if src not in focus:
+            focus[src] = lex.part_focus(keywords, src)
+    general_rules: List[int] = []
+    if intents:
+        focused = {src for src, part in focus.items() if part}
+        for ci, c in enumerate(metadata):
+            if (c.get("source_file") in focused and not c.get("part") and c.get("madde_no")
+                    and intent_hits(intents, lex.docs[ci]) >= 2):
+                general_rules.append(ci)
+                candidate_ids.add(ci)
+
     # BM25 ile gelen ama FAISS ilk k'da olmayan adayların semantik skorunu hesapla
     missing = [ci for ci in candidate_ids if ci not in semantic]
     if missing:
@@ -477,10 +539,19 @@ def search(
         chunk["bm25_score"] = float(bm25[ci]) / max_bm25
         chunk["title_score"] = lex.title_score(keywords, ci)
         chunk["coverage"] = lex.coverage(keywords, ci)
-        chunk["intent_score"] = min(1.0, len(set(intents) & set(lex.docs[ci])) / 3.0) if intents else 0.0
+        chunk["intent_score"] = min(1.0, intent_hits(intents, lex.docs[ci]) / 3.0) if intents else 0.0
         chunk["keyword_boost"] = 0.5 * chunk["bm25_score"] + 0.5 * chunk["title_score"]
         chunk["hybrid_score"] = (SEMANTIC_WEIGHT * chunk["semantic_score"] + KEYWORD_WEIGHT * chunk["keyword_boost"]
                                  + INTENT_WEIGHT * chunk["intent_score"])
+        target = focus.get(chunk.get("source_file"))
+        chunk["part_match"] = bool(target and chunk.get("part") == target)
+        if target and chunk.get("part"):
+            # Soru belirli bir bölümü anıyorsa o bölümün eki öne, diğer
+            # bölümlerin ekleri geriye alınır; ana metin (genel kurallar) olduğu gibi kalır.
+            if chunk["part_match"]:
+                chunk["hybrid_score"] += PART_MATCH_BONUS
+            else:
+                chunk["hybrid_score"] *= OTHER_PART_FACTOR
         if not chunk.get("madde_no"):
             # Madde numarası olmayan parçalar (giriş, form şablonları, ekler)
             # kaynak gösterilecek bir hüküm değildir; numaralı maddeler öne alınır.
@@ -489,16 +560,20 @@ def search(
     candidates.sort(key=lambda x: x["hybrid_score"], reverse=True)
 
     # Aynı maddenin alt parçaları (MADDE_6_1, MADDE_6_2) listeyi doldurmasın
-    seen, results = set(), []
+    seen, deduped = set(), []
     for c in candidates:
-        key = (c["source_file"], c.get("madde_no") or c["id"])
+        key = (c["source_file"], c.get("part"), c.get("madde_no") or c["id"])
         if key in seen:
             continue
         seen.add(key)
-        results.append(c)
-        if len(results) >= top_n:
+        deduped.append(c)
+        if len(deduped) >= POOL_SIZE:
             break
-    res = SearchResult(query=query, keywords=keywords, results=results, intents=intents)
+    pool = list(deduped)
+    for c in candidates:  # genel kurallar havuzun dışında kaldıysa sona ekle
+        if any(c["id"] == metadata[ci]["id"] for ci in general_rules[:3]) and all(c["id"] != x["id"] for x in pool):
+            pool.append(c)
+    res = SearchResult(query=query, keywords=keywords, results=deduped[:top_n], intents=intents, pool=pool)
     res.not_found = not is_in_scope(res)
     return res
 
@@ -512,6 +587,11 @@ def is_in_scope(res: SearchResult) -> bool:
         return False
     top = res.results[0]
     if top["semantic_score"] >= STRONG_SEMANTIC:
+        return True
+    # Sorunun bütün kelimeleri hem maddede hem başlıkta geçiyorsa (ör. "yazılım
+    # müh öğrencisi ne zaman staj yapar" -> Mühendislik Fakültesi Staj
+    # Yönergesi, Yazılım Mühendisliği eki) semantik skor biraz düşük olsa da kabul.
+    if top.get("coverage", 0.0) >= 0.9 and top.get("title_score", 0.0) >= 0.5 and top["semantic_score"] >= MIN_SEMANTIC_FULL_MATCH:
         return True
     return (bool(res.keywords) and top.get("coverage", 0.0) >= MIN_COVERAGE
             and top["semantic_score"] >= MIN_SEMANTIC)
@@ -532,8 +612,11 @@ def split_sentences(text: str) -> List[str]:
     Baştaki "MADDE 6 –" / "2.3." numarası cümleden çıkarılır (kaynak satırında zaten var).
     """
     text = _LEADING_NUMBER.sub("", text)
+    # PDF'ten gelen metinlerde satır sonu cümle ortasında olabilir ("yaz\nöğretiminde").
+    # Noktalama ile bitmeyen satır, yeni bir fıkra/bent/madde işaretiyle başlamıyorsa birleştirilir.
+    text = re.sub(r"(?<![.;:])[ \t]*\n+[ \t]*(?!\(\d+\)|[a-zçğıöşü]\)\s|•|\d{1,2}\.\d)", " ", text)
     pieces = re.split(
-        r"(?<=[.;:])\s+(?=\(\d+\)|[A-ZÇĞİÖŞÜ(]|\d{1,2}\.\d)|\n+|\s*•\s*|\s+(?=\(\d+\)\s)", text)
+        r"(?<=[.;:])\s+(?=\(\d+\)|[A-ZÇĞİÖŞÜ(]|\d{1,2}\.\d|[a-zçğıöşü]\)\s)|\n+|\s*•\s*|\s+(?=\(\d+\)\s)", text)
     out = []
     for p in pieces:
         p = re.sub(r"\s+", " ", p).strip(" -–")
@@ -569,12 +652,31 @@ def full_madde(chunk: Dict[str, Any], metadata: Sequence[Dict[str, Any]]) -> str
     return merged
 
 
+TIMING_STEMS = {stem(w) for w in QUESTION_INTENTS[0][1]}
+# "aşağıdaki şartları sağlamak gerekir:" gibi giriş cümleleri tek başına yanıt değildir
+_LEAD_IN = re.compile(r"aşağıda(?:ki)?\b|şunlardır|belirtilmiştir\s*:?\s*$|:\s*$", re.IGNORECASE)
+_NUMBER_WORDS = re.compile(r"\b(?:bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|altmış|yüz)\b", re.IGNORECASE)
+ANSWER_MAX_CHARS_COMBINED = 420
+
+
+def _sentence_candidates(res: SearchResult, max_chunks: int = POOL_SIZE):
+    """(cümle, madde, sıra) üçlüleri: yanıt adayları en iyi maddelerin cümlelerinden gelir."""
+    out = []
+    for rank, chunk in enumerate(res.pool[:max_chunks] or res.results):
+        for sent in split_sentences(chunk["text"]) or [chunk["text"][:400]]:
+            out.append((sent, chunk, rank))
+    return out
+
+
 def extractive_answer(res: SearchResult, model, max_sentences: int = 2) -> SearchResult:
     """
-    Sıralamada BİRİNCİ gelen maddenin cümlelerinden soruya en yakın olanları
-    seçer: en fazla 2 cümle ve ~ANSWER_MAX_CHARS karakter, böylece yanıt bir
-    bakışta okunur. Maddenin tamamı arayüzde ayrıca gösterilir. Metin
-    değiştirilmez; yanıtın kaynağı her zaman listedeki ilk kaynaktır.
+    Dil modeli yokken yanıt: en iyi maddelerin cümleleri arasından soruyu en
+    doğrudan karşılayan 1-2 cümle seçilir. Metin değiştirilmez.
+
+    Puan = anlam yakınlığı + soru kelimeleri + soru türü + sıralama önceliği.
+    "Ne zaman" sorularında zaman bildirmeyen cümle (ör. "mezun olabilmesi
+    için...") birinci cümle olamaz. İkinci cümle başka bir maddeden gelebilir:
+    örn. yönergenin genel zaman kuralı + bölüm ekindeki staj dönemleri.
     """
     if res.not_found or not res.results:
         res.answer = NOT_FOUND_MESSAGE
@@ -582,33 +684,81 @@ def extractive_answer(res: SearchResult, model, max_sentences: int = 2) -> Searc
         res.evidence = []
         return res
 
-    best_chunk = res.results[0]
-    sentences = split_sentences(best_chunk["text"]) or [best_chunk["text"][:400]]
-    sent_vecs = model.encode(sentences, convert_to_numpy=True, normalize_embeddings=True)
+    cands = _sentence_candidates(res)
+    sent_vecs = model.encode([c[0] for c in cands], convert_to_numpy=True, normalize_embeddings=True)
     q_vec = model.encode([res.query], convert_to_numpy=True, normalize_embeddings=True)[0]
     sims = sent_vecs @ q_vec
 
     intent_set = set(res.intents)
+    timing_q = bool(intent_set & TIMING_STEMS) and bool(re.search(r"\bne zaman\b|\bhangi (?:dönem|tarih|ay|yarıyıl)|\bzamanı\b", res.query.lower()))
+    count_q = bool(re.search(r"\bkaç\b|\bne kadar\b|\ben (?:az|fazla)\b", res.query.lower()))
+    # Maddenin ilk fıkrası çoğunlukla ana kuralı söyler; sonrakiler istisna ve ayrıntı
+    positions: Dict[int, float] = {}
+    by_chunk: Dict[str, List[int]] = {}
+    for i, (_, chunk, _) in enumerate(cands):
+        by_chunk.setdefault(chunk.get("id", str(id(chunk))), []).append(i)
+    for idxs in by_chunk.values():
+        for j, i in enumerate(idxs):
+            positions[i] = 1.0 - j / max(len(idxs), 1)
     scored = []
-    for i, (sent, sim) in enumerate(zip(sentences, sims)):
+    for i, ((sent, chunk, rank), sim) in enumerate(zip(cands, sims)):
         kw = keyword_boost_score(res.keywords, {"text": sent}) * 2  # yalnızca metin kısmı
         sent_stems = {stem(t) for t in tokenize(sent)}
-        intent = (len(intent_set & sent_stems) / 3.0) if intent_set else 0.0
-        if intent_set and re.search(r"\d", sent) and any(t in intent_set for t in ("gun", "haft", "sure")):
-            intent += 0.3  # "kaç gün" sorusunda sayı içeren cümle
-        length_penalty = 0.1 if len(sent) > ANSWER_MAX_CHARS * 1.5 else 0.0
-        scored.append((0.55 * float(sim) + 0.30 * kw + 0.15 * min(intent, 1.0) - length_penalty, i, sent))
-    ranked = sorted(scored, reverse=True)
+        n_hits = intent_hits(intent_set, sent_stems)
+        intent = min(n_hits / 3.0, 1.0) if intent_set else 0.0
+        if count_q and (re.search(r"\d", sent) or _NUMBER_WORDS.search(sent)):
+            intent = min(intent + 0.5, 1.0)  # "kaç gün / en fazla kaç ders" sorusunda sayı içeren cümle
+        prior = 1.0 / (1.0 + rank)  # yanıt öncelikle en iyi maddeden gelir
+        w_sim, w_kw, w_int = (0.30, 0.20, 0.35) if timing_q else (0.40, 0.25, 0.20)
+        score = (w_sim * float(sim) + w_kw * kw + w_int * intent + 0.25 * prior
+                 + 0.04 * positions.get(i, 0.0)
+                 - (0.12 if _LEAD_IN.search(sent) else 0.0)
+                 - (0.15 if not re.search(r"[.;:)!?]\s*$", sent) else 0.0)  # parça sınırında yarım kalmış cümle
+                 + (0.05 if chunk.get("part_match") else 0.0)
+                 - (0.1 if len(sent) > ANSWER_MAX_CHARS * 1.5 else 0.0))
+        scored.append({"score": score, "i": i, "sent": sent, "chunk": chunk,
+                       "timing": intent_hits(TIMING_STEMS, sent_stems)})
+    ranked = sorted(scored, key=lambda x: x["score"], reverse=True)
+    if timing_q:
+        # "Ne zaman" sorusunda birinci cümle zaman bildirmeli; birden çok zaman
+        # ifadesi içeren cümle ("güz ve bahar yarıyılları ... dışında") varsa o öne geçer.
+        best_timing = max((x["timing"] for x in ranked), default=0)
+        primary_pool = [x for x in ranked if x["timing"] >= max(1, best_timing - 1)]
+    else:
+        primary_pool = ranked
+    primary = (primary_pool or ranked)[0]
 
-    chosen = [ranked[0]]
-    for cand in ranked[1:max_sentences]:
-        if len(chosen[0][2]) + len(cand[2]) <= ANSWER_MAX_CHARS and cand[0] >= ranked[0][0] * 0.85:
-            chosen.append(cand)
-    chosen.sort(key=lambda x: x[1])  # belgedeki sırayla göster
+    chosen = [primary]
+    if _LEAD_IN.search(primary["sent"]):
+        # "aşağıdaki şartları sağlamak gerekir" -> ilk şart da yanıta eklenir
+        nxt = next((x for x in scored if x["i"] == primary["i"] + 1 and x["chunk"] is primary["chunk"]), None)
+        if nxt and len(primary["sent"]) + len(nxt["sent"]) <= ANSWER_MAX_CHARS_COMBINED:
+            chosen.append(nxt)
+    for cand in ranked:
+        if len(chosen) >= max_sentences:
+            break
+        if any(cand is c or cand["sent"] == c["sent"] for c in chosen):
+            continue
+        same_chunk = cand["chunk"]["id"] == primary["chunk"]["id"]
+        limit = ANSWER_MAX_CHARS if same_chunk else ANSWER_MAX_CHARS_COMBINED
+        if len(primary["sent"]) + len(cand["sent"]) > limit or cand["score"] < primary["score"] * 0.85:
+            continue
+        # Başka bir maddeden gelen ikinci cümle aynı yönergeden olmalı ve
+        # soruya yeni bir şey katmalı (bölüm eki ya da soru kelimesi).
+        if not same_chunk and (cand["chunk"]["source_file"] != primary["chunk"]["source_file"]
+                               or not (cand["chunk"].get("part_match") or cand["score"] >= primary["score"] * 0.95)):
+            continue
+        chosen.append(cand)
 
-    res.evidence = [best_chunk]
+    # Aynı maddeden gelen cümleler belgedeki sırayla; genel kural önce, bölüm eki sonra
+    chosen.sort(key=lambda x: (bool(x["chunk"].get("part")), cands[x["i"]][2], x["i"]))
+    evidence: List[Dict[str, Any]] = []
+    for x in [primary] + [c for c in chosen if c is not primary]:
+        if all(e["id"] != x["chunk"]["id"] for e in evidence):
+            evidence.append(x["chunk"])
+    res.evidence = evidence
     # Fıkra numaraları "(1)" yanıtta gereksiz; kaynak satırı maddeyi zaten gösteriyor
-    res.answer = " ".join(re.sub(r"^\(\d+\)\s*", "", sent) for _, _, sent in chosen)
+    res.answer = " ".join(re.sub(r"^(?:\(\d+\)|[a-zçğıöşü]\))\s*", "", x["sent"]) for x in chosen)
     res.answer_mode = "alıntı"
     return res
 
@@ -625,36 +775,66 @@ def ollama_available(timeout: float = 1.5) -> bool:
         return False
 
 
-LLM_REFUSAL = "Bu bilgi verilen mevzuat maddelerinde yer almıyor."
+LLM_REFUSAL = "Bunu verilen mevzuat maddelerinde bulamadım."
 
-PROMPT_TEMPLATE = """Sen İstanbul Gedik Üniversitesi mevzuatı için bir asistansın. Kurallar:
-1. YALNIZCA aşağıdaki KAYNAKLAR'da yazanları kullan. Kendi genel bilgini, başka üniversitelerin ya da YÖK'ün kurallarını, tahmin veya yorum EKLEME.
-2. Yazdığın her cümlenin sonuna dayandığı kaynağın numarasını köşeli parantezle koy, örn. [1]. Kaynağı olmayan cümle yazma.
-3. Kaynaklarda sorunun yanıtı yoksa ya da yalnızca kısmen varsa, eksik kısım için tam olarak şunu yaz: "{refusal}"
-4. Türkçe, kısa ve net yaz.
+PROMPT_TEMPLATE = """Sen İstanbul Gedik Üniversitesi öğrencilerine yönetmelik ve yönergeler konusunda yardım eden, samimi ve sıcak bir asistansın. Öğrenciyle "sen" diye, bir arkadaşına anlatır gibi konuş.
+
+Kurallar:
+1. YALNIZCA aşağıdaki KAYNAKLAR'da yazanları kullan. Genel bilgini, başka üniversitelerin ya da YÖK'ün kurallarını, tahmin veya yorum ekleme.
+2. İlk cümlede sorunun cevabını doğrudan ver (ne zaman, kaç gün, kimler, evet/hayır...). Gerekirse en fazla iki kısa cümleyle önemli bir koşulu ekle. Toplam en fazla 3 cümle.
+3. Soruda bir bölüm ya da fakülte geçiyorsa önce o bölüme özel kuralı söyle; yönergenin genel kuralı da geçerliyse onu da ekle.
+4. Her cümlenin sonuna dayandığı kaynağın numarasını köşeli parantezle koy, örn. [1]. Kaynağı olmayan cümle yazma.
+5. Madde numarası, yönerge adı, "kaynağa göre" gibi ifadeler yazma; kaynakları arayüz ayrıca gösteriyor. Selamlaşma ve kapanış cümlesi yazma.
+6. Kaynaklarda sorunun cevabı yoksa yalnızca şunu yaz: "{refusal}"
 
 KAYNAKLAR:
 {context}
 
 SORU: {question}
-YANIT:"""
+CEVAP:"""
 
 
-def build_context(results: Sequence[Dict[str, Any]], max_chars: int = 1500) -> str:
+def build_context(results: Sequence[Dict[str, Any]], metadata: Optional[Sequence[Dict[str, Any]]] = None,
+                  max_chars: int = 1500) -> str:
     blocks = []
     for i, c in enumerate(results, start=1):
-        blocks.append(f"[{i}] {source_label(c)}\n{c['text'][:max_chars]}")
+        text = full_madde(c, metadata) if metadata is not None else c["text"]
+        blocks.append(f"[{i}] {source_label(c)}\n{text[:max_chars]}")
     return "\n\n".join(blocks)
 
 
-def llm_answer(res: SearchResult, model_name: str = OLLAMA_MODEL, timeout: float = 120.0) -> SearchResult:
-    """Ollama ile kaynaklı yanıt üretir. Hata olursa ValueError fırlatır."""
-    top = res.results[:4]
+def llm_context_chunks(res: SearchResult, k: int = 5) -> List[Dict[str, Any]]:
+    """
+    Dil modeline verilecek maddeler: sıralamadaki ilk maddeler + (soruda bir
+    bölüm geçiyorsa) yönergenin zaman/süre bildiren genel kuralları kaçmasın
+    diye alıntı yanıtın seçtiği maddeler.
+    """
+    chosen: List[Dict[str, Any]] = []
+    for c in list(res.evidence) + list(res.pool or res.results):
+        if all(c.get("id", id(c)) != x.get("id", id(x)) for x in chosen):
+            chosen.append(c)
+        if len(chosen) >= k:
+            break
+    return chosen
+
+
+_CITE = re.compile(r"\s*\[(\d+(?:\s*,\s*\d+)*)\]")
+
+
+def strip_citations(text: str) -> str:
+    """'... yapılır [1]. Ayrıca ... [2, 3].' -> '... yapılır. Ayrıca ....'"""
+    return re.sub(r"\s+([.,;:!?])", r"\1", _CITE.sub("", text)).strip()
+
+
+def llm_answer(res: SearchResult, metadata: Optional[Sequence[Dict[str, Any]]] = None,
+               model_name: str = OLLAMA_MODEL, timeout: float = 120.0) -> SearchResult:
+    """Ollama ile kaynaklı, kısa ve samimi yanıt üretir. Hata olursa ValueError fırlatır."""
+    top = llm_context_chunks(res)
     payload = {
         "model": model_name,
-        "prompt": PROMPT_TEMPLATE.format(context=build_context(top), question=res.query, refusal=LLM_REFUSAL),
+        "prompt": PROMPT_TEMPLATE.format(context=build_context(top, metadata), question=res.query, refusal=LLM_REFUSAL),
         "stream": False,
-        "options": {"temperature": 0.1},
+        "options": {"temperature": 0.2},
     }
     req = urllib.request.Request(
         f"{OLLAMA_URL}/api/generate",
@@ -670,17 +850,21 @@ def llm_answer(res: SearchResult, model_name: str = OLLAMA_MODEL, timeout: float
     text = (body.get("response") or "").strip()
     if not text:
         raise ValueError("Ollama boş yanıt döndürdü.")
-    if text.startswith(LLM_REFUSAL[:30]):
+    if text.startswith(LLM_REFUSAL[:25]):
         res.not_found = True
         res.answer, res.answer_mode, res.evidence = NOT_FOUND_MESSAGE, "kapsam dışı", []
         return res
     # Kaynak göstermeyen ya da olmayan kaynağa atıf yapan yanıt kabul edilmez
-    cited = {int(n) for n in re.findall(r"\[(\d+)\]", text)}
-    if not cited or not cited <= set(range(1, len(top) + 1)):
+    cited: List[int] = []
+    for group in _CITE.findall(text):
+        for n in re.findall(r"\d+", group):
+            if int(n) not in cited:
+                cited.append(int(n))
+    if not cited or not set(cited) <= set(range(1, len(top) + 1)):
         raise ValueError("LLM yanıtı geçerli kaynak numarası içermiyor.")
-    res.answer = text
+    res.answer = strip_citations(text)
     res.answer_mode = f"LLM ({model_name})"
-    res.evidence = [top[i - 1] for i in sorted(cited)]
+    res.evidence = [top[i - 1] for i in cited]
     return res
 
 
@@ -690,9 +874,12 @@ def answer(query: str, model, index, metadata, passage_owners=None, use_llm: boo
     çağrılmaz. LLM başarısız olursa ya da kaynak göstermezse alıntı yanıta düşer.
     """
     res = search(query, model, index, metadata, passage_owners)
+    res = extractive_answer(res, model)  # yedek yanıt + dil modeline verilecek maddeler
     if use_llm and res.results and not res.not_found:
+        fallback = (res.answer, res.answer_mode, list(res.evidence))
         try:
-            return llm_answer(res)
+            return llm_answer(res, metadata)
         except ValueError:
-            pass
-    return extractive_answer(res, model)
+            res.answer, res.answer_mode, res.evidence = fallback
+            res.not_found = False
+    return res

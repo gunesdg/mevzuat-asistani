@@ -62,7 +62,7 @@ st.markdown(
 EXAMPLE_QUESTIONS = [
     "Meslek yüksekokulunda staj kaç iş günü?",
     "Bütünleme sınavından alınan not nasıl değerlendirilir?",
-    "Yatay geçiş için not ortalaması kaç olmalı?",
+    "Kurum içi yatay geçiş için not ortalaması kaç olmalı?",
     "Çift ana dal programına kimler başvurabilir?",
     "Yaz öğretiminde en fazla kaç ders alınabilir?",
 ]

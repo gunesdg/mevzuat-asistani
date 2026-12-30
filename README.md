@@ -11,6 +11,10 @@ Bu ilke kodda üç yerde uygulanır:
 2. **Kapsam kontrolü:** en iyi madde sorunun anahtar kelimelerini yeterince içermiyor ve anlamca da yeterince yakın değilse (`retrieval.is_in_scope`), en yakın madde yanıt diye sunulmaz; "bulamadım" mesajı gösterilir ve LLM hiç çağrılmaz.
 3. **"Anlatarak" yanıt (yerel dil modeli, Ollama):** modele yalnızca bulunan maddeler verilir, genel bilgi kullanması yasaklanır ve her cümlede `[1]` gibi madde atfı istenir. Geçerli bir atıf içermeyen yanıt reddedilir ve alıntıya dönülür. Atıf işaretleri metinden çıkarılıp cevabın altında madde etiketi olarak gösterilir.
 
+![Mevzuat Asistanı açılış ekranı](docs/ekran/acilis-ekrani.jpg)
+
+![“Yazılım mühendisliği öğrencisi ne zaman staj yapar?” sorusunun cevabı ve dayandığı maddeler](docs/ekran/staj-cevabi.jpg)
+
 ```
 Soru ─┬─► embedding ──► FAISS (pasajlar) ──┐
       └─► kökler ─────► BM25 ───────────────┴─► hibrit sıralama ──► en iyi maddeler ──► yanıt + kaynak

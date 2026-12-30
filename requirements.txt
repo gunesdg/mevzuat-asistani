@@ -14,7 +14,7 @@ torch>=2.4
 faiss-cpu>=1.8
 
 # --- Arayüz ---
-streamlit>=1.39
+streamlit>=1.50   # açık/koyu tema ayarları ve width="stretch" için
 
 # --- Yardımcılar ---
 numpy>=1.26

@@ -32,6 +32,8 @@ from typing import Any, Dict, List, Optional, Sequence
 
 import numpy as np
 
+from data_processor import tr_title
+
 # ==============================================================================
 # Ayarlar
 # ==============================================================================
@@ -41,6 +43,8 @@ TOP_K_CANDIDATES = 40   # semantik aramadan gelen madde adayı
 LEXICAL_CANDIDATES = 20 # BM25'ten eklenen madde adayı
 TOP_N_RESULTS = 5       # Kullanıcıya gösterilecek en fazla kaynak
 SEMANTIC_WEIGHT = 0.7
+UNNUMBERED_PENALTY = 0.9  # madde numarası olmayan parçaların skor çarpanı
+INTENT_WEIGHT = 0.05      # soru türü ipuçlarının ("ne zaman" -> yarıyıl, tatil...) küçük katkısı
 KEYWORD_WEIGHT = 0.3
 # --- "Yalnızca mevzuattan yanıt" eşikleri ---------------------------------
 # Soru, en iyi madde şu iki koşuldan birini sağlarsa kapsam içi sayılır:
@@ -70,6 +74,7 @@ TURKISH_STOPWORDS = {
     "olur", "olmalı", "gerekir", "gerekiyor", "yapılır", "edilir", "mümkün", "müdür", "midir",
     "alabilir", "alabilirler", "yapabilir", "girebilir", "verilir", "olabilir", "istiyorum",
     "neresi", "neresidir", "nedir", "bugün", "yarın", "şimdi",
+    "yapar", "yaparlar", "yapılır", "yapmak", "yapması", "yapmalı", "olur", "eder", "sürer",
 }
 
 # Neredeyse her dökümanda geçtiği için ayırt edici olmayan kökler
@@ -78,8 +83,6 @@ STOP_STEMS = {"univer", "gedik", "istanb", "ogrenc", "madde", "yonerg", "yoneti"
 # Kullanıcının günlük ifadelerini, dökümanlarda geçen terimlerle eşleştiren
 # genişletme sözlüğü. Anahtarlar normalize edilmiş köklerdir.
 DOMAIN_SYNONYMS: Dict[str, List[str]] = {
-    "yazılım": ["yazılım", "bilgisayar", "mühendislik"],
-    "bilgisayar": ["bilgisayar", "mühendislik"],
     "mühendis": ["mühendislik"],
     "mimar": ["mimarlık", "tasarım"],
     "staj": ["staj", "işletmede"],
@@ -104,6 +107,42 @@ DOMAIN_SYNONYMS: Dict[str, List[str]] = {
     "hazırlık": ["yabancı dil", "hazırlık"],
     "ingilizce": ["yabancı", "hazırlık"],
 }
+
+
+# Sık kullanılan kısaltmalar: soru içinde açılımlarıyla değiştirilir
+ABBREVIATIONS = {
+    "müh": "mühendislik", "muh": "mühendislik", "myo": "meslek yüksekokulu",
+    "fak": "fakülte", "böl": "bölüm", "ydyo": "yabancı diller yüksekokulu",
+    "gno": "genel not ortalaması", "ytü": "", "çap": "çift ana dal",
+}
+
+# Soru türü -> yanıt cümlesinde aranacak ipuçları. Bu kökler soru kelimesi
+# gibi davranmaz (kapsama hesabına girmez); yalnızca sıralamaya ve yanıt
+# cümlesinin seçimine küçük bir katkı verir. Örn. "ne zaman" sorusunda
+# "yarıyıl tatili", "güz ve bahar" geçen cümle öne çıkar.
+QUESTION_INTENTS = [
+    (r"\bne zaman\b|\bhangi (?:dönem|tarih|ay|yarıyıl)|\bzamanı\b",
+     ["dönem", "yarıyıl", "tatil", "tarih", "güz", "bahar", "sonra", "önce", "itibaren", "zaman", "dışında"]),
+    (r"\bkaç\b|\bne kadar\b|\bsüre(?:si)?\b|\ben az\b|\ben fazla\b",
+     ["gün", "hafta", "ay", "yıl", "süre", "kredi", "fazla", "az"]),
+    (r"\bnasıl\b|\bnereye\b|\bbaşvur",
+     ["başvur", "dilekçe", "form", "teslim", "onay"]),
+]
+
+
+def expand_abbreviations(query: str) -> str:
+    def repl(m: re.Match) -> str:
+        return ABBREVIATIONS.get(m.group(0).lower(), m.group(0)) or m.group(0)
+    return re.sub(r"[a-zA-ZçğıöşüÇĞİÖŞÜ]+", repl, query)
+
+
+def intent_stems(query: str) -> List[str]:
+    q = query.lower()
+    out: List[str] = []
+    for pattern, words in QUESTION_INTENTS:
+        if re.search(pattern, q):
+            out.extend(stem(w) for w in words)
+    return out
 
 
 # ==============================================================================
@@ -139,7 +178,7 @@ def extract_keywords(query: str) -> List[List[str]]:
     köklerden biri geçerse o kelime "eşleşti" sayılır. Böylece eş anlamlı
     genişletme, skoru seyreltmeden eşleşme ihtimalini artırır.
     """
-    query = re.sub(r"['’][a-zA-ZçğıöşüÇĞİÖŞÜ]+", "", query)  # "Türkiye'nin" -> "Türkiye"
+    query = expand_abbreviations(re.sub(r"['’][a-zA-ZçğıöşüÇĞİÖŞÜ]+", "", query))  # "Türkiye'nin" -> "Türkiye"
     words = [w for w in tokenize(query.lower()) if w not in TURKISH_STOPWORDS and len(w) > 2]
     groups: Dict[str, List[str]] = {}
     for w in words:
@@ -196,6 +235,28 @@ def short_title(chunk: Dict[str, Any]) -> str:
     return tr_lower(title) if title.isupper() else title
 
 
+def display_title(chunk: Dict[str, Any]) -> str:
+    """Okunur döküman adı: 'Mühendislik Fakültesi Staj Yönergesi'"""
+    title = _TITLE_NOISE.sub("", chunk.get("document_title") or "").strip() or chunk.get("source_file", "")
+    return tr_title(title) if title.isupper() else title
+
+
+def display_madde_title(chunk: Dict[str, Any]) -> str:
+    mt = (chunk.get("madde_title") or "").strip()
+    return tr_title(mt) if mt.isupper() else mt
+
+
+def citation(chunk: Dict[str, Any]) -> Dict[str, str]:
+    """Arayüz ve LLM bağlamı için kaynak bilgisinin parçaları."""
+    return {
+        "document": display_title(chunk),
+        "part": chunk.get("part") or "",
+        "madde": chunk.get("madde_no") or "Genel hükümler",
+        "madde_title": display_madde_title(chunk),
+        "section": chunk.get("section") or "",
+    }
+
+
 def build_passages(chunks: Sequence[Dict[str, Any]], max_chars: int = PASSAGE_CHARS):
     """
     Her chunk'ı embedding'e uygun pasajlara böler.
@@ -204,7 +265,7 @@ def build_passages(chunks: Sequence[Dict[str, Any]], max_chars: int = PASSAGE_CH
     texts: List[str] = []
     owners: List[int] = []
     for i, c in enumerate(chunks):
-        head = ". ".join(p for p in (short_title(c), c.get("madde_title") or "") if p)
+        head = ". ".join(p for p in (short_title(c), c.get("part") or "", c.get("madde_title") or "") if p)
         sentences = split_sentences(c["text"]) or [c["text"]]
         current = ""
         for sent in sentences:
@@ -243,11 +304,23 @@ class LexicalIndex:
         self.titles: List[set] = []
         df: Counter = Counter()
         for c in chunks:
-            body = f"{c.get('document_title', '')} {c.get('madde_title') or ''} {c.get('text', '')}"
+            body = f"{c.get('document_title', '')} {c.get('part') or ''} {c.get('madde_title') or ''} {c.get('text', '')}"
             tf = Counter(stem(t) for t in tokenize(body) if len(t) > 2)
             self.docs.append(tf)
-            self.titles.append({stem(t) for t in tokenize(f"{c.get('document_title', '')} {c.get('madde_title') or ''}") if len(t) > 2})
+            self.titles.append({stem(t) for t in tokenize(f"{c.get('document_title', '')} {c.get('part') or ''} {c.get('madde_title') or ''}") if len(t) > 2})
             df.update(tf.keys())
+        # Bir yönergenin ana metni, eklerinde düzenlenen tüm bölümler için geçerlidir
+        # (ör. Mühendislik Fakültesi Staj Yönergesi'nin 2.3 maddesi Yazılım
+        # Mühendisliği için de geçerli). Bu yüzden ana metindeki maddeler, aynı
+        # dökümanın ek başlıklarındaki kelimelerle de eşleşmiş sayılır.
+        part_titles: Dict[str, set] = {}
+        for c in chunks:
+            if c.get("part"):
+                part_titles.setdefault(c.get("source_file"), set()).update(
+                    stem(t) for t in tokenize(c["part"]) if len(t) > 2)
+        for i, c in enumerate(chunks):
+            if not c.get("part") and c.get("source_file") in part_titles:
+                self.titles[i] |= part_titles[c.get("source_file")]
         self.n = len(chunks)
         self.lengths = np.array([sum(d.values()) for d in self.docs], dtype="float32")
         self.avgdl = float(self.lengths.mean()) if self.n else 1.0
@@ -264,10 +337,18 @@ class LexicalIndex:
         """
         return self.idf.get(term, math.log(1 + (self.n + 0.5) / 0.5))
 
-    def scores(self, groups: Sequence[Sequence[str]]) -> np.ndarray:
-        """Her chunk için BM25 skoru. Grubun ilk kökü 1.0, eş anlamlıları 0.5 ağırlıklı."""
+    def scores(self, groups: Sequence[Sequence[str]], extra_terms: Sequence[str] = (), extra_weight: float = 0.25) -> np.ndarray:
+        """
+        Her chunk için BM25 skoru. Grubun ilk kökü 1.0, eş anlamlıları 0.5
+        ağırlıklı. extra_terms (soru türü ipuçları) küçük bir ağırlıkla eklenir.
+        """
         out = np.zeros(self.n, dtype="float32")
         norm = self.k1 * (1 - self.b + self.b * self.lengths / self.avgdl)
+        for term in set(extra_terms):
+            idf = self.term_idf(term)
+            if idf:
+                tf = np.array([d.get(term, 0) for d in self.docs], dtype="float32")
+                out += extra_weight * idf * tf * (self.k1 + 1) / (tf + norm)
         for group in groups:
             for j, term in enumerate(group):
                 idf = self.term_idf(term)
@@ -283,7 +364,7 @@ class LexicalIndex:
         if not groups:
             return 0.0
         total = hit = 0.0
-        terms = self.docs[idx]
+        terms = set(self.docs[idx]) | self.titles[idx]
         for g in groups:
             w = max((self.weight(t) for t in g), default=1.0)
             total += w
@@ -338,6 +419,7 @@ class SearchResult:
     answer_mode: str = "alıntı"
     evidence: List[Dict[str, Any]] = field(default_factory=list)
     not_found: bool = False   # True: soru mevzuatta karşılık bulmadı, yanıt verilmedi
+    intents: List[str] = field(default_factory=list)
 
 
 def search(
@@ -369,7 +451,8 @@ def search(
 
     keywords = extract_keywords(query)
     lex = get_lexical_index(metadata)
-    bm25 = lex.scores(keywords) if keywords else np.zeros(len(metadata), dtype="float32")
+    intents = intent_stems(query)
+    bm25 = lex.scores(keywords, intents) if keywords else np.zeros(len(metadata), dtype="float32")
 
     candidate_ids = set(sorted(semantic, key=semantic.get, reverse=True)[:TOP_K_CANDIDATES])
     if keywords and bm25.max() > 0:
@@ -394,8 +477,14 @@ def search(
         chunk["bm25_score"] = float(bm25[ci]) / max_bm25
         chunk["title_score"] = lex.title_score(keywords, ci)
         chunk["coverage"] = lex.coverage(keywords, ci)
+        chunk["intent_score"] = min(1.0, len(set(intents) & set(lex.docs[ci])) / 3.0) if intents else 0.0
         chunk["keyword_boost"] = 0.5 * chunk["bm25_score"] + 0.5 * chunk["title_score"]
-        chunk["hybrid_score"] = SEMANTIC_WEIGHT * chunk["semantic_score"] + KEYWORD_WEIGHT * chunk["keyword_boost"]
+        chunk["hybrid_score"] = (SEMANTIC_WEIGHT * chunk["semantic_score"] + KEYWORD_WEIGHT * chunk["keyword_boost"]
+                                 + INTENT_WEIGHT * chunk["intent_score"])
+        if not chunk.get("madde_no"):
+            # Madde numarası olmayan parçalar (giriş, form şablonları, ekler)
+            # kaynak gösterilecek bir hüküm değildir; numaralı maddeler öne alınır.
+            chunk["hybrid_score"] *= UNNUMBERED_PENALTY
         candidates.append(chunk)
     candidates.sort(key=lambda x: x["hybrid_score"], reverse=True)
 
@@ -409,7 +498,7 @@ def search(
         results.append(c)
         if len(results) >= top_n:
             break
-    res = SearchResult(query=query, keywords=keywords, results=results)
+    res = SearchResult(query=query, keywords=keywords, results=results, intents=intents)
     res.not_found = not is_in_scope(res)
     return res
 
@@ -432,30 +521,60 @@ def is_in_scope(res: SearchResult) -> bool:
 # Yanıt üretimi 1: çıkarımsal (LLM'siz)
 # ==============================================================================
 
+_LEADING_NUMBER = re.compile(
+    r"^\s*(?:(?:GEÇİCİ\s+|EK\s+)?MADDE\s*-?\s*\d+\s*[-–—.:]*|\d{1,2}(?:\.\d{1,2})+\.?\s*[-–—]?)\s*", re.IGNORECASE)
+
+
 def split_sentences(text: str) -> List[str]:
-    """Madde metnini fıkra ve cümlelere ayırır."""
-    text = re.sub(r"^\s*(?:GEÇİCİ\s+|EK\s+)?MADDE\s*-?\s*\d+\s*[-–—.:]*\s*", "", text, flags=re.IGNORECASE)
-    pieces = re.split(r"(?<=[.;:])\s+(?=\(\d+\)|[A-ZÇĞİÖŞÜ(])|\n+", text)
+    """
+    Madde metnini okunur cümlelere ayırır: fıkra işaretleri "(1)", numaralı
+    bentler "2.3.", madde işaretleri "•" ve satır sonları da ayraç sayılır.
+    Baştaki "MADDE 6 –" / "2.3." numarası cümleden çıkarılır (kaynak satırında zaten var).
+    """
+    text = _LEADING_NUMBER.sub("", text)
+    pieces = re.split(
+        r"(?<=[.;:])\s+(?=\(\d+\)|[A-ZÇĞİÖŞÜ(]|\d{1,2}\.\d)|\n+|\s*•\s*|\s+(?=\(\d+\)\s)", text)
     out = []
     for p in pieces:
-        p = p.strip()
+        p = re.sub(r"\s+", " ", p).strip(" -–")
         if len(p) >= 25:
             out.append(p)
     return out
 
 
 def source_label(chunk: Dict[str, Any]) -> str:
-    title = chunk.get("document_title") or chunk.get("source_file")
-    madde = chunk.get("madde_no") or "genel bölüm"
-    mt = chunk.get("madde_title")
-    return f"{title}, {madde}" + (f" ({mt})" if mt else "")
+    """Tek satırlık kaynak: 'Mühendislik Fakültesi Staj Yönergesi › Ek 8: … · Madde 2.3 (Staj Süresi)'"""
+    c = citation(chunk)
+    head = c["document"] + (f" › {c['part']}" if c["part"] else "")
+    return f"{head} · {c['madde']}" + (f" ({c['madde_title']})" if c["madde_title"] else "")
 
 
-def extractive_answer(res: SearchResult, model, max_sentences: int = 3) -> SearchResult:
+ANSWER_MAX_CHARS = 320
+
+
+def full_madde(chunk: Dict[str, Any], metadata: Sequence[Dict[str, Any]]) -> str:
+    """Uzun maddeler birden çok parçaya bölünmüş olabilir; maddenin tamamını birleştirir."""
+    key = (chunk["source_file"], chunk.get("part"), chunk.get("madde_no"))
+    if not chunk.get("madde_no"):
+        return chunk["text"]
+    pieces = [c["text"] for c in metadata
+              if (c["source_file"], c.get("part"), c.get("madde_no")) == key]
+    if len(pieces) <= 1:
+        return chunk["text"]
+    # Parçalar ~150 karakter örtüşür; örtüşen başlangıcı atarak birleştir
+    merged = pieces[0]
+    for p in pieces[1:]:
+        overlap = next((k for k in range(min(len(p), 400), 20, -1) if merged.endswith(p[:k])), 0)
+        merged += ("" if overlap else " ") + p[overlap:]
+    return merged
+
+
+def extractive_answer(res: SearchResult, model, max_sentences: int = 2) -> SearchResult:
     """
     Sıralamada BİRİNCİ gelen maddenin cümlelerinden soruya en yakın olanları
-    seçer. Yanıtın kaynağı her zaman listedeki ilk kaynakla aynıdır; metin
-    değiştirilmez.
+    seçer: en fazla 2 cümle ve ~ANSWER_MAX_CHARS karakter, böylece yanıt bir
+    bakışta okunur. Maddenin tamamı arayüzde ayrıca gösterilir. Metin
+    değiştirilmez; yanıtın kaynağı her zaman listedeki ilk kaynaktır.
     """
     if res.not_found or not res.results:
         res.answer = NOT_FOUND_MESSAGE
@@ -469,16 +588,27 @@ def extractive_answer(res: SearchResult, model, max_sentences: int = 3) -> Searc
     q_vec = model.encode([res.query], convert_to_numpy=True, normalize_embeddings=True)[0]
     sims = sent_vecs @ q_vec
 
+    intent_set = set(res.intents)
     scored = []
-    for i, (s, sim) in enumerate(zip(sentences, sims)):
-        kw = keyword_boost_score(res.keywords, {"text": s}) * 2  # yalnızca metin kısmı
-        scored.append((0.65 * float(sim) + 0.35 * kw, i, s))
-    chosen = sorted(scored, reverse=True)[:max_sentences]
+    for i, (sent, sim) in enumerate(zip(sentences, sims)):
+        kw = keyword_boost_score(res.keywords, {"text": sent}) * 2  # yalnızca metin kısmı
+        sent_stems = {stem(t) for t in tokenize(sent)}
+        intent = (len(intent_set & sent_stems) / 3.0) if intent_set else 0.0
+        if intent_set and re.search(r"\d", sent) and any(t in intent_set for t in ("gun", "haft", "sure")):
+            intent += 0.3  # "kaç gün" sorusunda sayı içeren cümle
+        length_penalty = 0.1 if len(sent) > ANSWER_MAX_CHARS * 1.5 else 0.0
+        scored.append((0.55 * float(sim) + 0.30 * kw + 0.15 * min(intent, 1.0) - length_penalty, i, sent))
+    ranked = sorted(scored, reverse=True)
+
+    chosen = [ranked[0]]
+    for cand in ranked[1:max_sentences]:
+        if len(chosen[0][2]) + len(cand[2]) <= ANSWER_MAX_CHARS and cand[0] >= ranked[0][0] * 0.85:
+            chosen.append(cand)
     chosen.sort(key=lambda x: x[1])  # belgedeki sırayla göster
 
     res.evidence = [best_chunk]
-    quote = " ".join(s for _, _, s in chosen)
-    res.answer = f"İlgili hüküm:\n\n> {quote}\n\n📌 **Kaynak:** {source_label(best_chunk)}"
+    # Fıkra numaraları "(1)" yanıtta gereksiz; kaynak satırı maddeyi zaten gösteriyor
+    res.answer = " ".join(re.sub(r"^\(\d+\)\s*", "", sent) for _, _, sent in chosen)
     res.answer_mode = "alıntı"
     return res
 
@@ -548,8 +678,7 @@ def llm_answer(res: SearchResult, model_name: str = OLLAMA_MODEL, timeout: float
     cited = {int(n) for n in re.findall(r"\[(\d+)\]", text)}
     if not cited or not cited <= set(range(1, len(top) + 1)):
         raise ValueError("LLM yanıtı geçerli kaynak numarası içermiyor.")
-    refs = "\n".join(f"[{i}] {source_label(c)}" for i, c in enumerate(top, start=1))
-    res.answer = f"{text}\n\n📌 **Kaynaklar:**\n{refs}"
+    res.answer = text
     res.answer_mode = f"LLM ({model_name})"
     res.evidence = [top[i - 1] for i in sorted(cited)]
     return res

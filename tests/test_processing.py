@@ -83,6 +83,41 @@ class ProcessingTests(unittest.TestCase):
             self.assertLessEqual(len(p), 500)
 
 
+class NumberedAndAnnexTests(unittest.TestCase):
+    DOC = (
+        "İSTANBUL GEDİK ÜNİVERSİTESİ\nMÜHENDİSLİK FAKÜLTESİ STAJ YÖNERGESİ\n"
+        "1. Genel Kurallar\n1.1. Yönergenin amacı stajın esaslarını düzenlemektir.\n"
+        "1.2. Staj, öğrencilere verilen teorik bilgileri pekiştirir.\n"
+        "2. Staj Süresi\n2.1. Öğrenciler en az 40 iş günü staj yapar.\n"
+        "2.3. Staj çalışmaları, güz ve bahar yarıyılları ile sınav dönemleri dışında\n"
+        "kalan zamanlarda yapılır.\n\nEK.1\n\nİSTANBUL GEDİK ÜNİVERSİTESİ\nYAZILIM MÜHENDİSLİĞİ BÖLÜMÜ\n"
+        "STAJ UYGULAMA ESASLARI\n1. TANIM, KONU ve SÜRESİ\n"
+        "1.1. " + "Stajlar uygulama çalışmalarıdır ve iş yerinde yapılır. " * 8 + "\n"
+        "1.2. Yazılım stajı toplamı 20 işgününden az olamaz.\n"
+    )
+
+    def setUp(self):
+        text = dp.clean_text(self.DOC)
+        self.chunks = dp.split_document(text, "muh.txt", dp.guess_document_title(text))
+
+    def test_numbered_items_become_maddes_with_section_titles(self):
+        main = {c.madde_no: c for c in self.chunks if c.part is None}
+        self.assertEqual(sorted(main), ["Madde 1.1", "Madde 1.2", "Madde 2.1", "Madde 2.3"])
+        self.assertEqual(main["Madde 2.3"].madde_title, "Staj Süresi")
+        self.assertIn("kalan zamanlarda yapılır", main["Madde 2.3"].text)
+        self.assertNotIn("EK.1", main["Madde 2.3"].text)
+
+    def test_annex_is_separate_part_with_readable_label(self):
+        annex = [c for c in self.chunks if c.part]
+        self.assertTrue(annex)
+        self.assertEqual(annex[0].part, "Ek 1: Yazılım Mühendisliği Bölümü Staj Uygulama Esasları")
+        self.assertEqual(sorted(c.madde_no for c in annex), ["Madde 1.1", "Madde 1.2"])
+        self.assertEqual(len({c.id for c in self.chunks}), len(self.chunks))  # kimlikler tekil
+
+    def test_tr_title(self):
+        self.assertEqual(dp.tr_title("İÇ MİMARLIK VE ÇEVRE TASARIMI I-II"), "İç Mimarlık ve Çevre Tasarımı I-II")
+
+
 class KeywordTests(unittest.TestCase):
     def test_suffix_insensitive_match(self):
         kws = retrieval.extract_keywords("Stajın süresi kaç gün?")

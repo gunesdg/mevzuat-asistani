@@ -58,6 +58,15 @@ class ProcessingTests(unittest.TestCase):
         self.assertNotIn("İKİNCİ BÖLÜM", madde2.text)
         self.assertNotIn("kaysis", madde2.text)
 
+    def test_annex_after_last_madde_is_separate(self):
+        form = "EK-1\nSTAJ DEVAM FORMU\n" + ("Tarih ...... İmza ...... Kaşe ......\n" * 15)
+        text = dp.clean_text(SAMPLE + "Ekler\nMadde 4- Yönergenin ekleri şunlardır:\nEK-1: Staj Devam Formu\n" + form)
+        chunks = dp.split_by_madde(text, "ornek.txt", "X")
+        madde4 = next(c for c in chunks if c.madde_no == "MADDE 4")
+        self.assertIn("EK-1: Staj Devam Formu", madde4.text)  # listeleme maddede kalır
+        self.assertNotIn("Kaşe", madde4.text)                # form şablonu kalmaz
+        self.assertTrue(any(c.madde_title == "Ekler" and "Kaşe" in c.text for c in chunks))
+
     def test_glyph_fix(self):
         self.assertEqual(dp.clean_text("ÇALIġMA ĠĢleyiĢi"), "ÇALIŞMA İşleyişi")
 
@@ -90,6 +99,31 @@ class KeywordTests(unittest.TestCase):
         sents = retrieval.split_sentences("MADDE 6- (1) Staj süresi yirmi iş gününden az olamaz. (2) Stajlar yaz aylarında yapılır ve uzatılabilir.")
         self.assertTrue(sents[0].startswith("(1) Staj süresi"))
         self.assertEqual(len(sents), 2)
+
+
+class PassageAndBm25Tests(unittest.TestCase):
+    CHUNKS = [
+        {"document_title": "İSTANBUL GEDİK ÜNİVERSİTESİ PSİKOLOJİ BÖLÜMÜ STAJ YÖNERGESİ", "madde_title": "Stajın Zamanı",
+         "text": "MADDE 8 – (1) Stajın süresi toplam 20 iş günüdür. " + "Öğrenci staj dosyasını teslim eder. " * 20},
+        {"document_title": "İSTANBUL GEDİK ÜNİVERSİTESİ MİMARLIK BÖLÜMÜ STAJ YÖNERGESİ", "madde_title": "Staj Süresi",
+         "text": "Madde 4- Staj süresi 40 iş günüdür."},
+        {"document_title": "İSTANBUL GEDİK ÜNİVERSİTESİ KÜTÜPHANE YÖNERGESİ", "madde_title": "Ödünç Verme",
+         "text": "Madde 11- Üniversite mensupları kitap ödünç alabilir."},
+    ]
+
+    def test_passages_are_short_and_prefixed(self):
+        texts, owners = retrieval.build_passages(self.CHUNKS)
+        self.assertGreater(owners.count(0), 1)  # uzun madde birden çok pasaja bölünür
+        self.assertEqual(sorted(set(owners)), [0, 1, 2])
+        for t in texts:
+            self.assertLessEqual(len(t), retrieval.PASSAGE_CHARS + 120)
+        self.assertTrue(texts[0].startswith("psikoloji bölümü staj yönergesi. Stajın Zamanı:"))
+
+    def test_bm25_prefers_rare_unit_word(self):
+        lex = retrieval.LexicalIndex(self.CHUNKS)
+        scores = lex.scores(retrieval.extract_keywords("psikoloji stajı kaç gün"))
+        self.assertEqual(int(scores.argmax()), 0)
+        self.assertGreater(lex.idf[retrieval.stem("psikoloji")], lex.idf[retrieval.stem("staj")])
 
 
 if __name__ == "__main__":

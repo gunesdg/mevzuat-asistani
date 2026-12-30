@@ -130,7 +130,7 @@ init_session_state()
 
 try:
     embedding_model = get_embedding_model()
-    faiss_index, chunk_metadata = get_index_and_metadata()
+    faiss_index, chunk_metadata, passage_owners = get_index_and_metadata()
 except FileNotFoundError as e:
     st.error(
         f"⚠️ Vektör veritabanı bulunamadı.\n\n`{e}`\n\n"
@@ -212,7 +212,7 @@ if user_query:
     with st.chat_message("assistant"):
         spinner = "🧠 Yerel LLM yanıt yazıyor..." if use_llm else "🔍 İlgili maddeler aranıyor..."
         with st.spinner(spinner):
-            res = retrieval.answer(user_query, embedding_model, faiss_index, chunk_metadata, use_llm=use_llm)
+            res = retrieval.answer(user_query, embedding_model, faiss_index, chunk_metadata, passage_owners, use_llm=use_llm)
 
         st.markdown(res.answer)
         if res.results:

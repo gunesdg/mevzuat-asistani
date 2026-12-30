@@ -1,0 +1,131 @@
+/*
+ * Soru kutusu: 21st.dev "AI chat input" (@jahed) bileşeninin görünüm ve
+ * davranışından uyarlandı. Kapalıyken hap biçiminde tek satır; tıklanınca
+ * yumuşak bir yay eğrisiyle büyüyen kart, altta yanıt biçimi seçici ve
+ * yuvarlak gönder düğmesi. Renkler Streamlit temasından (--st-*) gelir.
+ */
+:host {
+  display: block;
+  --yay: cubic-bezier(0.32, 0.72, 0, 1);
+  --metin: var(--st-text-color, #1c1f23);
+  --zemin: var(--st-background-color, #faf9f6);
+  --cizgi: var(--st-border-color, rgba(0, 0, 0, 0.12));
+  --kart: #ffffff;
+  --soluk: color-mix(in srgb, var(--metin) 55%, transparent);
+  --golge: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.10);
+  --odak: var(--st-primary-color, #24466f);
+  font-family: var(--st-font, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif);
+}
+:host([data-tema="koyu"]) {
+  --kart: var(--st-secondary-background-color, #1b1e23);
+  --golge: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.kutu {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  background: var(--kart);
+  color: var(--metin);
+  border: 1px solid var(--cizgi);
+  border-radius: 999px;
+  box-shadow: var(--golge);
+  height: 52px;
+  overflow: hidden;
+  transition: height 340ms var(--yay), border-radius 340ms var(--yay), box-shadow 200ms ease;
+}
+.kutu[data-state="acik"] { border-radius: 22px; }
+.kutu:focus-within { box-shadow: var(--golge), 0 0 0 3px color-mix(in srgb, var(--odak) 28%, transparent); }
+
+/* Kapalı yüz: tüm kutuyu kaplayan, tıklanınca açan düğme */
+.kapali-yuz {
+  position: absolute; inset: 0;
+  display: flex; align-items: center;
+  padding: 0 64px 0 22px;
+  background: transparent; border: 0; cursor: text;
+  color: var(--soluk); font: inherit; font-size: 16px; text-align: left;
+  transition: opacity 160ms ease;
+}
+.kapali-yer-tutucu { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.kapali-gonder {
+  position: absolute; right: 8px; top: 8px;
+  width: 36px; height: 36px; border-radius: 999px;
+  display: grid; place-items: center;
+  background: var(--metin); color: var(--kart);
+  pointer-events: none;
+  transition: opacity 160ms ease, transform 340ms var(--yay);
+}
+.kutu[data-state="acik"] .kapali-yuz,
+.kutu[data-state="acik"] .kapali-gonder { opacity: 0; pointer-events: none; transform: scale(0.85); }
+
+/* Açık yüz */
+.metin {
+  display: block; box-sizing: border-box;
+  width: 100%; resize: none; border: 0; outline: 0;
+  background: transparent; color: var(--metin);
+  font: inherit; font-size: 16px; line-height: 1.5;
+  padding: 16px 20px 6px 20px;
+  max-height: 200px; overflow-y: auto;
+  opacity: 0; transition: opacity 200ms ease 60ms;
+}
+.metin::placeholder { color: var(--soluk); }
+.kutu[data-state="acik"] .metin { opacity: 1; }
+
+.arac-cubugu {
+  display: flex; align-items: center; gap: 10px;
+  padding: 4px 10px 10px 14px;
+  opacity: 0; transform: translateY(4px);
+  transition: opacity 200ms ease 80ms, transform 340ms var(--yay);
+}
+.kutu[data-state="acik"] .arac-cubugu { opacity: 1; transform: none; }
+
+.ikon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ok { width: 14px; height: 14px; opacity: 0.7; }
+
+.mod-secici { position: relative; }
+.mod-dugmesi {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 32px; padding: 4px 8px; border-radius: 10px;
+  background: transparent; border: 0; cursor: pointer;
+  color: var(--soluk); font: inherit; font-size: 13.5px; font-weight: 500;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+.mod-dugmesi:hover { background: color-mix(in srgb, var(--metin) 7%, transparent); color: var(--metin); }
+.mod-listesi {
+  position: absolute; left: 0; bottom: calc(100% + 6px);
+  min-width: 240px; margin: 0; padding: 6px; list-style: none;
+  background: var(--kart); border: 1px solid var(--cizgi); border-radius: 14px;
+  box-shadow: var(--golge); z-index: 10;
+}
+.mod-listesi li {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 8px 10px; border-radius: 9px; cursor: pointer; font-size: 14px;
+}
+.mod-listesi li small { color: var(--soluk); font-size: 12px; line-height: 1.35; }
+.mod-listesi li:hover, .mod-listesi li[aria-selected="true"] { background: color-mix(in srgb, var(--metin) 7%, transparent); }
+.mod-listesi li[aria-disabled="true"] { cursor: not-allowed; opacity: 0.5; }
+
+.ipucu { margin-left: auto; font-size: 12px; color: var(--soluk); white-space: nowrap; }
+
+.gonder {
+  width: 36px; height: 36px; flex: none; border-radius: 999px; border: 0; cursor: pointer;
+  display: grid; place-items: center;
+  background: var(--metin); color: var(--kart);
+  transition: transform 150ms ease, opacity 150ms ease;
+}
+.gonder:hover:not(:disabled) { transform: scale(1.06); }
+.gonder:active:not(:disabled) { transform: scale(0.95); }
+.gonder:disabled { opacity: 0.3; cursor: default; }
+
+button:focus-visible, li:focus-visible { outline: 2px solid var(--odak); outline-offset: 2px; }
+
+@media (max-width: 560px) { .ipucu { display: none; } .gonder { margin-left: auto; } }
+@media (prefers-reduced-motion: reduce) {
+  .kutu, .kutu * { transition: none !important; }
+}

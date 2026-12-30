@@ -21,12 +21,15 @@ Arayüz ilkeleri:
 from __future__ import annotations
 
 import html
+import os
 from typing import Any, Dict, List
 
 import streamlit as st
 from sentence_transformers import SentenceTransformer
 
 import retrieval
+from bilesenler.soru_kutusu import kullanilabilir as soru_kutusu_hazir
+from bilesenler.soru_kutusu import soru_kutusu
 from vector_storage import EMBEDDING_MODEL_NAME, load_index_and_metadata
 
 st.set_page_config(
@@ -187,19 +190,30 @@ def queue_example() -> None:
 # Kenar çubuğu: ayarlar
 # ==============================================================================
 
+PLACEHOLDER = "Sorunuzu yazın, örn. Yazılım mühendisliği öğrencisi ne zaman staj yapar?"
+LLM_HINT = ("Alıntı: yanıt, bulunan maddenin kendi cümleleridir. "
+            "Yerel dil modeli: yalnızca bulunan maddelere dayanarak kısa bir yanıt yazar ve madde gösterir.")
+# 21st.dev tarzı soru kutusu varsayılan; MEVZUAT_NATIVE_INPUT=1 ile ya da
+# Streamlit eskiyse Streamlit'in kendi sohbet kutusu kullanılır.
+use_custom_input = soru_kutusu_hazir() and os.environ.get("MEVZUAT_NATIVE_INPUT", "0") != "1"
+
 with st.sidebar:
     st.subheader("Ayarlar")
-    mode = st.radio(
-        "Yanıt biçimi",
-        ["Maddeden alıntı", "Yerel dil modeli (Ollama)"],
-        index=0,
-        disabled=not ollama_ok,
-        help=("Alıntı: yanıt, bulunan maddenin kendi cümleleridir. "
-              "Yerel dil modeli: yalnızca bulunan maddelere dayanarak kısa bir yanıt yazar ve madde gösterir."),
-    )
-    if not ollama_ok:
-        st.caption("Ollama bu bilgisayarda çalışmadığı için yalnızca alıntı kullanılabilir.")
-    use_llm = ollama_ok and mode.startswith("Yerel")
+    if use_custom_input:
+        if not ollama_ok:
+            st.caption("Ollama bu bilgisayarda çalışmadığı için yanıtlar maddeden alıntıdır.")
+        use_llm = False  # soru kutusundaki seçime göre aşağıda belirlenir
+    else:
+        mode = st.radio(
+            "Yanıt biçimi",
+            ["Maddeden alıntı", "Yerel dil modeli (Ollama)"],
+            index=0,
+            disabled=not ollama_ok,
+            help=LLM_HINT,
+        )
+        if not ollama_ok:
+            st.caption("Ollama bu bilgisayarda çalışmadığı için yalnızca alıntı kullanılabilir.")
+        use_llm = ollama_ok and mode.startswith("Yerel")
     show_debug = st.toggle("Geliştirici ayrıntıları", value=False,
                            help="Skorları ve anahtar kelimeleri her yanıtın altında gösterir.")
     st.divider()
@@ -220,7 +234,23 @@ st.markdown(
 )
 st.caption(":material/verified_user: Yalnızca mevzuattan yanıt verir. Karşılığı yoksa tahmin yürütmez, \"bulamadım\" der.")
 
-typed = st.chat_input("Sorunuzu yazın, örn. Yazılım mühendisliği öğrencisi ne zaman staj yapar?")
+if use_custom_input:
+    answer_modes = [
+        {"id": "alinti", "label": "Maddeden alıntı",
+         "hint": "Yanıt, bulunan maddenin kendi cümleleridir."},
+        {"id": "llm", "label": "Yerel dil modeli",
+         "hint": ("Bulunan maddelere dayanarak kısa bir yanıt yazar."
+                  if ollama_ok else "Ollama bu bilgisayarda çalışmıyor."),
+         "disabled": not ollama_ok},
+    ]
+    # Ekranın altına sabitlenir (st.chat_input gibi); eski sürümlerde akışta kalır
+    with getattr(st, "bottom", None) or st.container():
+        box = soru_kutusu(placeholder=PLACEHOLDER, modes=answer_modes, mode="alinti")
+    use_llm = ollama_ok and box.get("mode") == "llm"
+    submitted = box.get("submit") or {}
+    typed = (submitted.get("text") or "").strip() or None
+else:
+    typed = st.chat_input(PLACEHOLDER)
 question = typed or st.session_state.pop("pending_query", None)
 
 if not st.session_state["messages"] and not question:

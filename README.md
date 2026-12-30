@@ -29,7 +29,7 @@ Soru ─┬─► embedding ──► FAISS (pasajlar) ──┐
 | Anahtar kelime araması | Kök tabanlı `BM25` (saf Python/NumPy) + döküman/madde başlığı eşleşmesi |
 | Sıralama | Hibrit: semantik skor %70 + anahtar kelime skoru %30 |
 | Yanıt | Alıntı (madde metninden soruya en yakın cümleler) veya Ollama ile yerel LLM |
-| Arayüz | `Streamlit` (koyu tema, kaynak kartları, örnek sorular) |
+| Arayüz | `Streamlit` (açık/koyu tema, 21st.dev tarzı soru kutusu, örnek sorular) |
 
 ## 📂 Klasör yapısı
 
@@ -41,6 +41,7 @@ mevzuat-asistani/
 ├── vector_storage.py         # chunk JSON -> embedding -> FAISS index
 ├── retrieval.py              # arama, hibrit sıralama, yanıt üretimi (arayüzden bağımsız)
 ├── app.py                    # Streamlit arayüzü
+├── bilesenler/soru_kutusu/   # soru kutusu bileşeni (HTML + CSS + JS, derleme gerektirmez)
 ├── ask.py                    # komut satırından soru sorma ve değerlendirme
 ├── tests/
 │   ├── test_processing.py    # chunking, anahtar kelime ve kapsam testleri (model gerektirmez)
@@ -89,6 +90,10 @@ Yanıt bir bakışta okunacak biçimde tasarlandı:
 - **İsteyene açılan ayrıntı:** "Maddenin tam metni" ve "Diğer ilgili maddeler" kapalı gelir.
 - **"Bulamadım" durumu:** mevzuatta karşılığı yoksa net bir bilgi kutusu; en yakın maddeler yalnızca kapalı bir bölümde.
 - **Teknik ayrıntılar gizli:** skorlar ve anahtar kelimeler kenar çubuğundaki "Geliştirici ayrıntıları" anahtarıyla açılır.
+- **Soru kutusu:** [21st.dev "AI chat input"](https://21st.dev/@jahed/components/ai-chat-input) bileşeninin görünüm ve davranışından uyarlandı. Kapalıyken ekranın altında hap biçiminde tek satır; tıklanınca yumuşak bir geçişle büyüyen kart, altında yanıt biçimi seçici (Maddeden alıntı / Yerel dil modeli) ve yuvarlak gönder düğmesi. Enter gönderir, Shift+Enter yeni satır açar, Esc kapatır; seçici klavyeyle de kullanılır.
+  - Orijinal bileşen React + Tailwind ile yazılmış. Projeye Node.js ve derleme adımı eklememek için aynı tasarım `bilesenler/soru_kutusu/` içinde düz HTML, CSS ve JavaScript olarak yeniden kuruldu ve Streamlit'in `st.components.v2` özelliğiyle çalışıyor. Kurulum değişmedi: `pip install -r requirements.txt` yeterli.
+  - Orijinaldeki mikrofon, dosya ekleme ve "efor" düğmeleri alınmadı; bu uygulamada karşılıkları yok. Model seçicinin yerini yanıt biçimi seçici aldı.
+  - Streamlit'in kendi sohbet kutusuna dönmek için: `MEVZUAT_NATIVE_INPUT=1` (Windows PowerShell: `$env:MEVZUAT_NATIVE_INPUT="1"`). Streamlit 1.51'den eskiyse uygulama buna kendiliğinden döner.
 - **Açık / koyu tema:** renkler `.streamlit/config.toml` içinde iki tema için tanımlı (Streamlit menüsü ⋮ › Settings). Madde metinleri okunurluk için serif yazı tipiyle gösterilir; yazı tipleri sistemden gelir, internet bağlantısı gerekmez.
 
 ## 🧠 Neden "MADDE" bazlı parçalama?

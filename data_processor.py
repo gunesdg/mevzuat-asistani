@@ -76,6 +76,10 @@ NOISE_LINE_PATTERNS = [
 # ("ÇALIġMA", "ĠĢleyiĢi"). Bu tablo onları düzeltir.
 GLYPH_FIXES = str.maketrans({"Ġ": "İ", "ġ": "Ş", "Ģ": "ş"})
 
+# Dökümanın sonuna eklenmiş form/ek başlıkları ("EK-1", "Ek 2:", "EKLER")
+EK_PATTERN = re.compile(r"^[ \t]*(?:EK|Ek)[ \t]*-?[ \t]*(?:\d+|[IVX]+)\b.*$|^[ \t]*EKLER[ \t]*$", re.MULTILINE)
+MIN_ANNEX_BODY = 300
+
 MIN_CHUNK_CHARS = 40
 MAX_CHUNK_CHARS = 1800
 CHUNK_OVERLAP = 150
@@ -260,6 +264,20 @@ def group_paragraphs(text: str, target: int) -> List[str]:
     return out
 
 
+def find_annex_start(text: str, start: int) -> Optional[int]:
+    """
+    Son maddeden sonra gelen ekleri (form şablonları vb.) bulur. Madde içinde
+    eklerin yalnızca listelendiği kısa satırları atlamak için, ardından en az
+    MIN_ANNEX_BODY karakter içerik gelen ilk ek başlığını döndürür.
+    """
+    matches = list(EK_PATTERN.finditer(text, start))
+    for i, m in enumerate(matches):
+        nxt = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        if nxt - m.end() >= MIN_ANNEX_BODY:
+            return m.start()
+    return None
+
+
 def split_by_madde(text: str, source_file: str, document_title: str) -> List[Chunk]:
     """Metni MADDE başlıklarından böler; her chunk'a BÖLÜM ve madde başlığını ekler."""
     chunks: List[Chunk] = []
@@ -308,9 +326,15 @@ def split_by_madde(text: str, source_file: str, document_title: str) -> List[Chu
                 madde_no=None, madde_title="Giriş", text=piece, char_count=len(piece),
             ))
 
+    # Son maddeye yapışan ekler (formlar, tablolar) maddeye dahil edilmez;
+    # ayrı "Ekler" parçaları olarak saklanır, böylece yanıt "MADDE 14" diye
+    # bir form şablonunu göstermez.
+    annex_start = find_annex_start(text, madde_matches[-1].end())
+    text_end = annex_start if annex_start is not None else len(text)
+
     for i, match in enumerate(madde_matches):
         start = match.start()
-        end = madde_matches[i + 1].start() if i + 1 < len(madde_matches) else len(text)
+        end = madde_matches[i + 1].start() if i + 1 < len(madde_matches) else text_end
         segment_lines = text[start:end].rstrip().split("\n")
 
         # Bir sonraki maddenin başlığı (örn. "Staj süresi") ve bölüm başlıkları
@@ -340,6 +364,16 @@ def split_by_madde(text: str, source_file: str, document_title: str) -> List[Chu
                 id=unique_id(f"{source_file}::{madde_no.replace(' ', '_')}{suffix}"),
                 source_file=source_file, document_title=document_title, section=section,
                 madde_no=madde_no, madde_title=madde_title, text=piece, char_count=len(piece),
+            ))
+
+    if annex_start is not None:
+        for idx, piece in enumerate(group_paragraphs(text[annex_start:], FALLBACK_CHUNK_CHARS)):
+            if len(piece) < MIN_CHUNK_CHARS:
+                continue
+            chunks.append(Chunk(
+                id=unique_id(f"{source_file}::ekler::{idx}"),
+                source_file=source_file, document_title=document_title, section=None,
+                madde_no=None, madde_title="Ekler", text=piece, char_count=len(piece),
             ))
     return chunks
 

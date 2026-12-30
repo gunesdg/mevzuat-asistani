@@ -24,7 +24,7 @@ import faiss
 import numpy as np
 from sentence_transformers import SentenceTransformer
 
-from retrieval import embed_text_for
+from retrieval import build_passages
 
 # ------------------------------------------------------------------------
 # Sabitler / Konfigürasyon
@@ -35,6 +35,7 @@ OUTPUT_DIR = BASE_DIR / "output"
 INPUT_JSON = OUTPUT_DIR / "mevzuat_chunks.json"
 INDEX_PATH = OUTPUT_DIR / "mevzuat.index"
 METADATA_PATH = OUTPUT_DIR / "mevzuat_metadata.json"
+PASSAGES_PATH = OUTPUT_DIR / "mevzuat_passages.json"   # pasaj -> chunk eşlemesi
 
 # Çok dilli, hafif ve Türkçe için iyi performans gösteren yerel embedding modeli.
 EMBEDDING_MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
@@ -80,13 +81,13 @@ def build_faiss_index(embeddings: np.ndarray) -> faiss.Index:
     return index
 
 
-def encode_chunks(model: SentenceTransformer, chunks: List[Dict[str, Any]]) -> np.ndarray:
+def encode_passages(model: SentenceTransformer, texts: List[str]) -> np.ndarray:
     """
-    Tüm chunk'ları batch halinde embedding vektörlerine dönüştürür.
-    Vektörleştirilen metin = döküman başlığı + madde başlığı + madde metni;
-    böylece "Staj Süresi" gibi başlıklar da aramaya katkı verir.
+    Pasaj metinlerini batch halinde embedding vektörlerine dönüştürür.
+    Model en fazla 128 token okuduğu için maddeler önce kısa pasajlara bölünür
+    (bkz. retrieval.build_passages); her pasajın başında kısa döküman adı ve
+    madde başlığı bulunur.
     """
-    texts = [embed_text_for(c) for c in chunks]
     embeddings = model.encode(
         texts,
         batch_size=ENCODE_BATCH_SIZE,
@@ -119,9 +120,13 @@ def save_metadata(chunks: List[Dict[str, Any]], metadata_path: Path = METADATA_P
 # ------------------------------------------------------------------------
 
 def load_index_and_metadata(
-    index_path: Path = INDEX_PATH, metadata_path: Path = METADATA_PATH
-) -> tuple[faiss.Index, List[Dict[str, Any]]]:
-    """Daha önce oluşturulmuş index ve metadata'yı diskten yükler."""
+    index_path: Path = INDEX_PATH, metadata_path: Path = METADATA_PATH, passages_path: Path = PASSAGES_PATH
+) -> tuple[faiss.Index, List[Dict[str, Any]], List[int]]:
+    """
+    Daha önce oluşturulmuş index'i, chunk metadata'sını ve pasaj -> chunk
+    eşlemesini diskten yükler. Eşleme dosyası yoksa (eski index) her vektör
+    bir chunk kabul edilir.
+    """
     if not index_path.exists() or not metadata_path.exists():
         raise FileNotFoundError(
             "Index veya metadata dosyası bulunamadı. Önce `python vector_storage.py` çalıştırın."
@@ -129,7 +134,14 @@ def load_index_and_metadata(
     index = faiss.read_index(str(index_path))
     with open(metadata_path, "r", encoding="utf-8") as f:
         metadata = json.load(f)
-    return index, metadata
+    if passages_path.exists():
+        with open(passages_path, "r", encoding="utf-8") as f:
+            owners = json.load(f)
+    else:
+        owners = list(range(index.ntotal))
+    if len(owners) != index.ntotal:
+        raise ValueError("Index ile pasaj eşlemesi uyuşmuyor. `python vector_storage.py` ile yeniden oluşturun.")
+    return index, metadata, owners
 
 
 # ------------------------------------------------------------------------
@@ -140,10 +152,13 @@ def main() -> None:
     chunks = load_chunks()
     print(f"📄 {len(chunks)} adet chunk yüklendi.")
 
+    texts, owners = build_passages(chunks)
+    print(f"✂️  {len(chunks)} madde parçası -> {len(texts)} pasaj")
+
     model = load_embedding_model()
 
-    print("🔄 Metinler vektörleştiriliyor...")
-    embeddings = encode_chunks(model, chunks)
+    print("🔄 Pasajlar vektörleştiriliyor...")
+    embeddings = encode_passages(model, texts)
     print(f"✅ Embedding boyutu: {embeddings.shape}")
 
     index = build_faiss_index(embeddings)
@@ -151,6 +166,9 @@ def main() -> None:
 
     save_index(index)
     save_metadata(chunks)
+    with open(PASSAGES_PATH, "w", encoding="utf-8") as f:
+        json.dump(owners, f)
+    print(f"✅ Pasaj eşlemesi kaydedildi -> {PASSAGES_PATH}")
 
     print("\n🎉 Vektör veritabanı hazır! Artık `streamlit run app.py` çalıştırabilirsiniz.")
 

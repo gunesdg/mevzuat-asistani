@@ -22,18 +22,24 @@ Akış:
 from __future__ import annotations
 
 import json
+import math
 import os
 import re
 import urllib.error
 import urllib.request
+from collections import Counter
 from dataclasses import dataclass, field
 from typing import Any, Dict, List, Optional, Sequence
+
+import numpy as np
 
 # ==============================================================================
 # Ayarlar
 # ==============================================================================
 
-TOP_K_CANDIDATES = 40   # FAISS'ten çekilecek geniş aday havuzu
+TOP_K_PASSAGES = 150    # FAISS'ten çekilecek pasaj sayısı
+TOP_K_CANDIDATES = 40   # semantik aramadan gelen madde adayı
+LEXICAL_CANDIDATES = 20 # BM25'ten eklenen madde adayı
 TOP_N_RESULTS = 5       # Kullanıcıya gösterilecek en fazla kaynak
 SEMANTIC_WEIGHT = 0.7
 KEYWORD_WEIGHT = 0.3
@@ -151,13 +157,132 @@ def _group_hit(haystack_norm: str, group: Sequence[str]) -> bool:
 
 
 # ==============================================================================
-# Hibrit sıralama
+# Embedding için metin hazırlama (pasajlar)
 # ==============================================================================
+
+# paraphrase-multilingual-MiniLM-L12-v2 en fazla 128 token okur; daha uzun
+# metinlerin geri kalanı sessizce kesilir. Bu yüzden her madde, embedding için
+# ~PASSAGE_CHARS karakterlik pasajlara bölünür ve her pasajın başına kısa
+# döküman adı + madde başlığı eklenir. Arama pasajlar üzerinde yapılır, sonuç
+# maddeye (chunk) geri bağlanır: maddenin skoru = en iyi pasajının skoru.
+PASSAGE_CHARS = 320
+
+_TITLE_NOISE = re.compile(r"^(?:T\.?\s?C\.?\s+)?(?:İSTANBUL\s+)?GEDİK\s+ÜNİVERSİTESİ\s*", re.IGNORECASE)
+
+
+def tr_lower(text: str) -> str:
+    """Türkçeye uygun küçük harfe çevirme (I -> ı, İ -> i)."""
+    return text.replace("I", "ı").replace("İ", "i").lower()
+
+
+def short_title(chunk: Dict[str, Any]) -> str:
+    """'İSTANBUL GEDİK ÜNİVERSİTESİ PSİKOLOJİ BÖLÜMÜ STAJ YÖNERGESİ' -> 'psikoloji bölümü staj yönergesi'"""
+    title = _TITLE_NOISE.sub("", chunk.get("document_title") or "").strip()
+    return tr_lower(title) if title.isupper() else title
+
+
+def build_passages(chunks: Sequence[Dict[str, Any]], max_chars: int = PASSAGE_CHARS):
+    """
+    Her chunk'ı embedding'e uygun pasajlara böler.
+    Dönüş: (pasaj metinleri, her pasajın ait olduğu chunk indeksi)
+    """
+    texts: List[str] = []
+    owners: List[int] = []
+    for i, c in enumerate(chunks):
+        head = ". ".join(p for p in (short_title(c), c.get("madde_title") or "") if p)
+        sentences = split_sentences(c["text"]) or [c["text"]]
+        current = ""
+        for sent in sentences:
+            if current and len(current) + len(sent) + 1 > max_chars:
+                texts.append(f"{head}: {current}" if head else current)
+                owners.append(i)
+                current = sent
+            else:
+                current = f"{current} {sent}".strip()
+        if current:
+            texts.append(f"{head}: {current}" if head else current)
+            owners.append(i)
+    return texts, owners
+
+
+def embed_text_for(chunk: Dict[str, Any]) -> str:
+    """Geriye dönük uyumluluk: chunk'ın tek parça embedding metni."""
+    parts = [short_title(chunk), chunk.get("madde_title") or "", chunk.get("text") or ""]
+    return "\n".join(p for p in parts if p)
+
+
+# ==============================================================================
+# Anahtar kelime tarafı: BM25 + başlık eşleşmesi
+# ==============================================================================
+
+class LexicalIndex:
+    """
+    Kök (stem) tabanlı küçük bir BM25 index'i. Düz kelime sayımından farkı,
+    nadir kelimelere (ör. "psikoloji") sık kelimelerden (ör. "staj") daha fazla
+    ağırlık vermesidir; benzer yönergeler arasında doğru birimi bu ayırır.
+    """
+
+    def __init__(self, chunks: Sequence[Dict[str, Any]], k1: float = 1.5, b: float = 0.75):
+        self.k1, self.b = k1, b
+        self.docs: List[Counter] = []
+        self.titles: List[set] = []
+        df: Counter = Counter()
+        for c in chunks:
+            body = f"{c.get('document_title', '')} {c.get('madde_title') or ''} {c.get('text', '')}"
+            tf = Counter(stem(t) for t in tokenize(body) if len(t) > 2)
+            self.docs.append(tf)
+            self.titles.append({stem(t) for t in tokenize(f"{c.get('document_title', '')} {c.get('madde_title') or ''}") if len(t) > 2})
+            df.update(tf.keys())
+        self.n = len(chunks)
+        self.lengths = np.array([sum(d.values()) for d in self.docs], dtype="float32")
+        self.avgdl = float(self.lengths.mean()) if self.n else 1.0
+        self.idf = {t: math.log(1 + (self.n - f + 0.5) / (f + 0.5)) for t, f in df.items()}
+
+    def term_idf(self, term: str) -> float:
+        return self.idf.get(term, 0.0)
+
+    def scores(self, groups: Sequence[Sequence[str]]) -> np.ndarray:
+        """Her chunk için BM25 skoru. Grubun ilk kökü 1.0, eş anlamlıları 0.5 ağırlıklı."""
+        out = np.zeros(self.n, dtype="float32")
+        norm = self.k1 * (1 - self.b + self.b * self.lengths / self.avgdl)
+        for group in groups:
+            for j, term in enumerate(group):
+                idf = self.term_idf(term)
+                if idf == 0.0:
+                    continue
+                w = 1.0 if j == 0 else 0.5
+                tf = np.array([d.get(term, 0) for d in self.docs], dtype="float32")
+                out += w * idf * tf * (self.k1 + 1) / (tf + norm)
+        return out
+
+    def title_score(self, groups: Sequence[Sequence[str]], idx: int) -> float:
+        """Sorudaki kelime gruplarının döküman/madde başlığında geçme oranı (IDF ağırlıklı)."""
+        if not groups:
+            return 0.0
+        total = hit = 0.0
+        for g in groups:
+            w = max((self.term_idf(t) for t in g), default=0.0) or 1.0
+            total += w
+            if any(t in self.titles[idx] for t in g):
+                hit += w
+        return hit / total if total else 0.0
+
+
+_LEXICAL_CACHE: Dict[int, LexicalIndex] = {}
+
+
+def get_lexical_index(chunks: Sequence[Dict[str, Any]]) -> LexicalIndex:
+    key = id(chunks)
+    if key not in _LEXICAL_CACHE:
+        _LEXICAL_CACHE.clear()
+        _LEXICAL_CACHE[key] = LexicalIndex(chunks)
+    return _LEXICAL_CACHE[key]
+
 
 def keyword_boost_score(keywords: Sequence[Sequence[str]], candidate: Dict[str, Any]) -> float:
     """
-    0-1 arası örtüşme skoru. Başlıktaki eşleşme (doküman adı + madde başlığı)
-    ile metindeki eşleşme eşit ağırlıkla birleştirilir.
+    Basit örtüşme skoru (0-1): başlık ve metin eşit ağırlıkta. Sıralamada BM25
+    kullanılır; bu fonksiyon cümle seçiminde ve testlerde kullanılır.
     """
     if not keywords:
         return 0.0
@@ -166,20 +291,6 @@ def keyword_boost_score(keywords: Sequence[Sequence[str]], candidate: Dict[str, 
     title_hits = sum(_group_hit(title, g) for g in keywords)
     body_hits = sum(_group_hit(body, g) for g in keywords)
     return 0.5 * (title_hits / len(keywords)) + 0.5 * (body_hits / len(keywords))
-
-
-def rerank(keywords: Sequence[Sequence[str]], candidates: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    for c in candidates:
-        c["keyword_boost"] = keyword_boost_score(keywords, c)
-        c["hybrid_score"] = SEMANTIC_WEIGHT * c["semantic_score"] + KEYWORD_WEIGHT * c["keyword_boost"]
-    candidates.sort(key=lambda x: x["hybrid_score"], reverse=True)
-    return candidates
-
-
-def embed_text_for(chunk: Dict[str, Any]) -> str:
-    """Bir chunk'ın vektörleştirilecek metni: döküman başlığı + madde başlığı + metin."""
-    parts = [chunk.get("document_title") or "", chunk.get("madde_title") or "", chunk.get("text") or ""]
-    return "\n".join(p for p in parts if p)
 
 
 @dataclass
@@ -193,26 +304,67 @@ class SearchResult:
     low_confidence: bool = False
 
 
-def search(query: str, model, index, metadata: List[Dict[str, Any]], top_n: int = TOP_N_RESULTS) -> SearchResult:
-    """Soruyu vektörleştirir, FAISS'te arar ve hibrit olarak yeniden sıralar."""
-    query_vec = model.encode([query], convert_to_numpy=True, normalize_embeddings=True).astype("float32")
-    k = min(TOP_K_CANDIDATES, index.ntotal)
-    scores, indices = index.search(query_vec, k)
+def search(
+    query: str,
+    model,
+    index,
+    metadata: List[Dict[str, Any]],
+    passage_owners: Optional[Sequence[int]] = None,
+    top_n: int = TOP_N_RESULTS,
+) -> SearchResult:
+    """
+    1) Soru vektörü ile FAISS'te pasaj araması yapılır; her maddenin semantik
+       skoru en iyi pasajının skorudur.
+    2) BM25 ile en iyi LEXICAL_CANDIDATES madde de aday havuzuna eklenir
+       (embedding'in kaçırdığı, kelimesi birebir geçen maddeler için).
+    3) Hibrit skor = 0.7 × semantik + 0.3 × (0.5 × BM25 + 0.5 × başlık eşleşmesi)
+    """
+    owners = list(passage_owners) if passage_owners is not None else list(range(index.ntotal))
+    q_vec = model.encode([query], convert_to_numpy=True, normalize_embeddings=True).astype("float32")
 
-    candidates = []
-    for score, idx in zip(scores[0], indices[0]):
-        if idx == -1:
+    k = min(TOP_K_PASSAGES, index.ntotal)
+    scores, indices = index.search(q_vec, k)
+    semantic: Dict[int, float] = {}
+    for score, pidx in zip(scores[0], indices[0]):
+        if pidx == -1:
             continue
-        chunk = dict(metadata[idx])
-        chunk["semantic_score"] = float(score)
-        candidates.append(chunk)
+        ci = owners[pidx]
+        semantic[ci] = max(semantic.get(ci, -1.0), float(score))
 
     keywords = extract_keywords(query)
-    ranked = rerank(keywords, candidates)
+    lex = get_lexical_index(metadata)
+    bm25 = lex.scores(keywords) if keywords else np.zeros(len(metadata), dtype="float32")
+
+    candidate_ids = set(sorted(semantic, key=semantic.get, reverse=True)[:TOP_K_CANDIDATES])
+    if keywords and bm25.max() > 0:
+        candidate_ids.update(int(i) for i in np.argsort(-bm25)[:LEXICAL_CANDIDATES] if bm25[i] > 0)
+
+    # BM25 ile gelen ama FAISS ilk k'da olmayan adayların semantik skorunu hesapla
+    missing = [ci for ci in candidate_ids if ci not in semantic]
+    if missing:
+        owned: Dict[int, List[int]] = {}
+        for pidx, ci in enumerate(owners):
+            if ci in missing:
+                owned.setdefault(ci, []).append(pidx)
+        for ci, pids in owned.items():
+            vecs = np.vstack([index.reconstruct(int(p)) for p in pids])
+            semantic[ci] = float((vecs @ q_vec[0]).max())
+
+    max_bm25 = max((float(bm25[ci]) for ci in candidate_ids), default=0.0) or 1.0
+    candidates = []
+    for ci in candidate_ids:
+        chunk = dict(metadata[ci])
+        chunk["semantic_score"] = semantic.get(ci, 0.0)
+        chunk["bm25_score"] = float(bm25[ci]) / max_bm25
+        chunk["title_score"] = lex.title_score(keywords, ci)
+        chunk["keyword_boost"] = 0.5 * chunk["bm25_score"] + 0.5 * chunk["title_score"]
+        chunk["hybrid_score"] = SEMANTIC_WEIGHT * chunk["semantic_score"] + KEYWORD_WEIGHT * chunk["keyword_boost"]
+        candidates.append(chunk)
+    candidates.sort(key=lambda x: x["hybrid_score"], reverse=True)
 
     # Aynı maddenin alt parçaları (MADDE_6_1, MADDE_6_2) listeyi doldurmasın
     seen, results = set(), []
-    for c in ranked:
+    for c in candidates:
         key = (c["source_file"], c.get("madde_no") or c["id"])
         if key in seen:
             continue
@@ -248,43 +400,31 @@ def source_label(chunk: Dict[str, Any]) -> str:
 
 def extractive_answer(res: SearchResult, model, max_sentences: int = 3) -> SearchResult:
     """
-    En iyi 3 kaynağın cümlelerinden soruya en yakın olanları seçer.
-    Her cümle, geldiği maddeyle birlikte gösterilir; metin değiştirilmez.
+    Sıralamada BİRİNCİ gelen maddenin cümlelerinden soruya en yakın olanları
+    seçer. Yanıtın kaynağı her zaman listedeki ilk kaynakla aynıdır; metin
+    değiştirilmez.
     """
     if not res.results:
         res.answer = "Bu soruyla ilgili bir mevzuat maddesi bulamadım. Sorunuzu farklı kelimelerle deneyebilirsiniz."
         res.low_confidence = True
         return res
 
-    pool = []
-    for rank, chunk in enumerate(res.results[:3]):
-        for s in split_sentences(chunk["text"]):
-            pool.append((rank, s, chunk))
-    if not pool:
-        top = res.results[0]
-        pool = [(0, top["text"][:400], top)]
-
-    sent_vecs = model.encode([s for _, s, _ in pool], convert_to_numpy=True, normalize_embeddings=True)
+    best_chunk = res.results[0]
+    sentences = split_sentences(best_chunk["text"]) or [best_chunk["text"][:400]]
+    sent_vecs = model.encode(sentences, convert_to_numpy=True, normalize_embeddings=True)
     q_vec = model.encode([res.query], convert_to_numpy=True, normalize_embeddings=True)[0]
     sims = sent_vecs @ q_vec
 
     scored = []
-    for (rank, s, chunk), sim in zip(pool, sims):
-        kw = keyword_boost_score(res.keywords, {"text": s}) * 2  # yalnızca metin kısmı (0.5 ağırlıklı)
-        # Üst sıradaki kaynağın cümlelerine hafif öncelik ver
-        score = 0.6 * float(sim) + 0.3 * kw + 0.1 * chunk["hybrid_score"] - 0.03 * rank
-        scored.append((score, s, chunk))
-    scored.sort(key=lambda x: x[0], reverse=True)
-
-    best_chunk = scored[0][2]
-    chosen = [x for x in scored if x[2] is best_chunk][:max_sentences]
-    # Belgedeki sırayla göster
-    order = {s: i for i, s in enumerate(split_sentences(best_chunk["text"]))}
-    chosen.sort(key=lambda x: order.get(x[1], 0))
+    for i, (s, sim) in enumerate(zip(sentences, sims)):
+        kw = keyword_boost_score(res.keywords, {"text": s}) * 2  # yalnızca metin kısmı
+        scored.append((0.65 * float(sim) + 0.35 * kw, i, s))
+    chosen = sorted(scored, reverse=True)[:max_sentences]
+    chosen.sort(key=lambda x: x[1])  # belgedeki sırayla göster
 
     res.evidence = [best_chunk]
     res.low_confidence = res.results[0]["hybrid_score"] < LOW_CONFIDENCE
-    quote = " ".join(s for _, s, _ in chosen)
+    quote = " ".join(s for _, _, s in chosen)
     lead = "Emin olamadım ama en yakın hüküm şu" if res.low_confidence else "İlgili hüküm"
     res.answer = f"{lead}:\n\n> {quote}\n\n📌 **Kaynak:** {source_label(best_chunk)}"
     res.answer_mode = "alıntı"
@@ -352,9 +492,9 @@ def llm_answer(res: SearchResult, model_name: str = OLLAMA_MODEL, timeout: float
     return res
 
 
-def answer(query: str, model, index, metadata, use_llm: bool = False) -> SearchResult:
+def answer(query: str, model, index, metadata, passage_owners=None, use_llm: bool = False) -> SearchResult:
     """Tek çağrıda arama + yanıt. LLM başarısız olursa alıntı yanıta düşer."""
-    res = search(query, model, index, metadata)
+    res = search(query, model, index, metadata, passage_owners)
     if use_llm and res.results:
         try:
             return llm_answer(res)

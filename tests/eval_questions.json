@@ -112,6 +112,17 @@
     ]
   },
   {
+    "question": "yazılım müh öğrencisi ne zaman staj yapar",
+    "expected": [
+      [
+        "206832.txt",
+        "Madde 2.3",
+        null
+      ]
+    ],
+    "note": "Kullanıcının sorduğu biçimiyle; Mühendislik Fakültesi Staj Yönergesi ana metni 2.3"
+  },
+  {
     "question": "Türkiye'nin başkenti neresidir?",
     "out_of_scope": true
   },

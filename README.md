@@ -80,6 +80,17 @@ streamlit run app.py                # kenar çubuğunda "Yerel LLM" modu açıl�
 
 Model `OLLAMA_MODEL`, adres `OLLAMA_URL` ortam değişkeniyle değiştirilebilir. LLM'e yalnızca bulunan 4 madde bağlam olarak verilir; kaynak numarası içermeyen ya da olmayan bir kaynağa atıf yapan yanıt kabul edilmez. Ollama çalışmıyorsa uygulama kendiliğinden alıntı moduna döner.
 
+## 🖥️ Arayüz
+
+Yanıt bir bakışta okunacak biçimde tasarlandı:
+
+- **Kısa yanıt:** bulunan maddeden en fazla 2 cümle (~320 karakter), değiştirilmeden.
+- **Tek satır kaynak:** madde rozeti (ör. `Madde 2.3 (Staj Süresi)`) ve döküman adı; döküman bir yönergenin ekiyse ek de yazılır (ör. `Mühendislik Fakültesi Staj Yönergesi › Ek 8: Yazılım Mühendisliği Bölümü…`).
+- **İsteyene açılan ayrıntı:** "Maddenin tam metni" ve "Diğer ilgili maddeler" kapalı gelir.
+- **"Bulamadım" durumu:** mevzuatta karşılığı yoksa net bir bilgi kutusu; en yakın maddeler yalnızca kapalı bir bölümde.
+- **Teknik ayrıntılar gizli:** skorlar ve anahtar kelimeler kenar çubuğundaki "Geliştirici ayrıntıları" anahtarıyla açılır.
+- **Açık / koyu tema:** renkler `.streamlit/config.toml` içinde iki tema için tanımlı (Streamlit menüsü ⋮ › Settings). Madde metinleri okunurluk için serif yazı tipiyle gösterilir; yazı tipleri sistemden gelir, internet bağlantısı gerekmez.
+
 ## 🧠 Neden "MADDE" bazlı parçalama?
 
 Mevzuat metni sabit karakter sayısıyla bölündüğünde bir maddenin ortasından kesilir. Burada her parça tek bir maddedir:
@@ -87,7 +98,9 @@ Mevzuat metni sabit karakter sayısıyla bölündüğünde bir maddenin ortasın
 - `MADDE 1 –`, `Madde 2-`, `Madde 3.`, `Madde 4:`, `MADDE-5`, `GEÇİCİ MADDE 1` gibi yazımların hepsi tanınır; satır başı şartı sayesinde metin içindeki "Madde 5'te belirtilen" gibi atıflar başlık sanılmaz.
 - Maddeden önceki kısa satır (örn. "Staj Süresi ve Dönemleri") maddenin başlığı olarak saklanır ve embedding'e eklenir.
 - 1.800 karakteri aşan maddeler, kelime sınırında ve örtüşmeli olarak alt parçalara bölünür.
-- MADDE yapısı olmayan dökümanlar (politika metinleri, numaralı listeler) paragraf gruplarına bölünür.
+- `MADDE` kullanmayan, `1. Genel Kurallar / 1.1. … / 2.3. …` biçiminde numaralanmış yönergeler her numaralı bende göre bölünür ve `Madde 2.3` olarak etiketlenir; bulunduğu bölüm başlığı (`Staj Süresi`) madde başlığı olur.
+- Bölümlere özel esasları `EK.1`, `EK.2`… diye ekleyen yönergelerde her ek ayrı tutulur ve kaynakta gösterilir. Ana metnin maddeleri, eklerdeki bölüm adlarıyla da eşleşir; çünkü ana yönerge tüm bölümler için geçerlidir.
+- Hiçbir yapısı olmayan dökümanlar (politika metinleri) paragraf gruplarına bölünür.
 
 Temizlik adımları: sayfa üst/alt bilgileri (KAYSİS tarih/URL satırları, sayfa numaraları) atılır, Resmî Gazete künyesi başlıktan ayıklanır, bazı eski PDF'lerdeki bozuk Türkçe glifler (`ÇALIġMA` → `ÇALIŞMA`) düzeltilir. Boş veya okunamayan dosyalar atlanır ve `output/isleme_raporu.json` içinde nedeniyle listelenir.
 

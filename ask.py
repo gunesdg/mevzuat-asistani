@@ -25,18 +25,22 @@ EVAL_FILE = Path(__file__).resolve().parent / "tests" / "eval_questions.json"
 
 
 def print_result(res: retrieval.SearchResult) -> None:
-    print(f"\n❓ {res.query}")
-    print(f"🔑 {', '.join(retrieval.keyword_labels(res.keywords))}")
+    print(f"\n❓ {res.query}\n")
     print(res.answer)
-    print("\nEn yakın maddeler (soruyu karşılamıyor olabilir):" if res.not_found else "\nKaynaklar:")
-    for i, c in enumerate(res.results, start=1):
-        print(f"  {i}. [{c['hybrid_score']:.2f}] {retrieval.source_label(c)}  <{c['source_file']}>")
+    if res.evidence:
+        print(f"\n📌 {retrieval.source_label(res.evidence[0])}")
+    if res.results:
+        title = "En yakın maddeler (soruyu karşılamıyor olabilir):" if res.not_found else "Diğer ilgili maddeler:"
+        print(f"\n{title}")
+        for c in res.results[(0 if res.not_found else 1):]:
+            print(f"  · {retrieval.source_label(c)}")
 
 
 def _fmt(c) -> str:
-    return (f"{c['source_file']} {c.get('madde_no') or '-'}  hibrit={c['hybrid_score']:.2f} "
+    part = f" [{c['part'].split(':')[0]}]" if c.get("part") else ""
+    return (f"{c['source_file']}{part} {c.get('madde_no') or '-'}  hibrit={c['hybrid_score']:.2f} "
             f"sem={c['semantic_score']:.2f} bm25={c.get('bm25_score', 0):.2f} "
-            f"baslik={c.get('title_score', 0):.2f} kapsama={c.get('coverage', 0):.2f}")
+            f"baslik={c.get('title_score', 0):.2f} tur={c.get('intent_score', 0):.2f} kapsama={c.get('coverage', 0):.2f}")
 
 
 def run_eval(model, index, metadata, owners, verbose: bool = True) -> dict:
@@ -59,17 +63,22 @@ def run_eval(model, index, metadata, owners, verbose: bool = True) -> dict:
                     print(f"    en yakın: {_fmt(res.results[0])}")
             continue
         st["n_in"] += 1
-        expected = {tuple(e) for e in case["expected"]}
-        got = [(c["source_file"], c.get("madde_no")) for c in res.results]
-        hit1 = bool(got) and got[0] in expected and not res.not_found
-        hit3 = any(g in expected for g in got[:3])
+        expected = [tuple(e) for e in case["expected"]]
+
+        def matches(c) -> bool:
+            # beklenen: [dosya, madde] ya da [dosya, madde, ek] (ek null = ana metin)
+            return any(c["source_file"] == e[0] and c.get("madde_no") == e[1]
+                       and (len(e) < 3 or (c.get("part") or None) == e[2]) for e in expected)
+
+        hit1 = bool(res.results) and matches(res.results[0]) and not res.not_found
+        hit3 = any(matches(c) for c in res.results[:3])
         st["top1"] += hit1
         st["top3"] += hit3
         st["false_refusal"] += res.not_found
         if verbose:
             mark = "✅" if hit1 else ("🟡" if hit3 else "❌")
             flag = "  ⚠️ yanlışlıkla reddedildi" if res.not_found else ""
-            print(f"{mark} {case['question']}{flag}\n    beklenen: {sorted(expected)}")
+            print(f"{mark} {case['question']}{flag}\n    beklenen: {expected}")
             for i, c in enumerate(res.results[:3], start=1):
                 print(f"    {i}. {_fmt(c)}")
     if verbose:

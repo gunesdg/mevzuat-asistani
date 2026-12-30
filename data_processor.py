@@ -77,7 +77,14 @@ NOISE_LINE_PATTERNS = [
 GLYPH_FIXES = str.maketrans({"Ġ": "İ", "ġ": "Ş", "Ģ": "ş"})
 
 # Dökümanın sonuna eklenmiş form/ek başlıkları ("EK-1", "Ek 2:", "EKLER")
-EK_PATTERN = re.compile(r"^[ \t]*(?:EK|Ek)[ \t]*-?[ \t]*(?:\d+|[IVX]+)\b.*$|^[ \t]*EKLER[ \t]*$", re.MULTILINE)
+EK_PATTERN = re.compile(r"^[ \t]*(?:EK|Ek)[ \t]*[.\-]?[ \t]*(?:\d+|[IVX]+)\b.*$|^[ \t]*EKLER[ \t]*$", re.MULTILINE)
+# Tek başına satır olan ek başlığı ("EK.1", "EK-2", "Ek 3"): dökümanı bölümlere ayırır
+EK_HEADING = re.compile(r"^[ \t]*(?:EK|Ek)[ \t]*[.\-]?[ \t]*(\d+)[ \t]*$", re.MULTILINE)
+
+# Numaralı yapı (MADDE kullanmayan yönergeler): "2.3. Staj ...", "1.1-STAJ ...", "5.1 Staj ..."
+NUMBERED_ITEM = re.compile(r"^[ \t]*(\d{1,2}(?:\.\d{1,2})+)\.?(?=[ \t\-–])", re.MULTILINE)
+# Bölüm başlığı: "2. Staj Süresi", "1. TANIM, KONU ve SÜRESİ" (kısa, noktalamayla bitmeyen)
+NUMBERED_SECTION = re.compile(r"^[ \t]*(\d{1,2})\.[ \t]+(\S[^\n]{1,85}?)[ \t]*$")
 MIN_ANNEX_BODY = 300
 
 MIN_CHUNK_CHARS = 40
@@ -98,10 +105,11 @@ class Chunk:
     source_file: str            # Kaynak dosya adı (örn: 58336.txt)
     document_title: str         # Dökümanın başlığı
     section: Optional[str]      # Bulunduğu BÖLÜM (varsa)
-    madde_no: Optional[str]     # "MADDE 5" / "GEÇİCİ MADDE 1" gibi kısa referans
+    madde_no: Optional[str]     # "MADDE 5" / "GEÇİCİ MADDE 1" / "Madde 2.3" gibi kısa referans
     madde_title: Optional[str]  # Maddenin başlığı (örn. "Staj süresi")
     text: str                   # Chunk'ın asıl metni
     char_count: int
+    part: Optional[str] = None  # Dökümanın eki ise eki (örn. "Ek 1: Bilgisayar Mühendisliği Bölümü ...")
 
 
 # ------------------------------------------------------------------------
@@ -378,6 +386,164 @@ def split_by_madde(text: str, source_file: str, document_title: str) -> List[Chu
     return chunks
 
 
+
+# ------------------------------------------------------------------------
+# Ekler ve numaralı yapı
+# ------------------------------------------------------------------------
+
+_SMALL_WORDS = {"ve", "ile", "veya", "için", "ya", "da", "de", "ki", "ile", "hakkında", "ait", "olan"}
+_ROMAN = re.compile(r"^(?=[IVX]+$)M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$")
+
+
+def tr_lower(text: str) -> str:
+    return text.replace("I", "ı").replace("İ", "i").lower()
+
+
+def tr_upper_first(word: str) -> str:
+    if not word:
+        return word
+    first = {"i": "İ", "ı": "I"}.get(word[0], word[0].upper())
+    return first + word[1:]
+
+
+def tr_title(text: str) -> str:
+    """'BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ STAJ UYGULAMA ESASLARI' -> 'Bilgisayar Mühendisliği Bölümü Staj Uygulama Esasları'"""
+    out = []
+    for i, word in enumerate(text.split()):
+        core = word.strip("()[],;:")
+        if _ROMAN.match(core) or (word.startswith("(") and core.isupper()):
+            out.append(word)
+            continue
+        low = tr_lower(word)
+        if i > 0 and low in _SMALL_WORDS:
+            out.append(low)
+        else:
+            out.append("-".join(seg if _ROMAN.match(seg.strip("()[],;:")) else tr_upper_first(tr_lower(seg))
+                                for seg in word.split("-")))
+    return " ".join(out)
+
+
+_UNIVERSITY_LINE = re.compile(r"^(?:T\.?\s?C\.?\s*)?(?:İSTANBUL\s+)?GEDİK\s+ÜNİVERSİTESİ$", re.IGNORECASE)
+
+
+def split_parts(text: str) -> List[Tuple[Optional[str], str]]:
+    """
+    Dökümanı ana metin + eklerine ayırır. Bazı yönergeler (ör. Mühendislik
+    Fakültesi Staj Yönergesi) her bölüm için ayrı esasları "EK.1", "EK.2" gibi
+    eklerde verir; bu eklerin maddeleri ana yönergenin maddeleriyle
+    karışmamalı ve kaynak gösterilirken hangi ekten geldiği belli olmalı.
+    """
+    heads = list(EK_HEADING.finditer(text))
+    cuts = []
+    for i, m in enumerate(heads):
+        nxt = heads[i + 1].start() if i + 1 < len(heads) else len(text)
+        if nxt - m.end() >= MIN_ANNEX_BODY:
+            cuts.append(m)
+    if not cuts:
+        return [(None, text)]
+    parts: List[Tuple[Optional[str], str]] = [(None, text[: cuts[0].start()])]
+    for i, m in enumerate(cuts):
+        end = cuts[i + 1].start() if i + 1 < len(cuts) else len(text)
+        body = text[m.end():end]
+        title_lines = []
+        for line in [l.strip() for l in body.splitlines() if l.strip()][:4]:
+            if _UNIVERSITY_LINE.match(line) or re.fullmatch(r"T\.?\s?C\.?", line):
+                continue
+            letters = [c for c in line if c.isalpha()]
+            if (not letters or sum(c.isupper() for c in letters) / len(letters) < 0.7
+                    or NUMBERED_ITEM.match(line) or NUMBERED_SECTION.match(line) or MADDE_PATTERN.match(line)):
+                break
+            title_lines.append(line)
+        label = f"Ek {m.group(1)}"
+        if title_lines:
+            title = tr_title(" ".join(title_lines))
+            if len(title) > 90:
+                title = title[:90].rsplit(" ", 1)[0] + "…"
+            label += ": " + title
+        parts.append((label, body))
+    return parts
+
+
+def split_numbered(text: str, source_file: str, document_title: str) -> List[Chunk]:
+    """
+    "1. Genel Kurallar / 1.1. ... / 1.2. ..." biçimindeki yönergeleri her
+    numaralı bende göre böler. Her bent "Madde 2.3" olarak etiketlenir ve
+    bulunduğu bölüm başlığı ("Staj Süresi") madde başlığı olarak saklanır.
+    """
+    units: List[Tuple[Optional[str], Optional[str], Optional[str], List[str]]] = []  # (no, başlık, bölüm, satırlar)
+    section_no = section_title = None
+    current: Optional[list] = None
+    preamble: List[str] = []
+
+    def flush():
+        if current is not None:
+            units.append(tuple(current))  # type: ignore[arg-type]
+
+    for line in text.splitlines():
+        item = NUMBERED_ITEM.match(line)
+        sect = None if item else NUMBERED_SECTION.match(line)
+        if sect and sect.group(2).rstrip()[-1:] not in ".,;:" and len(sect.group(2)) <= 85:
+            flush()
+            section_no, section_title = sect.group(1), sect.group(2).strip()
+            current = [section_no, section_title, f"{section_no}. {section_title}", []]
+        elif item:
+            flush()
+            current = [item.group(1), section_title, f"{section_no}. {section_title}" if section_no else None, [line]]
+        elif current is not None:
+            current[3].append(line)
+        else:
+            preamble.append(line)
+    flush()
+
+    chunks: List[Chunk] = []
+    intro = flatten("\n".join(preamble))
+    if len(intro) > 400:
+        for idx, piece in enumerate(split_long_chunk(intro, MAX_CHUNK_CHARS, CHUNK_OVERLAP)):
+            chunks.append(Chunk(id=f"{source_file}::giris::{idx}", source_file=source_file,
+                                document_title=document_title, section=None, madde_no=None,
+                                madde_title="Giriş", text=piece, char_count=len(piece)))
+    for no, title, section, lines in units:
+        body = flatten("\n".join(lines))
+        if len(body) < MIN_CHUNK_CHARS:
+            continue
+        madde_no = f"Madde {no}"
+        pieces = split_long_chunk(body, MAX_CHUNK_CHARS, CHUNK_OVERLAP)
+        for j, piece in enumerate(pieces):
+            suffix = f"_{j + 1}" if len(pieces) > 1 else ""
+            chunks.append(Chunk(id=f"{source_file}::{madde_no.replace(' ', '_')}{suffix}", source_file=source_file,
+                                document_title=document_title, section=section, madde_no=madde_no,
+                                madde_title=title, text=piece, char_count=len(piece)))
+    return chunks
+
+
+def split_document(text: str, source_file: str, document_title: str) -> List[Chunk]:
+    """
+    Dökümanı önce ana metin ve eklerine, sonra her kısmı kendi yapısına göre
+    böler: MADDE başlıkları varsa maddelere, yoksa numaralı bentlere, o da
+    yoksa paragraf gruplarına.
+    """
+    chunks: List[Chunk] = []
+    for label, part_text in split_parts(text):
+        if len(MADDE_PATTERN.findall(part_text)) >= 2:
+            part_chunks = split_by_madde(part_text, source_file, document_title)
+        elif len(NUMBERED_ITEM.findall(part_text)) >= 2:
+            part_chunks = split_numbered(part_text, source_file, document_title)
+        else:
+            part_chunks = split_by_madde(part_text, source_file, document_title)
+        for c in part_chunks:
+            c.part = label
+        chunks.extend(part_chunks)
+
+    # Kimlikleri belge genelinde tekil yap (ekler aynı madde numaralarını kullanabilir)
+    seen: dict[str, int] = {}
+    for c in chunks:
+        base = c.id if c.part is None else c.id.replace("::", f"::{c.part.split(':')[0].replace(' ', '')}::", 1)
+        n = seen.get(base, 0)
+        seen[base] = n + 1
+        c.id = base if n == 0 else f"{base}#{n + 1}"
+    return chunks
+
+
 # ------------------------------------------------------------------------
 # Toplu işleme
 # ------------------------------------------------------------------------
@@ -390,7 +556,7 @@ def process_document(path: Path) -> Tuple[List[Chunk], Optional[str]]:
     if not is_readable(text):
         return [], "okunamıyor (karakter kodlaması bozuk)"
     title = guess_document_title(text)
-    return split_by_madde(text, source_file=path.name, document_title=title), None
+    return split_document(text, source_file=path.name, document_title=title), None
 
 
 def process_all(input_dir: Path = INPUT_DIR) -> Tuple[List[Chunk], List[dict]]:

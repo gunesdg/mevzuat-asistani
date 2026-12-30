@@ -6,14 +6,13 @@ Mevzuat Asistanı - Streamlit arayüzü
 Temel ilke: asistan YALNIZCA mevzuat metinlerinden yanıt verir. Mevzuatta
 karşılığı olmayan sorulara "bulamadım" der; genel bilgiyle yanıt üretmez.
 
-Tamamen yerel çalışan bu uygulama:
-    1. Soruyu yerel embedding modeliyle vektörleştirir.
-    2. FAISS index'inde geniş bir aday havuzu bulur.
-    3. Adayları hibrit skorla (%70 semantik + %30 anahtar kelime) yeniden sıralar
-       -> yanlış fakültenin dökümanının öne çıkmasını engeller.
-    4. Yanıtı, bulunan maddeden alıntı olarak (varsayılan) ya da bilgisayarda
-       Ollama çalışıyorsa yerel bir LLM ile kaynaklı olarak üretir.
-    5. Kaynak maddeleri kartlar halinde gösterir; sohbet geçmişini tutar.
+Arayüz ilkeleri:
+    * Yanıt bir bakışta okunur: 1-2 cümle + tek satır kaynak (döküman, madde).
+    * Maddenin tam metni ve diğer ilgili maddeler isteyene açılır, kapalı gelir.
+    * Skorlar, anahtar kelimeler gibi teknik ayrıntılar yalnızca
+      "Geliştirici ayrıntıları" açıkken görünür.
+    * Renkler .streamlit/config.toml'daki açık/koyu temadan gelir; özel CSS
+      yalnızca tipografi için kullanılır, böylece iki temada da okunur.
 
 Çalıştırma:
     streamlit run app.py
@@ -30,62 +29,52 @@ from sentence_transformers import SentenceTransformer
 import retrieval
 from vector_storage import EMBEDDING_MODEL_NAME, load_index_and_metadata
 
-# ==============================================================================
-# SAYFA KONFİGÜRASYONU (dosyadaki İLK Streamlit komutu olmalı)
-# ==============================================================================
-
 st.set_page_config(
     page_title="Mevzuat Asistanı",
-    page_icon="📚",
-    layout="wide",
-    initial_sidebar_state="expanded",
+    page_icon=":material/balance:",
+    layout="centered",
+    initial_sidebar_state="collapsed",
 )
 
-CUSTOM_CSS = """
-<style>
-    .stApp { background-color: #0E1117; color: #E6E6E6; }
-    section[data-testid="stSidebar"] { background-color: #161A23; border-right: 1px solid #262B36; }
-    h1, h2, h3 { color: #F5F5F5; }
-    .stChatMessage { background-color: #1A1F2B; border-radius: 14px; padding: 4px 8px; border: 1px solid #262B36; }
-    .kaynak-kart {
-        background: linear-gradient(145deg, #1A1F2B, #151922);
-        border: 1px solid #2E3444; border-left: 4px solid #6C8EF5;
-        border-radius: 10px; padding: 14px 16px; margin-bottom: 10px;
+# Yalnızca tipografi: renkler temadan miras alınır (açık ve koyu temada çalışır)
+st.markdown(
+    """
+    <style>
+    .yanit-metni {
+        font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+        font-size: 1.12rem; line-height: 1.65; margin: 0.1rem 0 0.6rem 0;
     }
-    .kaynak-baslik { font-weight: 600; color: #8FA8F8; font-size: 0.95rem; margin-bottom: 4px; }
-    .kaynak-meta { font-size: 0.78rem; color: #8A93A6; margin-bottom: 8px; }
-    .kaynak-metin { font-size: 0.88rem; color: #D4D7DD; line-height: 1.5; white-space: pre-line; }
-    .ilke-kutu {
-        background-color: #16202F; border: 1px solid #2E3D5C; border-radius: 10px;
-        padding: 10px 14px; margin: 4px 0 14px 0; font-size: 0.9rem; color: #C9D6F2;
+    .madde-metni {
+        font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+        font-size: 1rem; line-height: 1.7; white-space: pre-line;
     }
-    .skor-etiket {
-        display: inline-block; background-color: #23283580; color: #93C47D;
-        border-radius: 6px; padding: 1px 8px; font-size: 0.72rem; margin-left: 6px;
-    }
-    [data-testid="stChatInput"] { background-color: #161A23; }
-</style>
-"""
-st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
+    .kaynak-satiri { font-size: 0.9rem; opacity: 0.85; line-height: 1.45; }
+    .bos-durum { opacity: 0.85; line-height: 1.6; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 EXAMPLE_QUESTIONS = [
-    "Meslek yüksekokulunda staj süresi kaç iş günü?",
-    "Bütünleme sınavına kimler girebilir?",
-    "Yatay geçiş için genel not ortalaması şartı nedir?",
-    "Çift ana dal programına başvuru şartları nelerdir?",
+    "Meslek yüksekokulunda staj kaç iş günü?",
+    "Bütünleme sınavından alınan not nasıl değerlendirilir?",
+    "Yatay geçiş için not ortalaması kaç olmalı?",
+    "Çift ana dal programına kimler başvurabilir?",
+    "Yaz öğretiminde en fazla kaç ders alınabilir?",
 ]
 
 
 # ==============================================================================
-# CACHE'LENMİŞ KAYNAKLAR (model + index yalnızca bir kez yüklenir)
+# Kaynaklar (model + index yalnızca bir kez yüklenir)
 # ==============================================================================
 
-@st.cache_resource(show_spinner="🔄 Embedding modeli yükleniyor...")
+@st.cache_resource(show_spinner="Model yükleniyor…")
 def get_embedding_model() -> SentenceTransformer:
     return SentenceTransformer(EMBEDDING_MODEL_NAME)
 
 
-@st.cache_resource(show_spinner="🔄 FAISS index yükleniyor...")
+@st.cache_resource(show_spinner="Mevzuat dizini yükleniyor…")
 def get_index_and_metadata():
     return load_index_and_metadata()
 
@@ -95,151 +84,165 @@ def check_ollama() -> bool:
     return retrieval.ollama_available()
 
 
-# ==============================================================================
-# YARDIMCILAR
-# ==============================================================================
-
-def render_sources(sources: List[Dict[str, Any]]) -> None:
-    """Kaynak kartlarını çizer. Döküman metni HTML olarak kaçışlanır."""
-    for src in sources:
-        title = html.escape(src.get("document_title") or src["source_file"])
-        madde = html.escape(src.get("madde_no") or "Genel")
-        madde_title = html.escape(src.get("madde_title") or "")
-        section = html.escape(src.get("section") or "-")
-        body = src["text"]
-        body = html.escape(body[:700] + ("..." if len(body) > 700 else ""))
-        st.markdown(
-            f"""
-            <div class="kaynak-kart">
-                <div class="kaynak-baslik">📄 {title}
-                    <span class="skor-etiket">skor: {src.get('hybrid_score', 0):.2f}</span>
-                </div>
-                <div class="kaynak-meta">{madde}{' · ' + madde_title if madde_title else ''} · Bölüm: {section}
-                    · Dosya: {html.escape(src['source_file'])}</div>
-                <div class="kaynak-metin">{body}</div>
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
-
-
-def init_session_state() -> None:
-    st.session_state.setdefault("messages", [])  # [{"role", "content", "sources", "mode"}]
-    st.session_state.setdefault("query_count", 0)
-    st.session_state.setdefault("pending_query", None)
-
-
-init_session_state()
-
-# ==============================================================================
-# KAYNAK YÜKLEME
-# ==============================================================================
-
 try:
     embedding_model = get_embedding_model()
     faiss_index, chunk_metadata, passage_owners = get_index_and_metadata()
 except FileNotFoundError as e:
     st.error(
-        f"⚠️ Vektör veritabanı bulunamadı.\n\n`{e}`\n\n"
-        "Lütfen sırasıyla şu komutları çalıştırın:\n\n"
-        "```bash\npython data_processor.py\npython vector_storage.py\n```"
+        f"Mevzuat dizini bulunamadı: `{e}`\n\n"
+        "Önce şu iki komutu çalıştırın:\n\n```bash\npython data_processor.py\npython vector_storage.py\n```",
+        icon=":material/error:",
     )
     st.stop()
 
 doc_count = len({c["source_file"] for c in chunk_metadata})
 ollama_ok = check_ollama()
 
+st.session_state.setdefault("messages", [])
+st.session_state.setdefault("pending_query", None)
+
+
 # ==============================================================================
-# SIDEBAR
+# Görünüm yardımcıları
+# ==============================================================================
+
+def citation_line(chunk: Dict[str, Any]) -> None:
+    """Kaynak satırı: madde rozeti + döküman adı (varsa ek adı)."""
+    c = retrieval.citation(chunk)
+    title = f" ({c['madde_title']})" if c["madde_title"] else ""
+    st.badge(f"{c['madde']}{title}", icon=":material/bookmark:", color="blue")
+    where = html.escape(c["document"]) + (f" › {html.escape(c['part'])}" if c["part"] else "")
+    st.markdown(f"<div class='kaynak-satiri'>{where}</div>", unsafe_allow_html=True)
+
+
+def render_other_sources(sources: List[Dict[str, Any]], label: str) -> None:
+    if not sources:
+        return
+    with st.expander(label, icon=":material/library_books:"):
+        for src in sources:
+            c = retrieval.citation(src)
+            head = c["madde"] + (f" · {c['madde_title']}" if c["madde_title"] else "")
+            where = c["document"] + (f" › {c['part']}" if c["part"] else "")
+            preview = src["text"][:220].rsplit(" ", 1)[0] + "…" if len(src["text"]) > 220 else src["text"]
+            st.markdown(f"**{html.escape(head)}**  \n<span class='kaynak-satiri'>{html.escape(where)}</span>",
+                        unsafe_allow_html=True)
+            st.caption(preview)
+
+
+def render_debug(entry: Dict[str, Any]) -> None:
+    rows = [{
+        "kaynak": retrieval.source_label(s)[:70],
+        "hibrit": round(s.get("hybrid_score", 0), 2),
+        "semantik": round(s.get("semantic_score", 0), 2),
+        "bm25": round(s.get("bm25_score", 0), 2),
+        "başlık": round(s.get("title_score", 0), 2),
+        "kapsama": round(s.get("coverage", 0), 2),
+    } for s in entry.get("sources", [])]
+    with st.expander("Geliştirici ayrıntıları", icon=":material/code:"):
+        st.caption(f"Yanıt modu: {entry.get('mode')} · Anahtar kökler: {', '.join(entry.get('keywords', [])) or '-'}")
+        if rows:
+            st.dataframe(rows, hide_index=True, width="stretch")
+
+
+def render_answer(entry: Dict[str, Any], show_debug: bool) -> None:
+    if entry.get("not_found"):
+        st.info(retrieval.NOT_FOUND_MESSAGE, icon=":material/search_off:")
+        st.caption("Soruyu farklı kelimelerle ya da ilgili birimin adını ekleyerek sormayı deneyebilirsiniz.")
+        render_other_sources(entry.get("sources", [])[:3], "En yakın maddeler (soruyu karşılamıyor)")
+    else:
+        st.markdown(f"<p class='yanit-metni'>{html.escape(entry['content'])}</p>", unsafe_allow_html=True)
+        evidence = entry.get("evidence") or []
+        if evidence:
+            citation_line(evidence[0])
+            with st.expander("Maddenin tam metni", icon=":material/article:"):
+                full = retrieval.full_madde(evidence[0], chunk_metadata)
+                st.markdown(f"<div class='madde-metni'>{html.escape(full)}</div>", unsafe_allow_html=True)
+        others = [s for s in entry.get("sources", []) if not evidence or s["id"] != evidence[0]["id"]][:4]
+        render_other_sources(others, f"Diğer ilgili maddeler ({len(others)})")
+    if show_debug:
+        render_debug(entry)
+
+
+def ask(question: str, use_llm: bool) -> Dict[str, Any]:
+    res = retrieval.answer(question, embedding_model, faiss_index, chunk_metadata, passage_owners, use_llm=use_llm)
+    return {
+        "role": "assistant",
+        "content": res.answer,
+        "not_found": res.not_found,
+        "evidence": res.evidence,
+        "sources": res.results,
+        "mode": res.answer_mode,
+        "keywords": retrieval.keyword_labels(res.keywords),
+    }
+
+
+def queue_example() -> None:
+    choice = st.session_state.get("example_pick")
+    if choice:
+        st.session_state["pending_query"] = choice
+        st.session_state["example_pick"] = None
+
+
+# ==============================================================================
+# Kenar çubuğu: ayarlar
 # ==============================================================================
 
 with st.sidebar:
-    st.markdown("## 📚 Mevzuat Asistanı")
-    st.caption("Yalnızca mevzuattan • Yerel • Ücretsiz")
-    st.divider()
-
-    c1, c2 = st.columns(2)
-    c1.metric("Döküman", doc_count)
-    c2.metric("Madde parçası", len(chunk_metadata))
-
-    st.markdown("**Yanıt modu**")
+    st.subheader("Ayarlar")
     mode = st.radio(
-        "Yanıt modu",
-        ["Alıntı (LLM'siz)", f"Yerel LLM (Ollama · {retrieval.OLLAMA_MODEL})"],
+        "Yanıt biçimi",
+        ["Maddeden alıntı", "Yerel dil modeli (Ollama)"],
         index=0,
-        label_visibility="collapsed",
         disabled=not ollama_ok,
-        help=None if ollama_ok else "Ollama bu bilgisayarda çalışmıyor; yalnızca alıntı modu kullanılabilir.",
+        help=("Alıntı: yanıt, bulunan maddenin kendi cümleleridir. "
+              "Yerel dil modeli: yalnızca bulunan maddelere dayanarak kısa bir yanıt yazar ve madde gösterir."),
     )
-    use_llm = ollama_ok and mode.startswith("Yerel")
     if not ollama_ok:
-        st.caption("Ollama bulunamadı. Alıntı modu, yanıtı doğrudan madde metninden seçer.")
-
+        st.caption("Ollama bu bilgisayarda çalışmadığı için yalnızca alıntı kullanılabilir.")
+    use_llm = ollama_ok and mode.startswith("Yerel")
+    show_debug = st.toggle("Geliştirici ayrıntıları", value=False,
+                           help="Skorları ve anahtar kelimeleri her yanıtın altında gösterir.")
     st.divider()
-    st.markdown("**Örnek sorular**")
-    for q in EXAMPLE_QUESTIONS:
-        if st.button(q, use_container_width=True, key=f"ex_{q}"):
-            st.session_state["pending_query"] = q
-
-    st.divider()
-    st.metric("Bu oturumdaki soru sayısı", st.session_state["query_count"])
-    if st.button("🗑️ Sohbeti temizle", use_container_width=True):
+    st.caption(f"{doc_count} yönetmelik ve yönerge · {len(chunk_metadata):,} madde parçası".replace(",", "."))
+    st.caption(f"Model: {EMBEDDING_MODEL_NAME.split('/')[-1]} · tamamen yerel")
+    if st.button("Sohbeti temizle", icon=":material/delete_sweep:", width="stretch"):
         st.session_state["messages"] = []
-        st.session_state["query_count"] = 0
         st.rerun()
-    st.caption(f"Embedding: `{EMBEDDING_MODEL_NAME.split('/')[-1]}`")
 
 # ==============================================================================
-# ANA ALAN
+# Üst bölüm ve sohbet
 # ==============================================================================
 
-st.title("📚 Mevzuat Asistanı")
+st.title("Mevzuat Asistanı")
 st.markdown(
-    f"""<div class="ilke-kutu">🔒 <b>Yalnızca mevzuattan yanıt verir.</b>
-    Her yanıt İstanbul Gedik Üniversitesi'nin {doc_count} yönetmelik ve yönergesinden birindeki
-    bir maddeye dayanır ve o maddeyi kaynak olarak gösterir. Mevzuatta karşılığı olmayan
-    sorulara tahminle yanıt vermez, "bulamadım" der.</div>""",
-    unsafe_allow_html=True,
+    f"İstanbul Gedik Üniversitesi'nin **{doc_count} yönetmelik ve yönergesinde** arar. "
+    "Her yanıt bir maddeye dayanır ve o maddeyi gösterir."
 )
+st.caption(":material/verified_user: Yalnızca mevzuattan yanıt verir. Karşılığı yoksa tahmin yürütmez, \"bulamadım\" der.")
+
+typed = st.chat_input("Sorunuzu yazın, örn. Yazılım mühendisliği öğrencisi ne zaman staj yapar?")
+question = typed or st.session_state.pop("pending_query", None)
+
+if not st.session_state["messages"] and not question:
+    st.write("")
+    st.markdown("<div class='bos-durum'>Bir soru yazın ya da örneklerden birini seçin:</div>", unsafe_allow_html=True)
+    st.pills("Örnek sorular", EXAMPLE_QUESTIONS, key="example_pick", on_change=queue_example,
+             label_visibility="collapsed")
 
 for message in st.session_state["messages"]:
-    with st.chat_message(message["role"]):
-        st.markdown(message["content"])
-        if message.get("sources"):
-            st.caption(f"Yanıt modu: {message.get('mode', 'alıntı')}")
-            label = ("🔎 En yakın maddeler (soruyu karşılamıyor)" if message.get("not_found")
-                     else f"📎 {len(message['sources'])} kaynak madde")
-            with st.expander(label, expanded=False):
-                render_sources(message["sources"])
-
-typed = st.chat_input("Örn: Meslek yüksekokulunda staj süresi kaç iş günü?")
-user_query = typed or st.session_state.pop("pending_query", None)
-
-if user_query:
-    st.session_state["messages"].append({"role": "user", "content": user_query, "sources": []})
-    st.session_state["query_count"] += 1
-    with st.chat_message("user"):
-        st.markdown(user_query)
-
-    with st.chat_message("assistant"):
-        spinner = "🧠 Yerel LLM yanıt yazıyor..." if use_llm else "🔍 İlgili maddeler aranıyor..."
-        with st.spinner(spinner):
-            res = retrieval.answer(user_query, embedding_model, faiss_index, chunk_metadata, passage_owners, use_llm=use_llm)
-
-        if res.not_found:
-            st.info(res.answer, icon="🔒")
+    avatar = ":material/person:" if message["role"] == "user" else ":material/balance:"
+    with st.chat_message(message["role"], avatar=avatar):
+        if message["role"] == "user":
+            st.markdown(message["content"])
         else:
-            st.markdown(res.answer)
-        if res.results:
-            st.caption(f"Yanıt modu: {res.answer_mode} · Anahtar kelimeler: {', '.join(retrieval.keyword_labels(res.keywords)[:8]) or '-'}")
-            if res.not_found:
-                with st.expander("🔎 En yakın maddeler (soruyu karşılamıyor)", expanded=False):
-                    render_sources(res.results[:3])
-            else:
-                with st.expander(f"📎 {len(res.results)} kaynak madde", expanded=True):
-                    render_sources(res.results)
+            render_answer(message, show_debug)
 
-    st.session_state["messages"].append({
-        "role": "assistant", "content": res.answer, "mode": res.answer_mode, "not_found": res.not_found,
-        "sources": res.results[:3] if res.not_found else res.results,
-    })
+if question:
+    st.session_state["messages"].append({"role": "user", "content": question})
+    with st.chat_message("user", avatar=":material/person:"):
+        st.markdown(question)
+    with st.chat_message("assistant", avatar=":material/balance:"):
+        with st.spinner("Mevzuatta aranıyor…"):
+            entry = ask(question, use_llm)
+        render_answer(entry, show_debug)
+    st.session_state["messages"].append(entry)
